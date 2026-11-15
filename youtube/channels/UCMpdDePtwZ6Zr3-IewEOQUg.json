@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-08T05:05:46.416574",
+  "fetched_at": "2026-11-15T05:29:42.508750",
   "channel_id": "UCMpdDePtwZ6Zr3-IewEOQUg",
   "channel_title": "科學漫聊",
   "count": 10,
   "videos": [
+    {
+      "title": "用80分鐘重新發明微積分：從無窮到極限，再到積分與微分  微積分  數學",
+      "video_id": "sl34mZCrZkk",
+      "channel_title": "科學漫聊",
+      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
+      "published_at": "2026-11-10T14:27:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sl34mZCrZkk/hqdefault.jpg"
+    },
+    {
+      "title": "0 99…真的等于1吗？从这个问题开始，带你重新理解微积分【下】",
+      "video_id": "QnA1xi4umkk",
+      "channel_title": "科學漫聊",
+      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
+      "published_at": "2026-11-09T13:24:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QnA1xi4umkk/hqdefault.jpg"
+    },
     {
       "title": "0.99…真的等于1吗？从这个问题开始，带你重新理解微积分【上】",
       "video_id": "w3avDiB969A",
@@ -67,22 +83,6 @@
       "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
       "published_at": "2026-07-24T11:02:46Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Npy1JZDj5M0/hqdefault.jpg"
-    },
-    {
-      "title": "從大地到星辰，人類如何丈量世界？",
-      "video_id": "zL9Ew6bfzMk",
-      "channel_title": "科學漫聊",
-      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
-      "published_at": "2026-06-22T13:30:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/zL9Ew6bfzMk/hqdefault.jpg"
-    },
-    {
-      "title": "兩代諾獎女神，17歲戰火成人禮：輻射、偏見與永不妥協",
-      "video_id": "lQuv_JUrp7w",
-      "channel_title": "科學漫聊",
-      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
-      "published_at": "2026-05-18T12:30:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/lQuv_JUrp7w/hqdefault.jpg"
     }
   ]
 }

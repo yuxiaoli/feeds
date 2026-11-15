@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:39.257921",
+  "fetched_at": "2026-11-15T05:29:35.143179",
   "channel_id": "UCJhxD5EcWFKhw__8hnr3yUg",
   "channel_title": "码农高天",
   "count": 10,
   "videos": [
+    {
+      "title": "sentinel是什么？它有啥用？3.15为它做了个内置函数？",
+      "video_id": "4V2pQiRYuXU",
+      "channel_title": "码农高天",
+      "description": "这期视频来给大家介绍一下Python3.15的新feature——sentinel。我们会从sentinel存在的意义开始，聊一下现在python是如何 ...",
+      "published_at": "2026-11-15T04:00:05Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/4V2pQiRYuXU/hqdefault.jpg"
+    },
     {
       "title": "你损失63亿美金，是因为员工去别的公司面试？",
       "video_id": "fA7gNVUkkc8",
@@ -75,14 +83,6 @@
       "description": "这期视频给大家展示一下上一期视频出的题目的答案！或许你做出来了最优解，但是这里一定有你完全想不到的解法！Python就是 ...",
       "published_at": "2026-08-23T04:00:28Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ZRo4-ZWIfcI/hqdefault.jpg"
-    },
-    {
-      "title": "来自PyCon TW的有奖挑战！你敢应战嘛？",
-      "video_id": "smx28aI5rcY",
-      "channel_title": "码农高天",
-      "description": "参与规则： 1. 把你的四个（两道题输出分别变成A和C）答案和步骤（怎么改）发到gaogaotiantian@hotmail.com。 2. 我会从总步数 ...",
-      "published_at": "2026-08-15T04:00:04Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/smx28aI5rcY/hqdefault.jpg"
     }
   ]
 }

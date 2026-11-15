@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:52.546324",
+  "fetched_at": "2026-11-15T05:29:48.914909",
   "channel_id": "UCV0qA-eDDICsRR9rPcnG7tw",
   "channel_title": "Joma Tech",
   "count": 10,
   "videos": [
+    {
+      "title": "Me reacting to the Chinese Spy news #nvidia #jensenhuang",
+      "video_id": "3nadFzqJnfY",
+      "channel_title": "Joma Tech",
+      "description": "",
+      "published_at": "2026-11-13T02:18:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/3nadFzqJnfY/hqdefault.jpg"
+    },
     {
       "title": "Me reacting to the Binance Hack",
       "video_id": "AH9v6FgkV9s",
@@ -75,14 +83,6 @@
       "description": "Start learning Cyber Security for FREE: https://tryhackme.com/JomaTech Use code JOMA30 for 30% off annual subscription ...",
       "published_at": "2026-06-18T12:05:31Z",
       "thumbnail_url": "https://i.ytimg.com/vi/2LQXrGKq3t0/hqdefault.jpg"
-    },
-    {
-      "title": "life of an AI startup founder/CEO",
-      "video_id": "YRddOEtlnEk",
-      "channel_title": "Joma Tech",
-      "description": "Founder Mode now on Spotify! WARNING: Blindr Coin is not real, I didnt launch anything. Don't fall for scams. SUPPORT THE ...",
-      "published_at": "2025-09-23T23:04:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/YRddOEtlnEk/hqdefault.jpg"
     }
   ]
 }

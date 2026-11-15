@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:06:06.980700",
+  "fetched_at": "2026-11-15T05:30:04.159584",
   "channel_id": "UCj5uTm2Qm12s91IetBfthow",
   "channel_title": "Find Interesting AI",
   "count": 10,
   "videos": [
+    {
+      "title": "赚钱saas项目像素级拆解",
+      "video_id": "wT8FWSSwQso",
+      "channel_title": "Find Interesting AI",
+      "description": "",
+      "published_at": "2026-11-09T23:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/wT8FWSSwQso/hqdefault.jpg"
+    },
     {
       "title": "开发者入刑指南",
       "video_id": "N3yKq12_J-w",
@@ -75,14 +83,6 @@
       "description": "SEO: Google Search Console/百度站长平台选题： https://newsnow.busiyi.world/ 写作： ...",
       "published_at": "2026-07-05T10:00:10Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Ap6LJlvIaVI/hqdefault.jpg"
-    },
-    {
-      "title": "AI视频生成入门、工具、选型",
-      "video_id": "KkyFmp9B-10",
-      "channel_title": "Find Interesting AI",
-      "description": "思维导图：https://docs.qq.com/mind/DVFRMaXRSY01WZGRI?mode=mind comfyUI秋叶 ...",
-      "published_at": "2026-05-17T08:51:51Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/KkyFmp9B-10/hqdefault.jpg"
     }
   ]
 }

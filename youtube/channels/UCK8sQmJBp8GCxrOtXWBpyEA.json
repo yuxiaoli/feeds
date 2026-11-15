@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:39.975617",
+  "fetched_at": "2026-11-15T05:29:35.872816",
   "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
   "channel_title": "Google",
   "count": 10,
   "videos": [
+    {
+      "title": "In our element",
+      "video_id": "MJ5f8oJsDaY",
+      "channel_title": "Google",
+      "description": "We're in our element. Gemini 4 Argon built a 3D periodic table synced to Tom Lehrer's song, “The Elements.” Created in Google ...",
+      "published_at": "2026-11-13T19:50:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/MJ5f8oJsDaY/hqdefault.jpg"
+    },
     {
       "title": "Google Search Task: Stargazing Edition",
       "video_id": "mdSB_Fizm0A",
@@ -75,14 +83,6 @@
       "description": "Food costumes are dominating the Search trends this year. Tap to pause the video, then drop the emoji in the comments.",
       "published_at": "2026-10-26T19:05:19Z",
       "thumbnail_url": "https://i.ytimg.com/vi/dQMYDBGX0uk/hqdefault.jpg"
-    },
-    {
-      "title": "Avengers fans assemble ⚡",
-      "video_id": "I7Nlw9rSCeo",
-      "channel_title": "Google",
-      "description": "How well do you really know the Marvel universe? Search “Avengers: Doomsday” on Google to see if you can ace the quiz.",
-      "published_at": "2026-10-23T16:03:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I7Nlw9rSCeo/hqdefault.jpg"
     }
   ]
 }

@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-08T05:05:26.693258",
+  "fetched_at": "2026-11-15T05:29:22.079049",
   "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
   "channel_title": "GitHub",
   "count": 10,
   "videos": [
     {
-      "title": "Work together, your way, with GitHub Copilot",
-      "video_id": "VJBTPepfWUI",
+      "title": "The view from the labs: What&#39;s next for AI-assisted development",
+      "video_id": "eYPxL3pTylk",
       "channel_title": "GitHub",
-      "description": "Your team might agree on what to build, but how to build it is another conversation. In this GitHub Universe 2026 session, join ...",
-      "published_at": "2026-11-07T15:00:51Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/VJBTPepfWUI/hqdefault.jpg"
+      "description": "The people building frontier AI models see early signals about where capabilities are heading and which developer skills and ...",
+      "published_at": "2026-11-14T16:14:52Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/eYPxL3pTylk/hqdefault.jpg"
     },
     {
-      "title": "Security in 60 Seconds: Vulnerability Prioritization with Dependabot",
-      "video_id": "2TmBPS4Ce-U",
+      "title": "Security in 60 Seconds: Malicious Dependencies",
+      "video_id": "2efsVBkgAeQ",
       "channel_title": "GitHub",
-      "description": "A scanner can tell you a package has a known CVE, but with hundreds of alerts, severity alone doesn't always tell you what ...",
-      "published_at": "2026-11-07T13:00:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2TmBPS4Ce-U/hqdefault.jpg"
+      "description": "A vulnerability is a mistake. Malware is on purpose. In this Security in 60 Seconds short, Carlin Cherry explains how attackers get ...",
+      "published_at": "2026-11-14T13:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2efsVBkgAeQ/hqdefault.jpg"
     },
     {
-      "title": "Open Source Friday: pgmq",
-      "video_id": "Z7OeIemikGQ",
+      "title": "LangChain Deep Agents",
+      "video_id": "PkB6_nSI0Hc",
       "channel_title": "GitHub",
-      "description": "Ali joins us to talk about pgmq, a lightweight message queue tool similar to AWS SQS and RSMQ but on Postgres. We'll take a ...",
-      "published_at": "2026-11-07T07:06:49Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Z7OeIemikGQ/hqdefault.jpg"
+      "description": "Deep Agents is an open source agent harness — an opinionated agent that runs out of the box. Extend, override, or replace any ...",
+      "published_at": "2026-11-14T08:53:56Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/PkB6_nSI0Hc/hqdefault.jpg"
     },
     {
-      "title": "A 3D printed pumpkin that tracks your GitHub Actions credits",
-      "video_id": "QcK2v3UmnlQ",
+      "title": "Meet Valkey | Open Source Friday",
+      "video_id": "RK3Qz0bh1cE",
       "channel_title": "GitHub",
-      "description": "What could be scarier at Halloween than your GitHub Actions credits running out? In this clip from the GitHub Podcast, Martin ...",
-      "published_at": "2026-11-06T18:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/QcK2v3UmnlQ/hqdefault.jpg"
+      "description": "Join us for Open Source Friday with Madelyn Olson, Valkey co-creator, maintainer, and Technical Steering Committee member.",
+      "published_at": "2026-11-14T07:15:19Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/RK3Qz0bh1cE/hqdefault.jpg"
     },
     {
-      "title": "Sketching with code in the age of AI",
-      "video_id": "dcLy_Tq8LO4",
+      "title": "How a personal AI productivity hack became Slack&#39;s internal tool",
+      "video_id": "3Qyd9cIuULA",
       "channel_title": "GitHub",
-      "description": "AI tools can now generate clean, functional output from a short prompt, but the question is no longer how to write code; it is how to ...",
-      "published_at": "2026-11-06T15:04:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/dcLy_Tq8LO4/hqdefault.jpg"
+      "description": "Frances Coronel, a product engineer at Slack, built a personal AI setup to work faster and shared it in a public channel. Engineers ...",
+      "published_at": "2026-11-13T18:00:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/3Qyd9cIuULA/hqdefault.jpg"
     },
     {
-      "title": "Humans set direction. Agents close the loop.",
-      "video_id": "BR65KdRfGvY",
+      "title": "Niels Provos on creating bcrypt, defending Google, and securing AI agents",
+      "video_id": "EJVwqt8EVOo",
       "channel_title": "GitHub",
-      "description": "The value of an agent isn't measured by how much code it writes, but by how much software work it finishes. In this GitHub ...",
-      "published_at": "2026-11-05T15:03:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/BR65KdRfGvY/hqdefault.jpg"
+      "description": "Sit down with legendary cybersecurity researcher Niels Provos as he reflects on three decades of breaking, building, and securing ...",
+      "published_at": "2026-11-13T15:00:18Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/EJVwqt8EVOo/hqdefault.jpg"
     },
     {
-      "title": "The critical PHP security flaw that broke the internet",
-      "video_id": "Mw7hGOxgIcY",
+      "title": "What is new in GitHub: October releases explained",
+      "video_id": "39ys3AdPzHo",
       "channel_title": "GitHub",
-      "description": "When AI-assisted security researchers proved that two unconfirmed PHP bugs could lead to arbitrary remote code execution, the ...",
-      "published_at": "2026-11-05T13:00:20Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Mw7hGOxgIcY/hqdefault.jpg"
+      "description": "October brought major updates across the GitHub ecosystem, but what do these changes actually mean for your team's ...",
+      "published_at": "2026-11-12T22:25:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/39ys3AdPzHo/hqdefault.jpg"
     },
     {
-      "title": "Get your skills recognized with GitHub Copilot verified proficiency",
-      "video_id": "aXK0wctLk5U",
+      "title": "Stop waiting on your own pull requests: GitHub stacked PRs in practice",
+      "video_id": "6bv4VZUM2kg",
       "channel_title": "GitHub",
-      "description": "Traditional technical certifications often require stepping away from daily projects to complete tests or multiple-choice questions.",
-      "published_at": "2026-11-04T15:44:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/aXK0wctLk5U/hqdefault.jpg"
+      "description": "Big pull requests slow everyone down, creating review bottlenecks, stalling feedback loops, and disrupting developer momentum.",
+      "published_at": "2026-11-12T15:03:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/6bv4VZUM2kg/hqdefault.jpg"
     },
     {
-      "title": "A new way to use GitHub Copilot in JetBrains IDEs",
-      "video_id": "uhQ-kFaFIFc",
+      "title": "What&#39;s worth building when AI can build anything?",
+      "video_id": "VY4jwwNF9No",
       "channel_title": "GitHub",
-      "description": "Discover a new way to work with GitHub Copilot inside your JetBrains IDE using JetBrains Air. Connect your existing Copilot ...",
-      "published_at": "2026-11-03T20:38:53Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/uhQ-kFaFIFc/hqdefault.jpg"
+      "description": "AI can build almost anything you ask it to, which makes a harder question unavoidable: what's actually worth building?",
+      "published_at": "2026-11-11T18:00:18Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VY4jwwNF9No/hqdefault.jpg"
     },
     {
-      "title": "How OpenClaw tracks issues without user telemetry",
-      "video_id": "rDILFdyGVNU",
+      "title": "Why GitHub stars don&#39;t pay the bills: inside commercial open source | S02E07 | The GitHub Podcast",
+      "video_id": "rbsXaIGQXMQ",
       "channel_title": "GitHub",
-      "description": "How do you support tens of millions of users without collecting a single piece of user telemetry? In this OpenClaw roundtable clip, ...",
-      "published_at": "2026-11-03T15:00:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/rDILFdyGVNU/hqdefault.jpg"
+      "description": "In this episode of The GitHub Podcast, Andrea Griffiths and GPS are joined by the co-authors of the annual State of Commercial ...",
+      "published_at": "2026-11-11T15:00:06Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rbsXaIGQXMQ/hqdefault.jpg"
     }
   ]
 }

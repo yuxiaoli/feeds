@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:06:04.936659",
+  "fetched_at": "2026-11-15T05:30:02.011161",
   "channel_id": "UCgLUl1WDoDXUtxPaZeSZHsw",
   "channel_title": "李自然说",
   "count": 10,
   "videos": [
+    {
+      "title": "世界的底层，可能只是幼儿园级别的规则",
+      "video_id": "94SOrzBDUY0",
+      "channel_title": "李自然说",
+      "description": "一只在格子纸上乱走的蚂蚁，一行算虫子数量的式子，一个小学生都会算的数字游戏：规则都简单到一两句话就能说完，长出来的 ...",
+      "published_at": "2026-11-12T23:30:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/94SOrzBDUY0/hqdefault.jpg"
+    },
     {
       "title": "认为AI赢不了人类，是我10年前犯的错误【TEDx】",
       "video_id": "wMotC6o6mZ8",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2025-07-25T04:43:34Z",
       "thumbnail_url": "https://i.ytimg.com/vi/9fP-LQwo85g/hqdefault.jpg"
-    },
-    {
-      "title": "现代功能医学让你年轻10岁：生物黑客的抗衰老技术栈",
-      "video_id": "jTBUoreQ11M",
-      "channel_title": "李自然说",
-      "description": "本期节目邀请到朱萧木老师来聊聊养生，一起揭秘顶级大佬的养生之道https://www.youtube.com/@XiaoMuZhu朱萧木感谢全球高 ...",
-      "published_at": "2025-06-10T08:11:59Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jTBUoreQ11M/hqdefault.jpg"
     }
   ]
 }

@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-08T05:05:36.477986",
+  "fetched_at": "2026-11-15T05:29:32.263403",
   "channel_id": "UCGWYKICLOE8Wxy7q3eYXmPA",
   "channel_title": "Best Partners TV",
   "count": 10,
   "videos": [
     {
-      "title": "Anthropic开源FlashProve：给大模型验明正身​ | FlashProve | Anthropic | 可证明推理 | 零知识证明 | zkSNARK | 形式化验证 | Lean",
-      "video_id": "9LhMsk6_1JU",
+      "title": "【分享】《过来人》（黄仁勋版）| 黄仁勋、乔布斯、贝多芬、马斯克、李白、杜甫、苏轼出演 |  AI MV",
+      "video_id": "ErJ87ZIyJW8",
       "channel_title": "最佳拍档",
-      "description": "Anthropic 前沿红队联合EPFL、MIT、StarkWare 开源了FlashProve，用零知识简洁论证为大模型的每次回答出一份密码学证明。",
-      "published_at": "2026-11-07T12:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/9LhMsk6_1JU/hqdefault.jpg"
+      "description": "歌名：过来人（黄仁勋版） 作者：PixelAIGC 歌词：Codex 音乐：Suno 6.0 图片：Gpt-image-2.5 视频：MiniMax H3 Design ...",
+      "published_at": "2026-11-14T13:37:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ErJ87ZIyJW8/hqdefault.jpg"
     },
     {
-      "title": "Vercel 创始人：一人加智能体，撑起万亿公司​ |  Vercel | Guillermo Rauch | Next.js | 代码智能体 | AI编程 | 无头架构 | MCP协议 |",
-      "video_id": "yE4ByiABZnI",
+      "title": "卡普：你付费的模型，正在用你的数据训练对手 | Palantir | 亚历克斯·卡普 | 沃尔特·艾萨克森 | AI数据主权 | 本体论 | Ontology | AI监控 |财富税 | 人工智能伦理",
+      "video_id": "AuB2sB1QmZw",
       "channel_title": "最佳拍档",
-      "description": "Vercel 创始人吉列尔莫·劳赫在Delphi 播客里聊了一场关于\"下一代基础设施\"的长谈。他从团队把底层从AWS 偷偷迁到Vercel 的插曲 ...",
-      "published_at": "2026-11-07T00:00:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yE4ByiABZnI/hqdefault.jpg"
+      "description": "Palantir掌门人亚历克斯·卡普在艾萨克森的对谈里，把AI时代最难回避的几件事摊开了：企业花钱买大模型，专有数据却在替对手 ...",
+      "published_at": "2026-11-14T12:00:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/AuB2sB1QmZw/hqdefault.jpg"
     },
     {
-      "title": "意识会不会在算法里醒来？| 意识 | 机器意识 | Joscha Bach | Transformer | 因果模式 | 整合信息理论 | 自组织学习 | 表征收敛 | 大语言模型 | 哲学僵尸",
-      "video_id": "WMD90rttSaw",
+      "title": "CASPA峰会实录：半导体行业的定价权、瓶颈与自研芯片 | 半导体 | CASPA | 定价权 | 供应链瓶颈 | HBM | 英伟达 | 算力基础设施 | 迪伦·帕特尔 | 史黛西·拉斯贡",
+      "video_id": "YecsXDxyd7o",
       "channel_title": "最佳拍档",
-      "description": "Joscha Bach 提出一个大胆假设：意识未必比Transformer 复杂很多。他从现有意识理论的内部矛盾切入，用金钱、《我的世界》、 ...",
-      "published_at": "2026-11-06T12:00:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/WMD90rttSaw/hqdefault.jpg"
+      "description": "CASPA第35届年度会议CEO峰会上，SemiAnalysis创始人迪伦·帕特尔与伯恩斯坦资深分析师史黛西·拉斯贡围绕半导体行业现状展开 ...",
+      "published_at": "2026-11-13T12:00:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YecsXDxyd7o/hqdefault.jpg"
     },
     {
-      "title": "天篷元帅被贬下凡真相记录",
-      "video_id": "DMvfycm9zPc",
+      "title": "达利奥·阿莫代伊：从功利主义少年到Anthropic掌门人 | Dario Amodei | Anthropic | Claude | AI安全 | OpenAI | 奇点 | 末日论者 | 睾丸癌",
+      "video_id": "88vhuI9i0V8",
       "channel_title": "最佳拍档",
-      "description": "",
-      "published_at": "2026-11-06T08:10:54Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/DMvfycm9zPc/hqdefault.jpg"
+      "description": "本期节目聚焦Anthropic创始人兼CEO达利奥·阿莫代伊——硅谷最具争议的AI巨头。通过纽约时报深度报道的一手素材，我们沿时间 ...",
+      "published_at": "2026-11-13T00:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/88vhuI9i0V8/hqdefault.jpg"
     },
     {
-      "title": "Supabase联合创始人：当人人都能开发软件时，会发生什么？|  Supabase | Lightcone | 个人数据库 | Postgres | AI编程 | 创造者经济 | 开源数据库",
-      "video_id": "jX1-1iR-HBA",
+      "title": "探访中国版Stargate：乌兰察布的800MW AI数据中心 | Stargate | 内蒙古乌兰察布 | Envision远景 | 800V DC | 固态变压器SST | 冷却设计 | 源网荷储",
+      "video_id": "0VXWxadDwSQ",
       "channel_title": "最佳拍档",
-      "description": "Supabase 联合创始人兼CEO 保罗·科普尔斯通在YC 合伙人主持的Lightcone 播客上，分享了数据库行业在AI 时代的剧变——1300 ...",
-      "published_at": "2026-11-06T00:00:12Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jX1-1iR-HBA/hqdefault.jpg"
+      "description": "SemiAnalysis 团队2026年9月实地探访了中国内蒙古乌兰察布的Galaxy AI 数据中心园区——这座规划800MW IT容量的园区，规模与 ...",
+      "published_at": "2026-11-12T12:00:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0VXWxadDwSQ/hqdefault.jpg"
     },
     {
-      "title": "鸿门宴历史事件监控视频，最新考古发现出土【彩色版】",
-      "video_id": "qcLNega8K7o",
+      "title": "我是如何用AI剪视频的，本视频完全由AI制作。",
+      "video_id": "wpqlbjpJ9Qg",
       "channel_title": "最佳拍档",
-      "description": "这是用Kling直出的带颜色的原版.",
-      "published_at": "2026-11-05T13:09:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/qcLNega8K7o/hqdefault.jpg"
+      "description": "PS：本视频根据我的实际工作情况，所有内容完全由AI自动完成，包括画面、配乐、音效、字幕、导出。 提示词：做一个我如何用AI ...",
+      "published_at": "2026-11-12T08:36:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/wpqlbjpJ9Qg/hqdefault.jpg"
     },
     {
-      "title": "鸿门宴历史事件监控视频，最新考古发现出土",
-      "video_id": "mUtB1pbEvOk",
+      "title": "Claude Fable 5.2 发布，1000 Agent 30小时搞定费马大定理​ | Fable 5.2 | Opus 5.5 | Mythos 5.2 | AI IPO | AI Agent",
+      "video_id": "qm3Q5iY8Umg",
       "channel_title": "最佳拍档",
-      "description": "最近AI历史监控视频挺火的，搞了一天，尝试用Kling做了一个，不得不说，AI视频还是太贵了.",
-      "published_at": "2026-11-05T13:03:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/mUtB1pbEvOk/hqdefault.jpg"
+      "description": "Anthropic 于2026年11月9日发布Claude Fable 5.2 和Mythos 5.2 双旗舰模型，在FrontierCode 2.0 等基准测试中全线压过Opus 5.5 ...",
+      "published_at": "2026-11-12T00:00:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/qm3Q5iY8Umg/hqdefault.jpg"
     },
     {
-      "title": "比尔·阿克曼：永久资本是投资人最大的优势吗​ | 巴菲特 | 永久资本 | 价值投资 | 潘兴广场 | 集中持股 | 时间套利 | AI | 脑机接口 | 股东维权",
-      "video_id": "gw-mzpVQTTI",
+      "title": "黄仁勋承认婚外情，黄乐是谁？| 48亿美元算力采购与AI泡沫争议 | 黄仁勋 | 英伟达 | Megaspeed | AI泡沫 | 48亿美元算力采购 | 算力出海 | 英伟达接班人| 间谍疑云",
+      "video_id": "2QY-fNPjyjo",
       "channel_title": "最佳拍档",
-      "description": "「小巴菲特」比尔·阿克曼做客全球最大主权基金掌门人尼古拉·坦根的播客，聊了整整一个小时。他的组合只有12到14个投资，却做 ...",
-      "published_at": "2026-11-05T12:00:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/gw-mzpVQTTI/hqdefault.jpg"
+      "description": "2026年11月8日，英伟达CEO黄仁勋公开承认婚外情，董事会同步启动独立调查。事件牵出新加坡算力公司Megaspeed，这家从 ...",
+      "published_at": "2026-11-11T12:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2QY-fNPjyjo/hqdefault.jpg"
     },
     {
-      "title": "硅谷正在变成疯人院 | AI创业 | turbopuffer | Brie Wolfson | 雄心霸凌 | 远程办公 | 创业文化 | Cursor | Notion | 一家不想融钱的AI公司",
-      "video_id": "pzbfGBNZ0Bo",
+      "title": "【分享】清流资本合伙人刘博谈具身智能投资 | 大北窑14F对谈 | 投中网",
+      "video_id": "anwkin27sXU",
       "channel_title": "最佳拍档",
-      "description": "2026年的硅谷正处在极端加速的状态里：一年300天新增311家独角兽，AI拿走全球64%的风投，融资、发布、工时都在刷新纪录， ...",
-      "published_at": "2026-11-05T00:00:37Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pzbfGBNZ0Bo/hqdefault.jpg"
+      "description": "本片已征得清流资本授权公开。",
+      "published_at": "2026-11-11T04:00:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/anwkin27sXU/hqdefault.jpg"
     },
     {
-      "title": "如果AGI三年内到来，读博和终身教职还有意义吗 | AGI | Anthropic | 人工智能 | Claude | AI职业规划 | 读博还值得吗 | AI安全 | AI for Science",
-      "video_id": "kE8x3IUywNo",
+      "title": "长上下文不重要 | 英伟达 | 上下文压缩 | EoCC | SAC | SSSM | 语义状态空间模型 | RULER | KV Cache ",
+      "video_id": "DrIX-EuvQjA",
       "channel_title": "最佳拍档",
-      "description": "Anthropic科学家、扩散模型早期研究者雅沙·索尔-迪克斯坦在斯坦福大学物理学与AI会议上的演讲近期引发热议。过去十年，最大 ...",
-      "published_at": "2026-11-04T12:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/kE8x3IUywNo/hqdefault.jpg"
+      "description": "2026年11月，英伟达实验室发表论文《You don't need long context》，通过三种上下文管理策略（全历史基线FHA、对话结束 ...",
+      "published_at": "2026-11-11T00:00:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DrIX-EuvQjA/hqdefault.jpg"
     }
   ]
 }

@@ -1,16 +1,64 @@
 {
-  "fetched_at": "2026-11-08T05:05:43.002917",
+  "fetched_at": "2026-11-15T05:29:38.760717",
   "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
   "channel_title": "IBM Technology",
   "count": 10,
   "videos": [
     {
-      "title": "AI fixes AI in MIT study, Mistral&#39;s open model &amp; Google Genie 4",
-      "video_id": "x_5JijpzprU",
+      "title": "Security&#39;s New Reality Check",
+      "video_id": "sZg4uJnU9rU",
       "channel_title": "IBM Technology",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~Rz77ywquX How close are we to AI that can ...",
-      "published_at": "2026-11-06T09:30:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/x_5JijpzprU/hqdefault.jpg"
+      "description": "Everyone's a target. The question isn't if you'll be breached—it's how fast you can contain it. Learn the containment-first security ...",
+      "published_at": "2026-11-14T05:00:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sZg4uJnU9rU/hqdefault.jpg"
+    },
+    {
+      "title": "Huang&#39;s Nvidia Legacy",
+      "video_id": "4pjeaeK4S9o",
+      "channel_title": "IBM Technology",
+      "description": "Jensen Huang built Nvidia over 30 years with relentless passion. Can anyone replace him? Explore the challenge facing AI's ...",
+      "published_at": "2026-11-13T17:00:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/4pjeaeK4S9o/hqdefault.jpg"
+    },
+    {
+      "title": "Jensen Huang exits NVIDIA &amp; does Claude Fable 5.2 count as AGI?",
+      "video_id": "Az2aRR51fDU",
+      "channel_title": "IBM Technology",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~MikQp78Aa Who can replace a founder like Jensen ...",
+      "published_at": "2026-11-13T09:30:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Az2aRR51fDU/hqdefault.jpg"
+    },
+    {
+      "title": "Why AI Agents Need RAG + Observability",
+      "video_id": "hvnPWgfmvyI",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about Why Observability Is Essential for AI Agents here → https://ibm.biz/~MBafoTJOL Your AI agent knows the ...",
+      "published_at": "2026-11-12T12:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/hvnPWgfmvyI/hqdefault.jpg"
+    },
+    {
+      "title": "The $6B Binance heist, Meta’s AI bug tests and looming quantum deadlines",
+      "video_id": "NuL5VFS8Prs",
+      "channel_title": "IBM Technology",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~93M8GNpAP Hackers spent months planning a ...",
+      "published_at": "2026-11-11T09:30:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/NuL5VFS8Prs/hqdefault.jpg"
+    },
+    {
+      "title": "What Is Model Distillation? How Smaller AI Models Learn",
+      "video_id": "4uvq8Cz3A7Y",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about Knowledge Distillation here → https://ibm.biz/~9OAE6ZHmW Small AI models can learn from much larger ones.",
+      "published_at": "2026-11-10T12:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/4uvq8Cz3A7Y/hqdefault.jpg"
+    },
+    {
+      "title": "Spec-Driven Development vs. Waterfall: What&#39;s Different for AI Coding?",
+      "video_id": "GpZ5T51jE4U",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about Spec-Driven Development here → https://ibm.biz/~zVL5K4NRM AI coding is making software specifications ...",
+      "published_at": "2026-11-09T12:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/GpZ5T51jE4U/hqdefault.jpg"
     },
     {
       "title": "Are Vector Databases Still Needed? RAG, AI Agents &amp; Search",
@@ -19,30 +67,6 @@
       "description": "Learn more about Vector Databases here → https://ibm.biz/~aHY62ka9p Do AI applications still need vector databases?",
       "published_at": "2026-11-05T12:00:09Z",
       "thumbnail_url": "https://i.ytimg.com/vi/rXFV1ivDe6c/hqdefault.jpg"
-    },
-    {
-      "title": "Did the Knicks’ phishing test go too far? Plus, hackers pose as IT in Teams",
-      "video_id": "c5n94VqXZAw",
-      "channel_title": "IBM Technology",
-      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~vrweMGEy6 Click to claim your free Knicks ...",
-      "published_at": "2026-11-04T10:00:20Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/c5n94VqXZAw/hqdefault.jpg"
-    },
-    {
-      "title": "Can Your AI Use Sensitive Data Safely? 5 Capabilities You Need",
-      "video_id": "jnP9AgtX0qo",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Digital Sovereignty here → https://ibm.biz/~Wxx0y9d9w Sensitive data makes AI powerful, but also risky.",
-      "published_at": "2026-11-03T12:00:36Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jnP9AgtX0qo/hqdefault.jpg"
-    },
-    {
-      "title": "Context-Aware Coding: Give AI Agents the Right Context",
-      "video_id": "EkdIZXDnRK8",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Agentic Coding here → https://ibm.biz/~YeRLqinv2 A good prompt isn't enough for good AI code. Legare ...",
-      "published_at": "2026-11-02T12:00:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/EkdIZXDnRK8/hqdefault.jpg"
     },
     {
       "title": "When Security Patches Leak",
@@ -59,30 +83,6 @@
       "description": "AI is forcing teams to revisit abandoned code. What dependencies are lurking? Time to modernize your stack before ...",
       "published_at": "2026-10-30T16:00:33Z",
       "thumbnail_url": "https://i.ytimg.com/vi/hOVaubDnu5A/hqdefault.jpg"
-    },
-    {
-      "title": "What Is Quantization? How AI Models Get Smaller &amp; Faster",
-      "video_id": "mmns33BsBcY",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Quantization here → https://ibm.biz/~NdqpU881V Huge AI models come with huge memory requirements.",
-      "published_at": "2026-10-29T11:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/mmns33BsBcY/hqdefault.jpg"
-    },
-    {
-      "title": "AI Home Security Threat",
-      "video_id": "4ivd3zRiuys",
-      "channel_title": "IBM Technology",
-      "description": "Hackers can hijack AI agents through email. Learn how attackers exploit home AI systems and what threats lie ahead.",
-      "published_at": "2026-10-23T17:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/4ivd3zRiuys/hqdefault.jpg"
-    },
-    {
-      "title": "Mapping Cyber Attack Paths⚠️",
-      "video_id": "2-KIcgIpCgw",
-      "channel_title": "IBM Technology",
-      "description": "Patching isn't enough. Discover how AI maps attack paths to your most valuable data—and why understanding the route matters ...",
-      "published_at": "2026-10-21T16:00:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2-KIcgIpCgw/hqdefault.jpg"
     }
   ]
 }

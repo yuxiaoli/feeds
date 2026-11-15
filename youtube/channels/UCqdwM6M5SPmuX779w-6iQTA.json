@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:06:13.177492",
+  "fetched_at": "2026-11-15T05:30:10.551501",
   "channel_id": "UCqdwM6M5SPmuX779w-6iQTA",
   "channel_title": "Joma Clips",
   "count": 10,
   "videos": [
+    {
+      "title": "Me reacting to the Chinese Spy news",
+      "video_id": "rsQV115HRPY",
+      "channel_title": "Joma Clips",
+      "description": "Full video on @Joma Tech https://youtu.be/YRddOEtlnEk?si=SwCvOwNEW4tLLxRv.",
+      "published_at": "2026-11-13T02:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rsQV115HRPY/hqdefault.jpg"
+    },
     {
       "title": "Me reacting to the Binance Hack",
       "video_id": "9XOKC9_7lV8",
@@ -75,14 +83,6 @@
       "description": "Full video on @JomaTech https://youtu.be/YRddOEtlnEk?si=WVqL18nkf_ypLrIK.",
       "published_at": "2026-05-05T03:08:10Z",
       "thumbnail_url": "https://i.ytimg.com/vi/LA2znolAFGU/hqdefault.jpg"
-    },
-    {
-      "title": "Joma Tech - Founder Mode [Official Music Video]",
-      "video_id": "T1A4CpaoeSA",
-      "channel_title": "Joma Clips",
-      "description": "Full video on @Joma Tech https://www.youtube.com/watch?v=YRddOEtlnEk.",
-      "published_at": "2025-09-25T07:35:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/T1A4CpaoeSA/hqdefault.jpg"
     }
   ]
 }

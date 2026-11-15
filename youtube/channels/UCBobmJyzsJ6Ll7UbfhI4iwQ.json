@@ -1,9 +1,81 @@
 {
-  "fetched_at": "2026-11-08T05:05:30.259227",
+  "fetched_at": "2026-11-15T05:29:25.705526",
   "channel_id": "UCBobmJyzsJ6Ll7UbfhI4iwQ",
   "channel_title": "Unreal Engine",
   "count": 10,
   "videos": [
+    {
+      "title": "Epic AI MegaJam | Lana Lux",
+      "video_id": "vTJkpAGdHlI",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as we sit down with Lana Lux to break down their MegaJam project, walk through how they built it, and discuss what it has ...",
+      "published_at": "2026-11-14T21:10:56Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/vTJkpAGdHlI/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam | Stefan 3D",
+      "video_id": "HNW5kXNBE5g",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as Stefan 3D walks us through their MegaJam project, from how they got started and what tools they used, to breaking ...",
+      "published_at": "2026-11-14T16:18:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/HNW5kXNBE5g/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam | Tripo",
+      "video_id": "gjEN2tSqESs",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as Tripo walks through how their services provide AI 3D model generation for Unreal Engine and UEFN. They'll demo how ...",
+      "published_at": "2026-11-13T21:07:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/gjEN2tSqESs/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam | Meshy",
+      "video_id": "_RTIUm2ckSE",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as Meshy shows us how their AI 3D creation platform takes you from an idea to 3D asset in minutes. They'll demo how to ...",
+      "published_at": "2026-11-13T18:57:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/_RTIUm2ckSE/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam | Fal.ai",
+      "video_id": "2mmltqQ0r50",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as Apek Panigrahi from Fal.ai shows what agentic game development looks like in practice: directing a crew of AI agents ...",
+      "published_at": "2026-11-13T17:07:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2mmltqQ0r50/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam | NetApp",
+      "video_id": "J5pkG6OHvOA",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as we sit down with folks from NetApp and AWS to talk us through how their services prepare build agents in seconds, ...",
+      "published_at": "2026-11-12T23:52:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/J5pkG6OHvOA/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam | Diversion",
+      "video_id": "35ok5yHUTW8",
+      "channel_title": "Unreal Engine",
+      "description": "Join us as we sit down with Diversion to talk us through how their cloud-based version control is built for game devs and AI ...",
+      "published_at": "2026-11-12T18:52:08Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/35ok5yHUTW8/hqdefault.jpg"
+    },
+    {
+      "title": "Epic AI MegaJam: Kickoff, Theme Reveal, &amp; MCP Integration in UEFN and UE5.9 Preview",
+      "video_id": "dGsmeRAb4cE",
+      "channel_title": "Unreal Engine",
+      "description": "Join us for the Epic AI MegaJam Kickoff livestream ahead of the official start date on November 12th. We'll cover what the Epic AI ...",
+      "published_at": "2026-11-11T19:55:14Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/dGsmeRAb4cE/hqdefault.jpg"
+    },
+    {
+      "title": "Find and Fix Performance Issues with UEFN Profiling | Creating in Fortnite",
+      "video_id": "yiJLQSCz8A8",
+      "channel_title": "Unreal Engine",
+      "description": "Is your island hitching, running out of memory, or struggling on mobile? Join us for a tour of the profiling tools we've added to ...",
+      "published_at": "2026-11-10T18:53:47Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/yiJLQSCz8A8/hqdefault.jpg"
+    },
     {
       "title": "How The Coalition Brought Gears of War: E-Day to Life in Unreal Engine 5 | Inside Unreal",
       "video_id": "S91UEeVdspo",
@@ -11,78 +83,6 @@
       "description": "Join Colin Penty, Phil Cousins, and Kate Rayner from The Coalition as they break down the development of Gears of War: E-Day.",
       "published_at": "2026-11-05T22:00:21Z",
       "thumbnail_url": "https://i.ytimg.com/vi/S91UEeVdspo/hqdefault.jpg"
-    },
-    {
-      "title": "UEFN Student Bootcamp Project Showcase | Creating in Fortnite",
-      "video_id": "Epqk_HsHf88",
-      "channel_title": "Unreal Engine",
-      "description": "Go behind the scenes with creators from the UEFN Student Bootcamp. Hosts Dan Hutnik and Matthew Zanazzo (Immature Gamer) ...",
-      "published_at": "2026-11-03T22:09:46Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Epqk_HsHf88/hqdefault.jpg"
-    },
-    {
-      "title": "NO LAW | Developer Interview | Unreal Engine",
-      "video_id": "Iz1JkX3xJoc",
-      "channel_title": "Unreal Engine",
-      "description": "Watch this video and discover how Neon Giant used UE5 to craft NO LAW, a first-person cyber-noir immersive shooter with ...",
-      "published_at": "2026-11-03T14:58:42Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Iz1JkX3xJoc/hqdefault.jpg"
-    },
-    {
-      "title": "The Unreal Engine Student Showcase 2026",
-      "video_id": "ZXQa3LEHfwI",
-      "channel_title": "Unreal Engine",
-      "description": "Watch the Unreal Engine Student Showcase 2026 to get a glimpse at some of the best student-created content we've seen this ...",
-      "published_at": "2026-11-02T21:04:51Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ZXQa3LEHfwI/hqdefault.jpg"
-    },
-    {
-      "title": "Epic MegaJam 2025 Winner Highlights",
-      "video_id": "Vm1iw8sAQ7Q",
-      "channel_title": "Unreal Engine",
-      "description": "Check out these incredible games from last year's MegaJam.",
-      "published_at": "2026-11-01T18:12:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Vm1iw8sAQ7Q/hqdefault.jpg"
-    },
-    {
-      "title": "Say hello to the Epic MegaJam 2025 Winners",
-      "video_id": "TXS3-wdwBt0",
-      "channel_title": "Unreal Engine",
-      "description": "Check out these incredible games from last year's MegaJam🕹️ Get involved this year online or in-person! Sign ups for the ...",
-      "published_at": "2026-11-01T15:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/TXS3-wdwBt0/hqdefault.jpg"
-    },
-    {
-      "title": "Getting Started with Megalights in Unreal Engine 5.8 I Epic Games Education Webinar",
-      "video_id": "LPKz7gH-T0U",
-      "channel_title": "Unreal Engine",
-      "description": "Discover how MegaLights in Unreal Engine 5.8 can transform the way you light your environments with thousands of dynamic, ...",
-      "published_at": "2026-10-28T15:45:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/LPKz7gH-T0U/hqdefault.jpg"
-    },
-    {
-      "title": "Turning Music into Playable Worlds with SoWhen? | Creating in Fortnite",
-      "video_id": "5sCuFhm3V5s",
-      "channel_title": "Unreal Engine",
-      "description": "Join the SoWhen? team for a look at how the Paris createch turns music artists' worlds into playable experiences in Fortnite, from ...",
-      "published_at": "2026-10-27T21:30:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/5sCuFhm3V5s/hqdefault.jpg"
-    },
-    {
-      "title": "Fast-paced action RPG Phantom Blade Zero takes full advantage of Unreal Engine 5",
-      "video_id": "itZ04ZHWUKg",
-      "channel_title": "Unreal Engine",
-      "description": "Fast-paced action RPG Phantom Blade Zero takes full advantage of Unreal Engine 5 to achieve scale and quality with S-Game's ...",
-      "published_at": "2026-10-27T15:59:32Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/itZ04ZHWUKg/hqdefault.jpg"
-    },
-    {
-      "title": "See Zebra Sample in Action: Live Animation Demo in UE5.8 with Jeff Gabor | Inside Unreal",
-      "video_id": "w0-iU6EBhrY",
-      "channel_title": "Unreal Engine",
-      "description": "Join Principal Animator Jeff Gabor for a live animation demo in UE5.8 using the Zebra Character and Rig from the free Zebra ...",
-      "published_at": "2026-10-22T20:53:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/w0-iU6EBhrY/hqdefault.jpg"
     }
   ]
 }

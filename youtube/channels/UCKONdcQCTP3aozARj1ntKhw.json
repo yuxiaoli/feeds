@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:40.816814",
+  "fetched_at": "2026-11-15T05:29:36.637662",
   "channel_id": "UCKONdcQCTP3aozARj1ntKhw",
   "channel_title": "Warp",
   "count": 10,
   "videos": [
+    {
+      "title": "How to fix the code review bottleneck (full walkthrough)",
+      "video_id": "uPCH2axUpbc",
+      "channel_title": "Warp",
+      "description": "Try Warp Factories with free credits for qualifying teams: warp.dev/get-started Resources • Blog post, \"Addressing the code review ...",
+      "published_at": "2026-11-12T00:19:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/uPCH2axUpbc/hqdefault.jpg"
+    },
     {
       "title": "Warp Factories complete walkthrough",
       "video_id": "gdFqUnD19lw",
@@ -75,14 +83,6 @@
       "description": "Try Warp Factories: warp.dev/get-started DevEx Engineer Sathvik Vangavolu shows how to configure software factories as code ...",
       "published_at": "2026-10-28T17:00:30Z",
       "thumbnail_url": "https://i.ytimg.com/vi/GRs7VeI7M94/hqdefault.jpg"
-    },
-    {
-      "title": "What it takes to build a software factory",
-      "video_id": "x-PK3yx_MJg",
-      "channel_title": "Warp",
-      "description": "Try Warp Factories: https://www.warp.dev/factories Software factories are the next step after interactive coding agents.",
-      "published_at": "2026-10-19T19:57:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/x-PK3yx_MJg/hqdefault.jpg"
     }
   ]
 }

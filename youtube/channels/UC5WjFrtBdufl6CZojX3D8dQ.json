@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-08T05:05:25.163975",
+  "fetched_at": "2026-11-15T05:29:20.639641",
   "channel_id": "UC5WjFrtBdufl6CZojX3D8dQ",
   "channel_title": "Tesla",
   "count": 10,
   "videos": [
+    {
+      "title": "Cybertruck RC Racer",
+      "video_id": "ri8_DNt5HY0",
+      "channel_title": "Tesla",
+      "description": "",
+      "published_at": "2026-11-12T20:14:06Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ri8_DNt5HY0/hqdefault.jpg"
+    },
+    {
+      "title": "Bringing Megapack Online Faster",
+      "video_id": "3Pdpo0Ps4kI",
+      "channel_title": "Tesla",
+      "description": "Tesla's Controller-Hardware-In-the-Loop (CHIL) is key to bringing Megapack sites online faster CHIL allows us to simulate the ...",
+      "published_at": "2026-11-11T03:45:49Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/3Pdpo0Ps4kI/hqdefault.jpg"
+    },
     {
       "title": "Tesla Argentina Launch",
       "video_id": "FP25dmOnKb8",
@@ -67,22 +83,6 @@
       "description": "A closer look at Roadster's display. Inspired by fighter jet cockpits, Roadster's interface was designed around the pilot.",
       "published_at": "2026-10-24T19:36:39Z",
       "thumbnail_url": "https://i.ytimg.com/vi/fdFyXTdJPLA/hqdefault.jpg"
-    },
-    {
-      "title": "Roadster Encore",
-      "video_id": "qFpRyEg2y5k",
-      "channel_title": "Tesla",
-      "description": "",
-      "published_at": "2026-10-22T01:05:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/qFpRyEg2y5k/hqdefault.jpg"
-    },
-    {
-      "title": "Tesla Q3 2026 Financial Results and Q&amp;A Webcast",
-      "video_id": "tFezqXBF-gw",
-      "channel_title": "Tesla",
-      "description": "",
-      "published_at": "2026-10-21T22:39:01Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/tFezqXBF-gw/hqdefault.jpg"
     }
   ]
 }

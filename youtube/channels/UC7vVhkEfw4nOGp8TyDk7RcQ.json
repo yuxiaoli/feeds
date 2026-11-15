@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:27.369855",
+  "fetched_at": "2026-11-15T05:29:22.804622",
   "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
   "channel_title": "Boston Dynamics",
   "count": 10,
   "videos": [
+    {
+      "title": "Atlas on a Roll | Classical Motor Controls and Whole-Body RL | Boston Dynamics",
+      "video_id": "NL65Awuv8gU",
+      "channel_title": "Boston Dynamics",
+      "description": "Robots in the real world experience challenges and conditions we can't always anticipate or recreate in the lab, so we have to get ...",
+      "published_at": "2026-11-09T15:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/NL65Awuv8gU/hqdefault.jpg"
+    },
     {
       "title": "The gripper sucks #bostondynamics  #robot",
       "video_id": "5bvjSRy76GM",
@@ -75,14 +83,6 @@
       "description": "Mariana Minerals is the world's first software-first mining company, using rich data sources from the field to optimize their ...",
       "published_at": "2026-07-22T13:59:31Z",
       "thumbnail_url": "https://i.ytimg.com/vi/KywMP9_SyRg/hqdefault.jpg"
-    },
-    {
-      "title": "Atlas&#39; Journey to FIFA World Cup 2026™ | Boston Dynamics",
-      "video_id": "cCNkgD3qXvg",
-      "channel_title": "Boston Dynamics",
-      "description": "Following Atlas' first-of-its-kind live performance at the FIFA World Cup 2026™, we caught up with Seth Davis, senior program ...",
-      "published_at": "2026-07-15T13:56:50Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/cCNkgD3qXvg/hqdefault.jpg"
     }
   ]
 }

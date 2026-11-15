@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-11-08T05:05:31.639458",
+  "fetched_at": "2026-11-15T05:29:27.128739",
   "channel_id": "UCE_M8A5yxnLfW0KghEeajjw",
   "channel_title": "Apple",
   "count": 10,
   "videos": [
+    {
+      "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
+      "video_id": "Sp54mxnWjUM",
+      "channel_title": "Apple",
+      "description": "Watch the new Apple Holiday Film about a parents' gift that helps their son rediscover his creativity. Sometimes all it takes to ...",
+      "published_at": "2026-11-12T08:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Sp54mxnWjUM/hqdefault.jpg"
+    },
+    {
+      "title": "Created live on Mac: “Surrender” by Labrinth",
+      "video_id": "YaPx9scLwfk",
+      "channel_title": "Apple",
+      "description": "One song. In one night. Created live on the new MacBook Pro with PROLED XDR Display and Touch. Multiplatinum artist Labrinth ...",
+      "published_at": "2026-11-10T22:15:59Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YaPx9scLwfk/hqdefault.jpg"
+    },
+    {
+      "title": "Apple Pay: The fast, easy, and secure way to pay.",
+      "video_id": "miUjxZ2ASRs",
+      "channel_title": "Apple",
+      "description": "Apple Pay is a fast, easy, and secure way to pay with iPhone. No digging for cards. Just double-click the side button, glance at ...",
+      "published_at": "2026-11-09T17:25:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/miUjxZ2ASRs/hqdefault.jpg"
+    },
     {
       "title": "Apple Card: Apply and use in minutes",
       "video_id": "1JiNcQ-BbFc",
@@ -59,30 +83,6 @@
       "description": "The new iPad mini is thinner, lighter, and ultraportable* — now with an 8.5-inch Super Retina XDR display with OLED for deeper ...",
       "published_at": "2026-10-26T13:17:04Z",
       "thumbnail_url": "https://i.ytimg.com/vi/3pQYJ_Um7YI/hqdefault.jpg"
-    },
-    {
-      "title": "Introducing the new iPad mini with OLED display",
-      "video_id": "x5h1JykMcFU",
-      "channel_title": "Apple",
-      "description": "Introducing the all-new thinner and lighter iPad mini. Featuring a stunning OLED display for deeper blacks and brilliant brights, ...",
-      "published_at": "2026-10-26T13:07:59Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/x5h1JykMcFU/hqdefault.jpg"
-    },
-    {
-      "title": "The new Apple HomeView: Keep the whole home connected, entertained, and in the know.",
-      "video_id": "QeQAXuQpGEA",
-      "channel_title": "Apple",
-      "description": "The new Apple HomeView is designed for life at home, with privacy built in to keep personal data private — for everyone who ...",
-      "published_at": "2026-10-13T13:29:22Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/QeQAXuQpGEA/hqdefault.jpg"
-    },
-    {
-      "title": "The new Apple TV 4K: The ultimate cinematic experience.",
-      "video_id": "bNdmGYamiWM",
-      "channel_title": "Apple",
-      "description": "Apple TV 4K delivers the ultimate cinematic experience with 4K picture in Dolby Vision and HDR10+. The new, more powerful Siri ...",
-      "published_at": "2026-10-13T13:23:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/bNdmGYamiWM/hqdefault.jpg"
     }
   ]
 }

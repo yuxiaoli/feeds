@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:28.908273",
+  "fetched_at": "2026-11-15T05:29:24.219363",
   "channel_id": "UC8xuHaE2iu7bQMdt08lG6oA",
   "channel_title": "noah.bowman",
   "count": 10,
   "videos": [
+    {
+      "title": "November 8, 2026",
+      "video_id": "1okGzoehU9E",
+      "channel_title": "noah.bowman",
+      "description": "",
+      "published_at": "2026-11-09T03:01:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/1okGzoehU9E/hqdefault.jpg"
+    },
     {
       "title": "This might be the smallest car I’ve ever filmed. But watch how it turns out.🎥🏁 #rccar #supercar",
       "video_id": "ak6t7mtDNwE",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-10-18T19:41:40Z",
       "thumbnail_url": "https://i.ytimg.com/vi/1dwaX8GY-_0/hqdefault.jpg"
-    },
-    {
-      "title": "This R34 GT-R deserves to be heard and seen. @LetaGTaylor  #gtr #skyline #r34 #videography",
-      "video_id": "I09-c0yF1Zw",
-      "channel_title": "noah.bowman",
-      "description": "",
-      "published_at": "2026-10-16T23:56:51Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I09-c0yF1Zw/hqdefault.jpg"
     }
   ]
 }

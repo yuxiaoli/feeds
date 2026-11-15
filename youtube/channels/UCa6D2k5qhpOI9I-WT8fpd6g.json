@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:58.902728",
+  "fetched_at": "2026-11-15T05:29:55.759104",
   "channel_id": "UCa6D2k5qhpOI9I-WT8fpd6g",
   "channel_title": "技术爬爬虾  TechShrimp",
   "count": 10,
   "videos": [
+    {
+      "title": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？#AI #Agent #Claude #Antropic #编程 #科技 #计算机",
+      "video_id": "VYod5Q7c2k8",
+      "channel_title": "技术爬爬虾  TechShrimp",
+      "description": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 00:00 引言00:44 接入国产模型02:34 基础使用11:44 UI进阶16:33 会话 ...",
+      "published_at": "2026-11-08T09:58:43Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VYod5Q7c2k8/hqdefault.jpg"
+    },
     {
       "title": "如何长期稳定使用Claude订阅，原理+实操的手把手教学",
       "video_id": "8lNWd7PvvCU",
@@ -75,14 +83,6 @@
       "description": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 #ai #科技#计算机#编程#教程#windows #macos #linux 00:00 引言01:33 ...",
       "published_at": "2026-07-13T12:18:39Z",
       "thumbnail_url": "https://i.ytimg.com/vi/gE2Ju2qoGbU/hqdefault.jpg"
-    },
-    {
-      "title": "Claude Code平替Kimi Code教程：视频理解，数据插件，Goal，Swarm，ACP等进阶玩法",
-      "video_id": "CeQRz8RQkl0",
-      "channel_title": "技术爬爬虾  TechShrimp",
-      "description": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 00:00 引言00:37 基础配置01:09 硬核实战03:30 视频理解04:47 Kimi ...",
-      "published_at": "2026-06-23T08:39:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/CeQRz8RQkl0/hqdefault.jpg"
     }
   ]
 }

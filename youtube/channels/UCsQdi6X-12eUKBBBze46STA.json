@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-08T05:06:13.862036",
+  "fetched_at": "2026-11-15T05:30:11.369031",
   "channel_id": "UCsQdi6X-12eUKBBBze46STA",
   "channel_title": "Glucose Revolution",
   "count": 10,
   "videos": [
+    {
+      "title": "Stop Judging Food by Calories",
+      "video_id": "ct3PtB6IXmE",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-11-11T17:41:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ct3PtB6IXmE/hqdefault.jpg"
+    },
+    {
+      "title": "Don’t Sit Down After Eating",
+      "video_id": "mla6i5NzLPA",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-11-09T13:32:59Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/mla6i5NzLPA/hqdefault.jpg"
+    },
     {
       "title": "A Simple Hack For Cravings",
       "video_id": "CjGquiUoU2g",
@@ -67,22 +83,6 @@
       "description": "",
       "published_at": "2026-10-20T17:46:46Z",
       "thumbnail_url": "https://i.ytimg.com/vi/DrbCe2ChS2M/hqdefault.jpg"
-    },
-    {
-      "title": "Add This To Your Watermelon",
-      "video_id": "fxfxHCdl3zw",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-10-18T15:50:54Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/fxfxHCdl3zw/hqdefault.jpg"
-    },
-    {
-      "title": "Babybel: My favorite snack!",
-      "video_id": "tqZfJT5ZurU",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-10-12T18:52:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/tqZfJT5ZurU/hqdefault.jpg"
     }
   ]
 }

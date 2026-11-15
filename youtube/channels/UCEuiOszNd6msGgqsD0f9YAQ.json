@@ -1,9 +1,65 @@
 {
-  "fetched_at": "2026-11-08T05:05:33.846165",
+  "fetched_at": "2026-11-15T05:29:29.386734",
   "channel_id": "UCEuiOszNd6msGgqsD0f9YAQ",
   "channel_title": "Interesting Engineering",
   "count": 10,
   "videos": [
+    {
+      "title": "This mini space shuttle just got cleared to land on a runway",
+      "video_id": "Es60F9cLBxI",
+      "channel_title": "Interesting Engineering",
+      "description": "The FAA has licensed Sierra Space to land its Dream Chaser spaceplane at Vandenberg Space Force Base in California, ...",
+      "published_at": "2026-11-13T18:00:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Es60F9cLBxI/hqdefault.jpg"
+    },
+    {
+      "title": "RAVEN drone walks, hops and leaps into flight like a crow",
+      "video_id": "QP48_pVEBLM",
+      "channel_title": "Interesting Engineering",
+      "description": "EPFL researchers have built RAVEN in 2024, a 620-gram fixed-wing drone with bird-inspired legs that let it walk, hop over gaps ...",
+      "published_at": "2026-11-12T21:55:30Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QP48_pVEBLM/hqdefault.jpg"
+    },
+    {
+      "title": "This startup sends your groceries through underground pipes",
+      "video_id": "25d2kQgkl6g",
+      "channel_title": "Interesting Engineering",
+      "description": "Austin startup Pipedream Labs runs battery-powered robots on rails through pipes buried a few feet underground, delivering ...",
+      "published_at": "2026-11-11T17:30:08Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/25d2kQgkl6g/hqdefault.jpg"
+    },
+    {
+      "title": "Why Did Boston Dynamics Put Wheels on Its Humanoid?",
+      "video_id": "QZ7sgPUdTxk",
+      "channel_title": "Interesting Engineering",
+      "description": "Boston Dynamics has swapped its Atlas humanoid's feet for off-the-shelf scooter wheels, using a single custom adapter on the ...",
+      "published_at": "2026-11-10T21:30:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QZ7sgPUdTxk/hqdefault.jpg"
+    },
+    {
+      "title": "These Tugboats Push Giant Ships Around on Battery Power",
+      "video_id": "8LZ734jaRuE",
+      "channel_title": "Interesting Engineering",
+      "description": "At Xiamen Port in China's Fujian province, fully electric tugboats now guide ships on routine berthing jobs and recharge in about ...",
+      "published_at": "2026-11-09T18:00:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8LZ734jaRuE/hqdefault.jpg"
+    },
+    {
+      "title": "Spinning Rotors, Suction Sails and Giant Wings: The Return of Wind-Powered Ships",
+      "video_id": "ItttbRa5x4Q",
+      "channel_title": "Interesting Engineering",
+      "description": "Sponsor: Learn more about Sandvik's vision for the future of manufacturing: ...",
+      "published_at": "2026-11-08T09:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ItttbRa5x4Q/hqdefault.jpg"
+    },
+    {
+      "title": "Why Cargo Ships Are Putting Up Sails Again",
+      "video_id": "nEnbuYPK35c",
+      "channel_title": "Interesting Engineering",
+      "description": "Sails are back on cargo ships. By June 2026, more than 100 large commercial vessels had been fitted with wind propulsion.",
+      "published_at": "2026-11-08T09:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/nEnbuYPK35c/hqdefault.jpg"
+    },
     {
       "title": "This Robot Brain Can Try a New Task After Watching It Once",
       "video_id": "bxSTOfXxkyU",
@@ -27,62 +83,6 @@
       "description": "Palo Alto startup Syncere's Lume, a floor lamp with a hidden robotic arm that folds laundry, makes the bed and tidies up, has been ...",
       "published_at": "2026-11-04T23:00:16Z",
       "thumbnail_url": "https://i.ytimg.com/vi/31yIEy1Idl8/hqdefault.jpg"
-    },
-    {
-      "title": "A Dexterous Hand and a Tactile Sensing Glove Built for Physical AI",
-      "video_id": "DDxkHeLtYbg",
-      "channel_title": "Interesting Engineering",
-      "description": "ETH Zurich researchers taught an off-the-shelf WUJI robotic hand to walk on its own fingers. Meet the WUJI Hand 2, ...",
-      "published_at": "2026-11-04T14:00:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/DDxkHeLtYbg/hqdefault.jpg"
-    },
-    {
-      "title": "Velos Rotors&#39; new V4 promises 2 hours of flight, 11 kg payload",
-      "video_id": "VhA5blSsaWE",
-      "channel_title": "Interesting Engineering",
-      "description": "Greek drone maker Velos Rotors has launched the V4, its newest electric unmanned helicopter. According to Velos investor ...",
-      "published_at": "2026-11-03T21:30:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/VhA5blSsaWE/hqdefault.jpg"
-    },
-    {
-      "title": "How Max Planck&#39;s Floaty steers the wind",
-      "video_id": "Fi8VsiRRJzk",
-      "channel_title": "Interesting Engineering",
-      "description": "Researchers at the Max Planck Institute for Intelligent Systems and the University of Stuttgart have built Floaty, a 340-gram robot ...",
-      "published_at": "2026-11-02T19:00:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Fi8VsiRRJzk/hqdefault.jpg"
-    },
-    {
-      "title": "This machine draws blueprints with a real pen, not a printer",
-      "video_id": "_RmQXWsfPcM",
-      "channel_title": "Interesting Engineering",
-      "description": "Drawscape turns aircraft, cars, sailboats and marathon routes into custom blueprint-style art, drawn line by line with real ink pens ...",
-      "published_at": "2026-10-29T21:00:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/_RmQXWsfPcM/hqdefault.jpg"
-    },
-    {
-      "title": "This humanoid robot climbs ladders and vaults obstacles with one AI system",
-      "video_id": "xsw-1EtT8Wc",
-      "channel_title": "Interesting Engineering",
-      "description": "ETH Zurich's Robotic Systems Lab has built a control system that lets Unitree's G1 humanoid climb ladders, cross stepping stones, ...",
-      "published_at": "2026-10-27T23:00:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xsw-1EtT8Wc/hqdefault.jpg"
-    },
-    {
-      "title": "Why this humanoid robot wears a drone as a backpack",
-      "video_id": "JDKZ_M9LuOA",
-      "channel_title": "Interesting Engineering",
-      "description": "Caltech and Abu Dhabi's Technology Innovation Institute have built X1, a robot duo that pairs a modified Unitree G1 humanoid ...",
-      "published_at": "2026-10-26T23:05:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/JDKZ_M9LuOA/hqdefault.jpg"
-    },
-    {
-      "title": "Can the Moon Power Our Grid? The Rise of Tidal Energy",
-      "video_id": "jVRoSPcNP0o",
-      "channel_title": "Interesting Engineering",
-      "description": "Tidal energy is moving from the lab to the grid. Explore how underwater turbines generate predictable electricity, why ...",
-      "published_at": "2026-10-25T08:44:47Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jVRoSPcNP0o/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-08T05:05:25.865734",
+  "fetched_at": "2026-11-15T05:29:21.365506",
   "channel_id": "UC766vkQw0Mz3VtXX5XvXxGQ",
   "channel_title": "Meta VR",
   "count": 10,
   "videos": [
+    {
+      "title": "76ers vs. Celtics immersive highlights right here!",
+      "video_id": "lNNQRAqqVFQ",
+      "channel_title": "Meta VR",
+      "description": "",
+      "published_at": "2026-11-13T20:59:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/lNNQRAqqVFQ/hqdefault.jpg"
+    },
     {
       "title": "Meta VR Glasses. The game changer you’ve been looking for.",
       "video_id": "re_rBcfe200",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-09-30T21:12:02Z",
       "thumbnail_url": "https://i.ytimg.com/vi/AN4-Pv9LTo8/hqdefault.jpg"
-    },
-    {
-      "title": "Sir Matthew Vaughn tries Meta VR Glasses",
-      "video_id": "xNKbOx3eSU0",
-      "channel_title": "Meta VR",
-      "description": "",
-      "published_at": "2026-09-27T20:26:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xNKbOx3eSU0/hqdefault.jpg"
     }
   ]
 }

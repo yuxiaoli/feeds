@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-08T05:05:56.106894",
+  "fetched_at": "2026-11-15T05:29:52.779142",
   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
   "channel_title": "OpenAI",
   "count": 10,
   "videos": [
     {
-      "title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life.",
-      "video_id": "hJOwOkLHRN0",
+      "title": "6 Underrated Ways to Use ChatGPT",
+      "video_id": "ErOVIC-MGVA",
       "channel_title": "OpenAI",
-      "description": "For AGI to benefit all of humanity, it should help people with the everyday tasks that matter most to them. So we built LifeVal, a new ...",
-      "published_at": "2026-11-06T21:11:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/hJOwOkLHRN0/hqdefault.jpg"
+      "description": "We asked 6 people for their most underrated way to use ChatGPT. Their answers covered personal style, everyday logistics, and ...",
+      "published_at": "2026-11-13T18:15:41Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ErOVIC-MGVA/hqdefault.jpg"
+    },
+    {
+      "title": "How Mozilla uses GPT-6 Cyber to find and fix Firefox vulnerabilities",
+      "video_id": "PkAmyub12K8",
+      "channel_title": "OpenAI",
+      "description": "Mozilla is combining decades of security engineering with AI agents to strengthen Firefox's defenses. Brian Grinstead joins ...",
+      "published_at": "2026-11-13T16:56:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/PkAmyub12K8/hqdefault.jpg"
     },
     {
       "title": "How Mozilla strengthens Firefox security with GPT-6 Cyber",
-      "video_id": "pXRZyOxbDL4",
+      "video_id": "pfbfZKxUEDQ",
       "channel_title": "OpenAI",
-      "description": "Mozilla used GPT-6 Cyber to uncover previously unknown high-severity vulnerabilities in Firefox and identify architectural ...",
-      "published_at": "2026-11-05T17:14:11Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pXRZyOxbDL4/hqdefault.jpg"
+      "description": "Mozilla's Brian Grinstead shares how early testing with GPT-6 Cyber identified new vulnerabilities and opportunities to strengthen ...",
+      "published_at": "2026-11-13T16:38:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pfbfZKxUEDQ/hqdefault.jpg"
     },
     {
-      "title": "Introducing ChatGPT Images 2.6",
-      "video_id": "bJldMYfRvMQ",
+      "title": "Cyber at the Frontier: Introducing Daybreak Red Team &amp; Daybreak Defense Factory",
+      "video_id": "YmxpxJZvm4M",
       "channel_title": "OpenAI",
-      "description": "Images, upgraded—introducing ChatGPT Images 2.6. Now with GIFs and reference images. Plus, two new models are coming to ...",
-      "published_at": "2026-11-05T02:32:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/bJldMYfRvMQ/hqdefault.jpg"
+      "description": "Greg Brockman, Nancy Wang, Fouad Matin, Clint Gibler, Alexander Thiemann, and Matt Boyle took the stage at Cyber at the ...",
+      "published_at": "2026-11-12T22:37:14Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YmxpxJZvm4M/hqdefault.jpg"
     },
     {
-      "title": "GPT-Image-2.6: Faster image generation with Flare and Sunburst",
-      "video_id": "9ZxCOHkfn_8",
+      "title": "What Codex Unlocks for Holiday Extras",
+      "video_id": "vu3YlUMkvyg",
       "channel_title": "OpenAI",
-      "description": "We're bringing GPT-Image-2.6 to Codex and the API. In the API, the 2.6 versions of Flare and Sunburst generate images 50% ...",
-      "published_at": "2026-11-04T23:42:40Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/9ZxCOHkfn_8/hqdefault.jpg"
+      "description": "What happens when the people who understand your customers can build the software to help them? At Holiday Extras, Codex is ...",
+      "published_at": "2026-11-12T09:45:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/vu3YlUMkvyg/hqdefault.jpg"
     },
     {
-      "title": "Messi asks ChatGPT to reimagine his room",
-      "video_id": "6IttBmI4P9M",
+      "title": "How to request and enable Daybreak Blue",
+      "video_id": "NS220dAaRMo",
       "channel_title": "OpenAI",
-      "description": "Messi wanted this empty room to feel a little more like him, but wasn't sure where to start. So he asked ChatGPT for some ideas.",
-      "published_at": "2026-11-04T19:25:46Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/6IttBmI4P9M/hqdefault.jpg"
+      "description": "Learn how to request access to Daybreak Blue and enable it for your workspace and API organization. This walkthrough covers ...",
+      "published_at": "2026-11-11T21:10:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/NS220dAaRMo/hqdefault.jpg"
     },
     {
-      "title": "How Figma Is Building Self-Serve Analytics with OpenAI",
-      "video_id": "0LDs5rvx1EI",
+      "title": "How to run your first Codex Security scan",
+      "video_id": "hUhr0JiVZZs",
       "channel_title": "OpenAI",
-      "description": "Marketers shouldn't have to wait for a new dashboard to understand how a campaign is performing. In an early pilot with OpenAI, ...",
-      "published_at": "2026-11-04T17:33:11Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/0LDs5rvx1EI/hqdefault.jpg"
+      "description": "Get started with Codex Security, from installing the plugin to running your first scan. Learn how to select a repository, add context, ...",
+      "published_at": "2026-11-11T21:10:05Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/hUhr0JiVZZs/hqdefault.jpg"
     },
     {
-      "title": "How Figma Is Building Self-Serve Analytics with OpenAI",
-      "video_id": "44GBqQGc-v0",
+      "title": "ChatGPT Images: Three Ways to Get Started",
+      "video_id": "CrrpfvbNyMw",
       "channel_title": "OpenAI",
-      "description": "Marketers shouldn't have to wait for a new dashboard to understand how a campaign is performing. In an early pilot with OpenAI, ...",
-      "published_at": "2026-11-04T17:27:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/44GBqQGc-v0/hqdefault.jpg"
+      "description": "ChatGPT Images lets you create new images and edit existing images directly inside ChatGPT. Turn plain-language prompts into ...",
+      "published_at": "2026-11-11T21:10:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/CrrpfvbNyMw/hqdefault.jpg"
     },
     {
-      "title": "Design hardware with Astra",
-      "video_id": "NCxD-qsQcN0",
+      "title": "Harness-as-a-Service: Building with the Agents API | DevDay 2026",
+      "video_id": "b7l_Dhe1h8M",
       "channel_title": "OpenAI",
-      "description": "You don't need to be an engineer to make hardware. Want to make something physical? Let GPT-6 Astra help you bring it to life.",
-      "published_at": "2026-11-03T18:30:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/NCxD-qsQcN0/hqdefault.jpg"
+      "description": "Build with the Codex harness through the Agents API. Learn how to run agents in your environment, keep long-running tasks ...",
+      "published_at": "2026-11-11T01:24:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/b7l_Dhe1h8M/hqdefault.jpg"
     },
     {
-      "title": "Qodo brings company context into Codex code review",
-      "video_id": "yC72iQx6rM0",
+      "title": "Sites and the Next Generation of Web Apps | DevDay 2026",
+      "video_id": "QRm7VNMnurA",
       "channel_title": "OpenAI",
-      "description": "Qodo's Codex plugin brings company context, codebase standards, and independent review into the development workflow.",
-      "published_at": "2026-11-03T18:11:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yC72iQx6rM0/hqdefault.jpg"
-    },
-    {
-      "title": "ChatGPT Voice is now in Finances",
-      "video_id": "63pcV4z0DwI",
-      "channel_title": "OpenAI",
-      "description": "ChatGPT Voice Finances. Securely connect your accounts through Finances, then talk through your finances on topics like ...",
-      "published_at": "2026-11-03T18:04:51Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/63pcV4z0DwI/hqdefault.jpg"
+      "description": "Turn an idea into an interactive web experience with Astra, ChatGPT Sites, and WebMCP. Learn how to build new kinds of ...",
+      "published_at": "2026-11-11T01:24:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QRm7VNMnurA/hqdefault.jpg"
     }
   ]
 }

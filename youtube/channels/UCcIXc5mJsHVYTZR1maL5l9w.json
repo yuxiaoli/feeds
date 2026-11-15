@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-08T05:06:01.563726",
+  "fetched_at": "2026-11-15T05:29:58.555639",
   "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
   "channel_title": "DeepLearningAI",
   "count": 10,
   "videos": [
+    {
+      "title": "What could you build with voice? | Andrew Ng #deeplearningai #aiagents",
+      "video_id": "j246dqfIJJg",
+      "channel_title": "DeepLearningAI",
+      "description": "The mouse brought point-and-click. Touchscreens opened up mobile apps. What can better voice interfaces make possible?",
+      "published_at": "2026-11-12T16:00:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/j246dqfIJJg/hqdefault.jpg"
+    },
+    {
+      "title": "Tabular Foundation Models for Data Science Agents",
+      "video_id": "0NbLVdCZHF0",
+      "channel_title": "DeepLearningAI",
+      "description": "Learn More: https://bit.ly/4j2WLq8 Tabular foundation models use in-context learning to make predictions on new datasets without ...",
+      "published_at": "2026-11-11T11:00:19Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0NbLVdCZHF0/hqdefault.jpg"
+    },
     {
       "title": "Andrew Ng on balancing latency and reliability in voice AI. #deeplearningai #aiagents #voiceai",
       "video_id": "QyXrlveEpxE",
@@ -37,6 +53,22 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Zo2oyjbTEXA/hqdefault.jpg"
     },
     {
+      "title": "7 AI code review best practices #deeplearningai #qodo",
+      "video_id": "CQ_Cfw6QxSk",
+      "channel_title": "DeepLearningAI",
+      "description": "A pull request can look clean and still miss a requirement or hide a security issue. When AI writes more of your code, there is often ...",
+      "published_at": "2026-10-26T22:00:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/CQ_Cfw6QxSk/hqdefault.jpg"
+    },
+    {
+      "title": "Learn from OpenAI, Hugging Face, Andrew Ng and Yann LeCun | AI Dev NYC #aidev #shorts",
+      "video_id": "VgF5aP0amXA",
+      "channel_title": "DeepLearningAI",
+      "description": "Build your AI engineering skills at AI Dev NYC. Learn from Salil Sethi (OpenAI) on turning new model capabilities into reliable ...",
+      "published_at": "2026-10-26T15:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VgF5aP0amXA/hqdefault.jpg"
+    },
+    {
       "title": "Learn to build better AI Agents through better context",
       "video_id": "CUjHZlvQufk",
       "channel_title": "DeepLearningAI",
@@ -45,44 +77,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/CUjHZlvQufk/hqdefault.jpg"
     },
     {
-      "title": "Give your team AI skills you can trust",
-      "video_id": "2IuO_80wB0s",
+      "title": "Building AI Assistants with On-Device Memory #aiagents #deeplearningai",
+      "video_id": "dffaE-nftA4",
       "channel_title": "DeepLearningAI",
-      "description": "Learn more: https://deeplearning.ai/business Our enterprise program gives your team AI skills you can trust. Engineering teams ...",
-      "published_at": "2026-10-14T18:05:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2IuO_80wB0s/hqdefault.jpg"
-    },
-    {
-      "title": "The Data Engineering Professional Certificate is now on DeepLearning.AI",
-      "video_id": "yUyfHQBXSzs",
-      "channel_title": "DeepLearningAI",
-      "description": "Learn More: https://bit.ly/3ViOXHF Data underlies all modern AI systems, and engineers who know how to build the systems that ...",
-      "published_at": "2026-09-29T05:51:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yUyfHQBXSzs/hqdefault.jpg"
-    },
-    {
-      "title": "Building AI Assistants with On-Device Memory",
-      "video_id": "uRGHx-1CqBQ",
-      "channel_title": "DeepLearningAI",
-      "description": "Learn More: https://bit.ly/4AlVW2n A cloud-based assistant can remember what it sees, hears, and is told, but only by staying ...",
-      "published_at": "2026-09-23T13:30:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/uRGHx-1CqBQ/hqdefault.jpg"
-    },
-    {
-      "title": "Full Course: Spec-Driven Development with Coding Agents",
-      "video_id": "hy8UstR2NEg",
-      "channel_title": "DeepLearningAI",
-      "description": "Vibe coding is fast, but it often produces code that doesn't match what you asked for. Spec-driven development is the disciplined ...",
-      "published_at": "2026-09-22T19:32:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/hy8UstR2NEg/hqdefault.jpg"
-    },
-    {
-      "title": "AI Agents for Image and Video Generation. #GoogleCloud #DeepLearningAI #AIAgents",
-      "video_id": "AIXQ8qsC3J0",
-      "channel_title": "DeepLearningAI",
-      "description": "One good AI image is easy. Consistent quality at scale is an evaluation problem. This UI design agent reads brand guidelines, ...",
-      "published_at": "2026-09-04T13:30:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/AIXQ8qsC3J0/hqdefault.jpg"
+      "description": "No network connection. No remote server. Build an assistant whose memory never leaves the device in Building AI Assistants with ...",
+      "published_at": "2026-10-07T15:15:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/dffaE-nftA4/hqdefault.jpg"
     }
   ]
 }
