@@ -1,24 +1,32 @@
 {
-  "fetched_at": "2026-11-15T05:29:40.282192",
+  "fetched_at": "2026-11-22T05:43:56.025123",
   "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channel_title": "NASA",
   "count": 10,
   "videos": [
     {
-      "title": "MAX POWER: Highlights from NASA’s First-Ever Tech Expo and Air Show",
-      "video_id": "eXrd5sNdacA",
+      "title": "NASA&#39;s SpaceX 35th Commercial Resupply Services Undocking",
+      "video_id": "fTDvp9CBXoQ",
       "channel_title": "NASA",
-      "description": "Relive the best moments from MAX POWER, NASA's first-ever tech expo and air show at and around Kennedy Space Center in ...",
-      "published_at": "2026-11-09T17:08:54Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/eXrd5sNdacA/hqdefault.jpg"
+      "description": "Watch as a SpaceX Dragon spacecraft undocks from the International Space Station and begins its journey back to Earth.",
+      "published_at": "2026-11-20T17:32:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/fTDvp9CBXoQ/hqdefault.jpg"
     },
     {
-      "title": "NASA Moon Base: November 2026 Update (Nov. 7, 2026)",
-      "video_id": "MRg4uIpJ3xE",
+      "title": "Voyager 1 Light-Day Mission Update and Conversation",
+      "video_id": "oPgE-ECuJEs",
       "channel_title": "NASA",
-      "description": "Join us live from the MAX POWER aerospace expo as we provide an update on our upcoming Moon Base near the lunar South ...",
-      "published_at": "2026-11-07T23:39:59Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/MRg4uIpJ3xE/hqdefault.jpg"
+      "description": "We're making history with our Voyager spacecraft. Join us for the latest updates. In this discussion, NASA leadership and mission ...",
+      "published_at": "2026-11-19T18:26:52Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/oPgE-ECuJEs/hqdefault.jpg"
+    },
+    {
+      "title": "Who Can Be a NASA Astronaut? Myth or Fact",
+      "video_id": "K8DG7LUTbaM",
+      "channel_title": "NASA",
+      "description": "Who can be a NASA astronaut? The answer may be different than you think. Applications for astronaut candidates are open until ...",
+      "published_at": "2026-11-16T19:05:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/K8DG7LUTbaM/hqdefault.jpg"
     },
     {
       "title": "Become a NASA Astronaut!",
@@ -75,14 +83,6 @@
       "description": "From the Moon to the 50-yard line. Six months ago, NASA astronaut Christina Koch flew Philadelphia Eagles Super Bowl confetti ...",
       "published_at": "2026-10-05T23:21:46Z",
       "thumbnail_url": "https://i.ytimg.com/vi/-62C9R_41Sc/hqdefault.jpg"
-    },
-    {
-      "title": "NASA&#39;s SpaceX Crew-13 Arrival &amp; Welcome Remarks",
-      "video_id": "FCCJRyhxZSo",
-      "channel_title": "NASA",
-      "description": "Watch as four explorers arrive at the International Space Station. After lifting off from Cape Canaveral Space Force Station on ...",
-      "published_at": "2026-10-02T02:02:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/FCCJRyhxZSo/hqdefault.jpg"
     }
   ]
 }

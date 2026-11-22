@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:17.761295",
+  "fetched_at": "2026-11-22T05:43:33.941515",
   "channel_id": "UC3ChC3DQZRF-2niEKKVXbnQ",
   "channel_title": "Karminski-牙医",
   "count": 10,
   "videos": [
+    {
+      "title": "Qwen4-Max 全方位实测! 甚至还有嵌入式开发!",
+      "video_id": "N1-GvSmczdg",
+      "channel_title": "Karminski-牙医",
+      "description": "给大家带来Qwen4-Max 全方位实测! 本期用Qwen4-Max 写了个结合AI实时生成的的嵌入式程序, 可以抓取huggingface 开放权重模型 ...",
+      "published_at": "2026-11-20T13:17:40Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/N1-GvSmczdg/hqdefault.jpg"
+    },
     {
       "title": "kimi-K3.1-Pro实测! 怎么还抢我装备?",
       "video_id": "WDbVmzVucqc",
@@ -75,14 +83,6 @@
       "description": "给大家带来Qwen3.8-Max 实测! 本次测试仍然包含了全面的前端one-shot, 后端AgenticCoding, 模型Agent 能力测试! 直接说结论 ...",
       "published_at": "2026-08-06T06:49:21Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Lz-k4Tn0t1E/hqdefault.jpg"
-    },
-    {
-      "title": "我用 LongCat-2.0 省了 88% 的 Agent 输入成本!",
-      "video_id": "NEp7RpJA2aA",
-      "channel_title": "Karminski-牙医",
-      "description": "给大家补上LongCat-2.0 的评测! 简单来讲, 性价比模型又被刷新了! LongCat-2.0 只要缓存命中基本就是不要钱. 所以我这期视频在 ...",
-      "published_at": "2026-07-22T04:30:36Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/NEp7RpJA2aA/hqdefault.jpg"
     }
   ]
 }

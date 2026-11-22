@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:35.143179",
+  "fetched_at": "2026-11-22T05:43:51.109369",
   "channel_id": "UCJhxD5EcWFKhw__8hnr3yUg",
   "channel_title": "码农高天",
   "count": 10,
   "videos": [
+    {
+      "title": "好多应届生找我内推，可我爱莫能助啊",
+      "video_id": "d9jo8qGBcis",
+      "channel_title": "码农高天",
+      "description": "前一阵收到好多linkedin的好友申请，看起来都是希望我帮忙内推的，可是内推的时代，它已经过去了呀。",
+      "published_at": "2026-11-22T04:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/d9jo8qGBcis/hqdefault.jpg"
+    },
     {
       "title": "sentinel是什么？它有啥用？3.15为它做了个内置函数？",
       "video_id": "4V2pQiRYuXU",
@@ -75,14 +83,6 @@
       "description": "瑞士的第一天带给我的感受是震撼，这是一个随时随地拿起手机拍出来就是一张明信片的地方。",
       "published_at": "2026-09-19T04:00:08Z",
       "thumbnail_url": "https://i.ytimg.com/vi/yx7-Ja43T1M/hqdefault.jpg"
-    },
-    {
-      "title": "茴字有几种写法？看完再也不敢说会Python",
-      "video_id": "ZRo4-ZWIfcI",
-      "channel_title": "码农高天",
-      "description": "这期视频给大家展示一下上一期视频出的题目的答案！或许你做出来了最优解，但是这里一定有你完全想不到的解法！Python就是 ...",
-      "published_at": "2026-08-23T04:00:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ZRo4-ZWIfcI/hqdefault.jpg"
     }
   ]
 }

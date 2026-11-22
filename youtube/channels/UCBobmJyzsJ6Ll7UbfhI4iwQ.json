@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-15T05:29:25.705526",
+  "fetched_at": "2026-11-22T05:43:41.932691",
   "channel_id": "UCBobmJyzsJ6Ll7UbfhI4iwQ",
   "channel_title": "Unreal Engine",
   "count": 10,
   "videos": [
     {
-      "title": "Epic AI MegaJam | Lana Lux",
-      "video_id": "vTJkpAGdHlI",
+      "title": "Unreal Engine&#39;s Nanite helped Neon Giant make NO LAW&#39;s Port Desire dense without clutter",
+      "video_id": "wez4C3KWdCQ",
       "channel_title": "Unreal Engine",
-      "description": "Join us as we sit down with Lana Lux to break down their MegaJam project, walk through how they built it, and discuss what it has ...",
-      "published_at": "2026-11-14T21:10:56Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/vTJkpAGdHlI/hqdefault.jpg"
+      "description": "Learn more about how the developers crafted density with intention and a focus on environmental storytelling in our feature on the ...",
+      "published_at": "2026-11-20T17:00:26Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/wez4C3KWdCQ/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam | Stefan 3D",
-      "video_id": "HNW5kXNBE5g",
+      "title": "MetaHuman Animator Markerless Motion Capture Deep Dive | Inside Unreal",
+      "video_id": "zd7DCFBLCcc",
       "channel_title": "Unreal Engine",
-      "description": "Join us as Stefan 3D walks us through their MegaJam project, from how they got started and what tools they used, to breaking ...",
-      "published_at": "2026-11-14T16:18:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/HNW5kXNBE5g/hqdefault.jpg"
+      "description": "Join us for a deep dive into full-body animation with the new MetaHuman Animator Markerless Motion Capture plugin, which turns ...",
+      "published_at": "2026-11-19T21:32:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/zd7DCFBLCcc/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam | Tripo",
-      "video_id": "gjEN2tSqESs",
+      "title": "How to Set Up Unreal MCP in UE 5.8 | Connect Claude Code, Cursor &amp; More",
+      "video_id": "sudSws4rauU",
       "channel_title": "Unreal Engine",
-      "description": "Join us as Tripo walks through how their services provide AI 3D model generation for Unreal Engine and UEFN. They'll demo how ...",
-      "published_at": "2026-11-13T21:07:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/gjEN2tSqESs/hqdefault.jpg"
+      "description": "Connect the agentic AI tools that work for you, including Claude Code, Cursor, Visual Studio Code, Gemini CLI, and Codex, ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sudSws4rauU/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam | Meshy",
-      "video_id": "_RTIUm2ckSE",
+      "title": "Unreal MCP Settings &amp; Console Commands You Should Know",
+      "video_id": "2KnEEa0yTpQ",
       "channel_title": "Unreal Engine",
-      "description": "Join us as Meshy shows us how their AI 3D creation platform takes you from an idea to 3D asset in minutes. They'll demo how to ...",
-      "published_at": "2026-11-13T18:57:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/_RTIUm2ckSE/hqdefault.jpg"
+      "description": "A quick reference for where Unreal MCP's settings live. Revisit the Model Context Protocol section of Editor Preferences, including ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2KnEEa0yTpQ/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam | Fal.ai",
-      "video_id": "2mmltqQ0r50",
+      "title": "Getting Started with Unreal MCP | Turn AI into Action in UE 5.8",
+      "video_id": "OjffwpbcQsQ",
       "channel_title": "Unreal Engine",
-      "description": "Join us as Apek Panigrahi from Fal.ai shows what agentic game development looks like in practice: directing a crew of AI agents ...",
-      "published_at": "2026-11-13T17:07:22Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2mmltqQ0r50/hqdefault.jpg"
+      "description": "Unreal MCP is the official, Epic-supported way to connect your favorite agentic AI tools directly to Unreal Engine. Built on the open ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/OjffwpbcQsQ/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam | NetApp",
-      "video_id": "J5pkG6OHvOA",
+      "title": "Unreal MCP Terminal Plugin: Use Your AI Agent Without Leaving Unreal",
+      "video_id": "QxXNoHfTLcY",
       "channel_title": "Unreal Engine",
-      "description": "Join us as we sit down with folks from NetApp and AWS to talk us through how their services prepare build agents in seconds, ...",
-      "published_at": "2026-11-12T23:52:36Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/J5pkG6OHvOA/hqdefault.jpg"
+      "description": "Keep your AI agent and your project in one workflow. Learn how to enable the Terminal plugin, point the in-editor terminal at the ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QxXNoHfTLcY/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam | Diversion",
-      "video_id": "35ok5yHUTW8",
+      "title": "Unreal MCP Not Connecting? How to Fix &quot;Agent Sees No Tools&quot;",
+      "video_id": "uZ5Vb13Y2cg",
       "channel_title": "Unreal Engine",
-      "description": "Join us as we sit down with Diversion to talk us through how their cloud-based version control is built for game devs and AI ...",
-      "published_at": "2026-11-12T18:52:08Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/35ok5yHUTW8/hqdefault.jpg"
+      "description": "If your AI agent can see Unreal MCP but can't take action in your project, there are three things to check: where you launched your ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/uZ5Vb13Y2cg/hqdefault.jpg"
     },
     {
-      "title": "Epic AI MegaJam: Kickoff, Theme Reveal, &amp; MCP Integration in UEFN and UE5.9 Preview",
-      "video_id": "dGsmeRAb4cE",
+      "title": "Unreal MCP FAQ: Is It Safe? Local Models, Engine Versions &amp; More",
+      "video_id": "qS1G6VTXH2k",
       "channel_title": "Unreal Engine",
-      "description": "Join us for the Epic AI MegaJam Kickoff livestream ahead of the official start date on November 12th. We'll cover what the Epic AI ...",
-      "published_at": "2026-11-11T19:55:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/dGsmeRAb4cE/hqdefault.jpg"
+      "description": "Answers to the questions everyone asks about Unreal MCP: why it won't connect, which engine versions are supported, the ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/qS1G6VTXH2k/hqdefault.jpg"
     },
     {
-      "title": "Find and Fix Performance Issues with UEFN Profiling | Creating in Fortnite",
-      "video_id": "yiJLQSCz8A8",
+      "title": "Unreal MCP Toolsets Explained: Tool Registry, Tool Search &amp; Custom Tools",
+      "video_id": "ekLlS4Csu8w",
       "channel_title": "Unreal Engine",
-      "description": "Is your island hitching, running out of memory, or struggling on mobile? Join us for a tour of the profiling tools we've added to ...",
-      "published_at": "2026-11-10T18:53:47Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yiJLQSCz8A8/hqdefault.jpg"
+      "description": "Every action an AI agent takes in your project starts as a toolset. Learn how toolsets and the tool registry work together, why Tool ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ekLlS4Csu8w/hqdefault.jpg"
     },
     {
-      "title": "How The Coalition Brought Gears of War: E-Day to Life in Unreal Engine 5 | Inside Unreal",
-      "video_id": "S91UEeVdspo",
+      "title": "Unreal MCP Explained: MCP, Models, Harnesses, Context &amp; Toolsets",
+      "video_id": "EP_LMWhWizM",
       "channel_title": "Unreal Engine",
-      "description": "Join Colin Penty, Phil Cousins, and Kate Rayner from The Coalition as they break down the development of Gears of War: E-Day.",
-      "published_at": "2026-11-05T22:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/S91UEeVdspo/hqdefault.jpg"
+      "description": "Before setting up Unreal MCP, get to know the six terms you'll hear throughout this course: MCP, model, harness, context, ...",
+      "published_at": "2026-11-19T19:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/EP_LMWhWizM/hqdefault.jpg"
     }
   ]
 }

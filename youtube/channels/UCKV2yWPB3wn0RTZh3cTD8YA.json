@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-15T05:29:38.033087",
+  "fetched_at": "2026-11-22T05:43:53.945369",
   "channel_id": "UCKV2yWPB3wn0RTZh3cTD8YA",
   "channel_title": "硅谷101",
   "count": 10,
   "videos": [
+    {
+      "title": "Anthropic崛起史：最强AI背后的矛与盾，布道者与伪君子",
+      "video_id": "sYdN4b14rHU",
+      "channel_title": "硅谷101",
+      "description": "五年时间，冲击万亿美元估值。Anthropic的增长，几乎可以用一条陡峭到难以置信的曲线来形容。在这场商业奇迹背后，是一个充满 ...",
+      "published_at": "2026-11-19T06:38:42Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sYdN4b14rHU/hqdefault.jpg"
+    },
+    {
+      "title": "“后黄仁勋时代”：英伟达的护城河、资本棋局与AI产业变数",
+      "video_id": "xJUWVxZfNVI",
+      "channel_title": "硅谷101",
+      "description": "掌舵33年后，黄仁勋突然辞去了英伟达CEO职务，并离开董事会。一场丑闻风波，让这家站在全球AI浪潮中心的科技巨头，猝然进入“ ...",
+      "published_at": "2026-11-17T16:22:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/xJUWVxZfNVI/hqdefault.jpg"
+    },
     {
       "title": "AI撞上美国“新世界”：暴跌、监管、政治博弈，数据中心何去何从？【101视频播客】",
       "video_id": "goiVFy4jqPA",
@@ -67,22 +83,6 @@
       "description": "10月21日，Anthropic发布了Claude Duet：AI不只等着回答问题，还能主动提醒、在后台持续处理任务。从卖二手家具、订机票， ...",
       "published_at": "2026-10-22T23:00:13Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ARocqV7DtC8/hqdefault.jpg"
-    },
-    {
-      "title": "智能体手机加速爆发？换机困境、端侧AI与下一代入口之争",
-      "video_id": "l_Yc7YeBSxc",
-      "channel_title": "硅谷101",
-      "description": "本期视频由高通赞助播出。 2026年，AI智能体手机的发展突然开始加速，苹果、谷歌、OpenAI纷纷下场，国内手机厂商也在密集 ...",
-      "published_at": "2026-10-20T23:30:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/l_Yc7YeBSxc/hqdefault.jpg"
-    },
-    {
-      "title": "再访Dyna Robotics：被部署教训了300天后，找到机器人Scaling Law【101视频播客】",
-      "video_id": "pC3QbOu7_s4",
-      "channel_title": "硅谷101",
-      "description": "Dyna Robotics发布Dyna-2称，机器人通过100万小时人类第一人称视角数据找到了Scaling Law的曙光。 最近，《纽约邮报》 ...",
-      "published_at": "2026-10-19T00:00:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pC3QbOu7_s4/hqdefault.jpg"
     }
   ]
 }

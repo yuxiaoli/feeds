@@ -1,9 +1,65 @@
 {
-  "fetched_at": "2026-11-15T05:29:31.543980",
+  "fetched_at": "2026-11-22T05:43:47.604728",
   "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
   "channel_title": "Microsoft",
   "count": 10,
   "videos": [
+    {
+      "title": "Copilot goes multiplayer: Autopilot and Workspaces #msignite",
+      "video_id": "QJ0AfOosQQU",
+      "channel_title": "Microsoft",
+      "description": "At Microsoft Ignite, Jacob Andreou shares how the next chapter of Copilot is about collaboration between people and agents.",
+      "published_at": "2026-11-18T21:00:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QJ0AfOosQQU/hqdefault.jpg"
+    },
+    {
+      "title": "Satya Nadella opens Microsoft Ignite 2026",
+      "video_id": "Nv8-Km25Qj4",
+      "channel_title": "Microsoft",
+      "description": "Get a closer look at Satya Nadella's opening keynote at Microsoft Ignite 2026. See how Microsoft is building the frontier ecosystem ...",
+      "published_at": "2026-11-18T03:03:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Nv8-Km25Qj4/hqdefault.jpg"
+    },
+    {
+      "title": "Satya Nadella&#39;s Ignite Keynote in under 5 minutes | Microsoft Ignite 2026",
+      "video_id": "8Wtr78o1wnI",
+      "channel_title": "Microsoft",
+      "description": "At Microsoft Ignite 2026, Satya Nadella discussed building the frontier ecosystem and turning fast-growing AI capability into real ...",
+      "published_at": "2026-11-18T03:03:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8Wtr78o1wnI/hqdefault.jpg"
+    },
+    {
+      "title": "Microsoft Ignite: Opening Keynote 2026",
+      "video_id": "ZR4v1c4CClc",
+      "channel_title": "Microsoft",
+      "description": "Catch Microsoft Chairman and CEO Satya Nadella live from Microsoft Ignite 2026 as he shares the latest innovations and a look at ...",
+      "published_at": "2026-11-17T20:38:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ZR4v1c4CClc/hqdefault.jpg"
+    },
+    {
+      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
+      "video_id": "Jwp2aZDSVss",
+      "channel_title": "Microsoft",
+      "description": "Copilot is now multiplayer. From shared projects in Copilot Workspaces to working alongside your Autopilot in Microsoft Teams, ...",
+      "published_at": "2026-11-17T18:18:58Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Jwp2aZDSVss/hqdefault.jpg"
+    },
+    {
+      "title": "A moment unlike any other | Microsoft Ignite 2026",
+      "video_id": "I7ovGye-ACc",
+      "channel_title": "Microsoft",
+      "description": "This moment is about ensuring the benefits of AI reach us all. That's why Microsoft is building a frontier ecosystem - where ...",
+      "published_at": "2026-11-17T18:06:58Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/I7ovGye-ACc/hqdefault.jpg"
+    },
+    {
+      "title": "Majorana 2 Explained: The road to 1000x improvement",
+      "video_id": "ytfzbmLCTas",
+      "channel_title": "Microsoft",
+      "description": "Hear from the Microsoft team behind Majorana 2, Microsoft's next-generation topological quantum processor, featuring a new ...",
+      "published_at": "2026-11-16T19:27:54Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ytfzbmLCTas/hqdefault.jpg"
+    },
     {
       "title": "These crises were impossible to solve. Now they aren&#39;t. | Microsoft Elevate + Prosper Global",
       "video_id": "cnJUlm-ktKA",
@@ -11,14 +67,6 @@
       "description": "How can promising AI ideas make a bigger difference in humanitarian work? Through Microsoft Elevate for Changemakers, ...",
       "published_at": "2026-11-09T20:03:24Z",
       "thumbnail_url": "https://i.ytimg.com/vi/cnJUlm-ktKA/hqdefault.jpg"
-    },
-    {
-      "title": "Her cancer was 1 of 300 types, Azure helped find it | Children&#39;s Cancer Institute",
-      "video_id": "efoVuiBuFkc",
-      "channel_title": "Microsoft",
-      "description": "When newborn Scout Bradstreet was diagnosed with an aggressive brain tumor, Children's Cancer Institute used genomic ...",
-      "published_at": "2026-10-27T20:03:36Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/efoVuiBuFkc/hqdefault.jpg"
     },
     {
       "title": "​@Seahawks 🤝 Copilot in Excel",
@@ -35,54 +83,6 @@
       "description": "ATT data scientists Natalie Gilbert and Hector Tejada are building ways to help employees navigate critical HR tasks when they ...",
       "published_at": "2026-10-23T16:54:02Z",
       "thumbnail_url": "https://i.ytimg.com/vi/l7HGtHMDx38/hqdefault.jpg"
-    },
-    {
-      "title": "How AI gives her more time to focus on people",
-      "video_id": "cAMjVquiEL0",
-      "channel_title": "Microsoft",
-      "description": "The code needs attention. So does the person who'll use it. @ATT data scientist Natalie Gilbert shares how @GitHub Copilot ...",
-      "published_at": "2026-10-06T19:30:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/cAMjVquiEL0/hqdefault.jpg"
-    },
-    {
-      "title": "How this data scientist is using AI to help 130,000 AT&amp;T employees",
-      "video_id": "4mjXPWPkWo8",
-      "channel_title": "Microsoft",
-      "description": "ATT data scientist Natalie Gilbert found a way to turn her drive to help people into work that can reach thousands. See how ...",
-      "published_at": "2026-10-06T16:30:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/4mjXPWPkWo8/hqdefault.jpg"
-    },
-    {
-      "title": "2,000 people. One team. | Microsoft x Mercedes-AMG PETRONAS F1",
-      "video_id": "qAQTJKZrEeM",
-      "channel_title": "Microsoft",
-      "description": "The race is only the part you see. Behind every lap are 2000 people working together across engineering, strategy, manufacturing ...",
-      "published_at": "2026-08-28T20:01:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/qAQTJKZrEeM/hqdefault.jpg"
-    },
-    {
-      "title": "Tech, labor, and token costs: the new AI math",
-      "video_id": "J-3FSw6Upqs",
-      "channel_title": "Microsoft",
-      "description": "In this WorkLab podcast clip, Andy Doyle, Kantar's Chief People and Agent Officer, lays out the new math facing enterprises: tech ...",
-      "published_at": "2026-08-26T20:00:32Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/J-3FSw6Upqs/hqdefault.jpg"
-    },
-    {
-      "title": "The AI skill everyone should have",
-      "video_id": "3zrMcVRZKFA",
-      "channel_title": "Microsoft",
-      "description": "In this WorkLab podcast clip, Andy Doyle, Kantar's Chief People and Agent Officer, explains why deploying AI isn't the same as ...",
-      "published_at": "2026-08-24T20:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3zrMcVRZKFA/hqdefault.jpg"
-    },
-    {
-      "title": "This company has more AI agents than employees",
-      "video_id": "3_sQZRkwU2g",
-      "channel_title": "Microsoft",
-      "description": "When market research firm Kantar handed Copilot licenses to every employee, chaos and creativity erupted. Andy Doyle, Kantar ...",
-      "published_at": "2026-08-24T16:00:12Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3_sQZRkwU2g/hqdefault.jpg"
     }
   ]
 }

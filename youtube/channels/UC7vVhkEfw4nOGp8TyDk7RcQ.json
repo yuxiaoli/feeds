@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:22.804622",
+  "fetched_at": "2026-11-22T05:43:39.111876",
   "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
   "channel_title": "Boston Dynamics",
   "count": 10,
   "videos": [
+    {
+      "title": "Tomorrow Reporting for Duty | Boston Dynamics",
+      "video_id": "g2WhkpE1tew",
+      "channel_title": "Boston Dynamics",
+      "description": "Wherever you need an extra set of eyes or a helping hand, Spot is ready. Today Spot is working with people and for people to ...",
+      "published_at": "2026-11-18T15:00:14Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/g2WhkpE1tew/hqdefault.jpg"
+    },
     {
       "title": "Atlas on a Roll | Classical Motor Controls and Whole-Body RL | Boston Dynamics",
       "video_id": "NL65Awuv8gU",
@@ -75,14 +83,6 @@
       "description": "Taylor Frey-Baker, a mechanical engineer at Boston Dynamics, answers questions about why the current iteration of Atlas has a ...",
       "published_at": "2026-08-04T13:55:11Z",
       "thumbnail_url": "https://i.ytimg.com/vi/VmBS2N1FzmE/hqdefault.jpg"
-    },
-    {
-      "title": "Spot at Mariana Minerals | Boston Dynamics",
-      "video_id": "KywMP9_SyRg",
-      "channel_title": "Boston Dynamics",
-      "description": "Mariana Minerals is the world's first software-first mining company, using rich data sources from the field to optimize their ...",
-      "published_at": "2026-07-22T13:59:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/KywMP9_SyRg/hqdefault.jpg"
     }
   ]
 }

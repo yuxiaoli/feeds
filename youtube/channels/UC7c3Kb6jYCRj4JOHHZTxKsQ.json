@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-15T05:29:22.079049",
+  "fetched_at": "2026-11-22T05:43:38.398125",
   "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
   "channel_title": "GitHub",
   "count": 10,
   "videos": [
     {
-      "title": "The view from the labs: What&#39;s next for AI-assisted development",
-      "video_id": "eYPxL3pTylk",
+      "title": "What open source can teach us about agents in CI/CD",
+      "video_id": "bUhCBYi4dys",
       "channel_title": "GitHub",
-      "description": "The people building frontier AI models see early signals about where capabilities are heading and which developer skills and ...",
-      "published_at": "2026-11-14T16:14:52Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/eYPxL3pTylk/hqdefault.jpg"
+      "description": "What happens when you build an operating system the way you build an application? In this GitHub Universe 2026 session, ...",
+      "published_at": "2026-11-21T15:00:30Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/bUhCBYi4dys/hqdefault.jpg"
     },
     {
-      "title": "Security in 60 Seconds: Malicious Dependencies",
-      "video_id": "2efsVBkgAeQ",
+      "title": "Security in 60 Seconds: Typosquatting",
+      "video_id": "va5RTE3nBPM",
       "channel_title": "GitHub",
-      "description": "A vulnerability is a mistake. Malware is on purpose. In this Security in 60 Seconds short, Carlin Cherry explains how attackers get ...",
-      "published_at": "2026-11-14T13:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2efsVBkgAeQ/hqdefault.jpg"
+      "description": "You meant to install requests, but you typed requests. In this Security in 60 Seconds short, Carlin Cherry explains typosquatting: ...",
+      "published_at": "2026-11-21T13:00:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/va5RTE3nBPM/hqdefault.jpg"
     },
     {
-      "title": "LangChain Deep Agents",
-      "video_id": "PkB6_nSI0Hc",
+      "title": "Open Source Friday Special:  Why GitHub stars don&#39;t pay the bills",
+      "video_id": "3PoFLC3mAyM",
       "channel_title": "GitHub",
-      "description": "Deep Agents is an open source agent harness — an opinionated agent that runs out of the box. Extend, override, or replace any ...",
-      "published_at": "2026-11-14T08:53:56Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/PkB6_nSI0Hc/hqdefault.jpg"
+      "description": "This week's Open Source Friday is a special edition: a replay of The GitHub Podcast. Andrea Griffiths and GPS talk with Matt ...",
+      "published_at": "2026-11-21T06:48:55Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/3PoFLC3mAyM/hqdefault.jpg"
     },
     {
-      "title": "Meet Valkey | Open Source Friday",
-      "video_id": "RK3Qz0bh1cE",
+      "title": "Building domain-specific AI agents for hardware reliability at NVIDIA",
+      "video_id": "M_tzUBAfRP0",
       "channel_title": "GitHub",
-      "description": "Join us for Open Source Friday with Madelyn Olson, Valkey co-creator, maintainer, and Technical Steering Committee member.",
-      "published_at": "2026-11-14T07:15:19Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/RK3Qz0bh1cE/hqdefault.jpg"
+      "description": "GitHub Copilot catches surface-level issues, but what about hardware-specific constraints, firmware interactions, and system-level ...",
+      "published_at": "2026-11-20T15:00:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/M_tzUBAfRP0/hqdefault.jpg"
     },
     {
-      "title": "How a personal AI productivity hack became Slack&#39;s internal tool",
-      "video_id": "3Qyd9cIuULA",
+      "title": "Can you trust your AI agent? Niels Provos built a trap to find out",
+      "video_id": "UNUNQIMp7FA",
       "channel_title": "GitHub",
-      "description": "Frances Coronel, a product engineer at Slack, built a personal AI setup to work faster and shared it in a public channel. Engineers ...",
-      "published_at": "2026-11-13T18:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3Qyd9cIuULA/hqdefault.jpg"
+      "description": "Can you trust an autonomous AI agent to browse the web on your behalf without leaking private data? In this clip from our ...",
+      "published_at": "2026-11-20T13:00:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/UNUNQIMp7FA/hqdefault.jpg"
     },
     {
-      "title": "Niels Provos on creating bcrypt, defending Google, and securing AI agents",
-      "video_id": "EJVwqt8EVOo",
+      "title": "Code is the easy part: building Home Assistant in the open",
+      "video_id": "q-dvPBfZuGs",
       "channel_title": "GitHub",
-      "description": "Sit down with legendary cybersecurity researcher Niels Provos as he reflects on three decades of breaking, building, and securing ...",
-      "published_at": "2026-11-13T15:00:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/EJVwqt8EVOo/hqdefault.jpg"
+      "description": "\"Building in the open\" usually means one thing: code on GitHub. As engineers, the Home Assistant team will tell you that's the ...",
+      "published_at": "2026-11-19T15:00:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/q-dvPBfZuGs/hqdefault.jpg"
     },
     {
-      "title": "What is new in GitHub: October releases explained",
-      "video_id": "39ys3AdPzHo",
+      "title": "Exploring the code that landed Apollo 11 on the Moon",
+      "video_id": "KbcX_JoIvEg",
       "channel_title": "GitHub",
-      "description": "October brought major updates across the GitHub ecosystem, but what do these changes actually mean for your team's ...",
-      "published_at": "2026-11-12T22:25:25Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/39ys3AdPzHo/hqdefault.jpg"
+      "description": "You can read the original source code that sent Apollo 11 to the Moon right on GitHub. Led by Margaret Hamilton and the MIT ...",
+      "published_at": "2026-11-19T13:00:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/KbcX_JoIvEg/hqdefault.jpg"
     },
     {
-      "title": "Stop waiting on your own pull requests: GitHub stacked PRs in practice",
-      "video_id": "6bv4VZUM2kg",
+      "title": "How we optimize GitHub Copilot for every new model",
+      "video_id": "JSC8eVojIWY",
       "channel_title": "GitHub",
-      "description": "Big pull requests slow everyone down, creating review bottlenecks, stalling feedback loops, and disrupting developer momentum.",
-      "published_at": "2026-11-12T15:03:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/6bv4VZUM2kg/hqdefault.jpg"
+      "description": "How do you ship a coding agent that works smoothly across OpenAI, Claude, Gemini, and whatever model drops next week?",
+      "published_at": "2026-11-18T15:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/JSC8eVojIWY/hqdefault.jpg"
     },
     {
-      "title": "What&#39;s worth building when AI can build anything?",
-      "video_id": "VY4jwwNF9No",
+      "title": "Why VCs invest $9 billion every year in commercial open source",
+      "video_id": "dqbA7myBYTs",
       "channel_title": "GitHub",
-      "description": "AI can build almost anything you ask it to, which makes a harder question unavoidable: what's actually worth building?",
-      "published_at": "2026-11-11T18:00:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/VY4jwwNF9No/hqdefault.jpg"
+      "description": "Think open source projects cannot attract serious venture funding? In this clip from The GitHub Podcast, Serena partner, Matt ...",
+      "published_at": "2026-11-18T13:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/dqbA7myBYTs/hqdefault.jpg"
     },
     {
-      "title": "Why GitHub stars don&#39;t pay the bills: inside commercial open source | S02E07 | The GitHub Podcast",
-      "video_id": "rbsXaIGQXMQ",
+      "title": "Stop manually picking AI models: how GitHub Copilot Fusion works",
+      "video_id": "9UMpD5QMU-c",
       "channel_title": "GitHub",
-      "description": "In this episode of The GitHub Podcast, Andrea Griffiths and GPS are joined by the co-authors of the annual State of Commercial ...",
-      "published_at": "2026-11-11T15:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/rbsXaIGQXMQ/hqdefault.jpg"
+      "description": "Learn what GitHub Copilot Fusion is and how it removes the guesswork of choosing between models from the leading providers.",
+      "published_at": "2026-11-17T19:00:30Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/9UMpD5QMU-c/hqdefault.jpg"
     }
   ]
 }

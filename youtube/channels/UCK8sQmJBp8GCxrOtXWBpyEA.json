@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:35.872816",
+  "fetched_at": "2026-11-22T05:43:51.812612",
   "channel_id": "UCK8sQmJBp8GCxrOtXWBpyEA",
   "channel_title": "Google",
   "count": 10,
   "videos": [
+    {
+      "title": "Creativity is a team sport | Walter Isaacson &amp; Kent Walker",
+      "video_id": "Di8ntBu1ouY",
+      "channel_title": "Google",
+      "description": "Is innovation a solo pursuit? In this episode of Dialogues, bestselling author Walter Isaacson joins Kent Walker, Alphabet and ...",
+      "published_at": "2026-11-19T17:00:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Di8ntBu1ouY/hqdefault.jpg"
+    },
     {
       "title": "In our element",
       "video_id": "MJ5f8oJsDaY",
@@ -75,14 +83,6 @@
       "description": "Here are 3 ways to use Google Search to help with your next study session: Turn your notes into PDFs 1️⃣ Head to AI Mode ...",
       "published_at": "2026-10-27T20:22:06Z",
       "thumbnail_url": "https://i.ytimg.com/vi/fKYjE9_qNSg/hqdefault.jpg"
-    },
-    {
-      "title": "Tap to pause to find your Halloween costume 🎃",
-      "video_id": "dQMYDBGX0uk",
-      "channel_title": "Google",
-      "description": "Food costumes are dominating the Search trends this year. Tap to pause the video, then drop the emoji in the comments.",
-      "published_at": "2026-10-26T19:05:19Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/dQMYDBGX0uk/hqdefault.jpg"
     }
   ]
 }

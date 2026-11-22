@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:33.058512",
+  "fetched_at": "2026-11-22T05:43:49.001533",
   "channel_id": "UCGaljggE9-omQFhK8wFQ2PQ",
   "channel_title": "MrGrantGregoryAI",
   "count": 10,
   "videos": [
+    {
+      "title": "Grand FAP Auto",
+      "video_id": "ryEk5vde2I0",
+      "channel_title": "MrGrantGregoryAI",
+      "description": "We discuss the Game GTA 6 and all the take on it from the ridiculous to the absurd .",
+      "published_at": "2026-11-21T14:06:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ryEk5vde2I0/hqdefault.jpg"
+    },
     {
       "title": "Street FAPper Unite",
       "video_id": "jIb1y44tKK8",
@@ -75,14 +83,6 @@
       "description": "The Full Aussie crew get into it tonight; why does Amazon keep doing this, what does it mean for good TV, and is there any hope ...",
       "published_at": "2026-09-26T14:14:39Z",
       "thumbnail_url": "https://i.ytimg.com/vi/uXf8LZPZs88/hqdefault.jpg"
-    },
-    {
-      "title": "The Full Aussie Podcast Has A Crappy Week",
-      "video_id": "3ZK_vRy8iRY",
-      "channel_title": "MrGrantGregoryAI",
-      "description": "The Full Aussie crew get into it tonight; why does Amazon keep doing this, what does it mean for good TV, and is there any hope ...",
-      "published_at": "2026-09-19T14:20:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3ZK_vRy8iRY/hqdefault.jpg"
     }
   ]
 }

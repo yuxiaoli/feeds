@@ -1,9 +1,49 @@
 {
-  "fetched_at": "2026-11-15T05:29:29.386734",
+  "fetched_at": "2026-11-22T05:43:45.583710",
   "channel_id": "UCEuiOszNd6msGgqsD0f9YAQ",
   "channel_title": "Interesting Engineering",
   "count": 10,
   "videos": [
+    {
+      "title": "Agrotonomy grows food on towers where it rains inside",
+      "video_id": "JS73C4T-R04",
+      "channel_title": "Interesting Engineering",
+      "description": "Agrotonomy, which began in Spain as Ibiza Farms, builds vertical farms from Tower Garden aeroponic towers, where a 45-watt ...",
+      "published_at": "2026-11-20T20:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/JS73C4T-R04/hqdefault.jpg"
+    },
+    {
+      "title": "Lishi 2-in-1: The tiny tool that picks a lock and reads its key",
+      "video_id": "xZ4mXkj_KGM",
+      "channel_title": "Interesting Engineering",
+      "description": "The Lishi 2-in-1 is a locksmith tool that picks a lock and then decodes it, reading the depth of each wafer or pin from a scale on its ...",
+      "published_at": "2026-11-19T23:00:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/xZ4mXkj_KGM/hqdefault.jpg"
+    },
+    {
+      "title": "AI teaches a 5-ton John Deere loader to balance, spin and drive on two wheels",
+      "video_id": "YeDUlPtNCZo",
+      "channel_title": "Interesting Engineering",
+      "description": "Researchers at ETH Zurich's Robotic Systems Lab, with John Deere's Blue River Technology, Gravis Robotics and Intel, used ...",
+      "published_at": "2026-11-18T19:30:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YeDUlPtNCZo/hqdefault.jpg"
+    },
+    {
+      "title": "The 7,600-ton school in Shanghai that walked to a new address on robotic legs",
+      "video_id": "tVvPforE2NQ",
+      "channel_title": "Interesting Engineering",
+      "description": "In October 2020, engineers in Shanghai moved the 85-year-old Lagena Primary School out of the way of a new office and ...",
+      "published_at": "2026-11-17T23:00:30Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/tVvPforE2NQ/hqdefault.jpg"
+    },
+    {
+      "title": "X07: The 560-gram drone that can lift up to two kilograms",
+      "video_id": "BHEkxHXYESU",
+      "channel_title": "Interesting Engineering",
+      "description": "SkyLark System's SL-X07 is a seven-inch carbon-fibre FPV quadcopter that the company says flies at up to 150 km/h, reaches ...",
+      "published_at": "2026-11-16T23:00:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/BHEkxHXYESU/hqdefault.jpg"
+    },
     {
       "title": "This mini space shuttle just got cleared to land on a runway",
       "video_id": "Es60F9cLBxI",
@@ -43,46 +83,6 @@
       "description": "At Xiamen Port in China's Fujian province, fully electric tugboats now guide ships on routine berthing jobs and recharge in about ...",
       "published_at": "2026-11-09T18:00:13Z",
       "thumbnail_url": "https://i.ytimg.com/vi/8LZ734jaRuE/hqdefault.jpg"
-    },
-    {
-      "title": "Spinning Rotors, Suction Sails and Giant Wings: The Return of Wind-Powered Ships",
-      "video_id": "ItttbRa5x4Q",
-      "channel_title": "Interesting Engineering",
-      "description": "Sponsor: Learn more about Sandvik's vision for the future of manufacturing: ...",
-      "published_at": "2026-11-08T09:00:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ItttbRa5x4Q/hqdefault.jpg"
-    },
-    {
-      "title": "Why Cargo Ships Are Putting Up Sails Again",
-      "video_id": "nEnbuYPK35c",
-      "channel_title": "Interesting Engineering",
-      "description": "Sails are back on cargo ships. By June 2026, more than 100 large commercial vessels had been fitted with wind propulsion.",
-      "published_at": "2026-11-08T09:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/nEnbuYPK35c/hqdefault.jpg"
-    },
-    {
-      "title": "This Robot Brain Can Try a New Task After Watching It Once",
-      "video_id": "bxSTOfXxkyU",
-      "channel_title": "Interesting Engineering",
-      "description": "US robotics startup Generalist has shown its GEN-1.5 model fitting an even thinner rubber O-ring onto a metal part, fully ...",
-      "published_at": "2026-11-06T18:00:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/bxSTOfXxkyU/hqdefault.jpg"
-    },
-    {
-      "title": "Monumental&#39;s robots lay every brick of a Dutch house",
-      "video_id": "kvqjpWc0TcM",
-      "channel_title": "Interesting Engineering",
-      "description": "Amsterdam-based Monumental says its autonomous robots laid every brick of a house in Almere, the Netherlands, including ...",
-      "published_at": "2026-11-06T00:00:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/kvqjpWc0TcM/hqdefault.jpg"
-    },
-    {
-      "title": "This Floor Lamp Folds Your Laundry and Makes Your Bed",
-      "video_id": "31yIEy1Idl8",
-      "channel_title": "Interesting Engineering",
-      "description": "Palo Alto startup Syncere's Lume, a floor lamp with a hidden robotic arm that folds laundry, makes the bed and tidies up, has been ...",
-      "published_at": "2026-11-04T23:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/31yIEy1Idl8/hqdefault.jpg"
     }
   ]
 }

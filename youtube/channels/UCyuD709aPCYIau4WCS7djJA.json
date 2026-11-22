@@ -1,16 +1,32 @@
 {
-  "fetched_at": "2026-11-15T05:30:14.940509",
+  "fetched_at": "2026-11-22T05:44:30.092105",
   "channel_id": "UCyuD709aPCYIau4WCS7djJA",
   "channel_title": "Star Walk",
   "count": 10,
   "videos": [
     {
-      "title": "🔎☄️ Try these Google searches and see what happens!",
-      "video_id": "xXdyExSzJuI",
+      "title": "Voyager 1 reached one light-day from Earth 🌍",
+      "video_id": "w_ttQI227RA",
       "channel_title": "Star Walk",
-      "description": "We've rounded up some fun space-themed Easter eggs hidden in Google Search. Just type in these keywords and watch the ...",
-      "published_at": "2026-11-13T14:15:40Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xXdyExSzJuI/hqdefault.jpg"
+      "description": "On November 18, 2026, NASA's Voyager 1 became the first human-made object to reach one light-day from Earth. That's about ...",
+      "published_at": "2026-11-18T15:52:58Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/w_ttQI227RA/hqdefault.jpg"
+    },
+    {
+      "title": "The paths the Sun and the planets follow as seen from Earth 🌍🪐",
+      "video_id": "Zzu10Gw4SlA",
+      "channel_title": "Star Walk",
+      "description": "This video shows how the planets move relative to Earth. Each planet's unique orbital speed creates beautiful, flower-like paths ...",
+      "published_at": "2026-11-16T20:58:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Zzu10Gw4SlA/hqdefault.jpg"
+    },
+    {
+      "title": "The Leonids return! ☄️🦁",
+      "video_id": "pvEdWANPIpg",
+      "channel_title": "Star Walk",
+      "description": "In November 1966, some observers witnessed around 50 meteors EVERY SECOND. The Leonids became legendary for their ...",
+      "published_at": "2026-11-15T20:53:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pvEdWANPIpg/hqdefault.jpg"
     },
     {
       "title": "If you could text Voyager",
@@ -21,14 +37,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/OKRS6-pSk5o/hqdefault.jpg"
     },
     {
-      "title": "Venus is done moving backward ➡️✨",
-      "video_id": "aWDHlFw_fto",
-      "channel_title": "Star Walk",
-      "description": "On November 11, Venus ends its retrograde motion and starts moving eastward against the background stars. And it's making the ...",
-      "published_at": "2026-11-11T08:36:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/aWDHlFw_fto/hqdefault.jpg"
-    },
-    {
       "title": "What do constellations look like from space?",
       "video_id": "JkkKW6yNRuM",
       "channel_title": "Star Walk",
@@ -37,28 +45,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/JkkKW6yNRuM/hqdefault.jpg"
     },
     {
-      "title": "This is what the Milky Way’s stellar nurseries look like in 3D 🌌",
-      "video_id": "Vwyh2tugKHI",
-      "channel_title": "Star Walk",
-      "description": "Using data from ESA's Gaia space telescope, scientists created the most accurate 3D map yet of nearby star-forming regions in ...",
-      "published_at": "2026-11-06T10:40:08Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Vwyh2tugKHI/hqdefault.jpg"
-    },
-    {
       "title": "Mercury Retrograde",
       "video_id": "cmpxTzPTRGI",
       "channel_title": "Star Walk",
       "description": "Mercury goes retrograde three or four times a year. Its position relative to Earth and the Sun repeats roughly every 116 days ...",
       "published_at": "2026-11-05T11:55:31Z",
       "thumbnail_url": "https://i.ytimg.com/vi/cmpxTzPTRGI/hqdefault.jpg"
-    },
-    {
-      "title": "I need some space 💫",
-      "video_id": "0z0j7NuVvtQ",
-      "channel_title": "Star Walk",
-      "description": "A dark field, a clear sky, and a few billion stars should do. #space #stargazing #spacelovers #astronomy #starwalk.",
-      "published_at": "2026-11-02T07:37:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/0z0j7NuVvtQ/hqdefault.jpg"
     },
     {
       "title": "🌌 November 2026 is packed with spectacular celestial events!",
@@ -83,6 +75,14 @@
       "description": "Earth takes one year to orbit the Sun. The Sun needs about 230 million years to complete one orbit around the center of the Milky ...",
       "published_at": "2026-10-30T10:02:37Z",
       "thumbnail_url": "https://i.ytimg.com/vi/PZ3TGCOX5F4/hqdefault.jpg"
+    },
+    {
+      "title": "✨ Three stars in a row? You’ve found Orion’s Belt!",
+      "video_id": "V4P4yvS7puM",
+      "channel_title": "Star Walk",
+      "description": "October is a great time to get reacquainted with Orion. Look before dawn to catch the Hunter high in the sky. Here's what to look ...",
+      "published_at": "2026-10-16T06:27:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/V4P4yvS7puM/hqdefault.jpg"
     }
   ]
 }

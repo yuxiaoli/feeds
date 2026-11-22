@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:27.128739",
+  "fetched_at": "2026-11-22T05:43:43.396316",
   "channel_id": "UCE_M8A5yxnLfW0KghEeajjw",
   "channel_title": "Apple",
   "count": 10,
   "videos": [
+    {
+      "title": "Take a behind-the-scenes look at the making of the new action-packed Apple Pay film.",
+      "video_id": "Hz64WOtsT4Y",
+      "channel_title": "Apple",
+      "description": "",
+      "published_at": "2026-11-18T17:04:41Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Hz64WOtsT4Y/hqdefault.jpg"
+    },
     {
       "title": "“The Dreamer”: An Apple Holiday Film featuring MacBook Neo",
       "video_id": "Sp54mxnWjUM",
@@ -75,14 +83,6 @@
       "description": "Open possibilities with the new 14-inch MacBook Pro. Powered by the new M6 chip, with up to 13x faster on-device AI ...",
       "published_at": "2026-10-27T13:16:16Z",
       "thumbnail_url": "https://i.ytimg.com/vi/xWfNhWn88Bc/hqdefault.jpg"
-    },
-    {
-      "title": "The new iPad mini: Thinner. Lighter. Ultraportable.",
-      "video_id": "3pQYJ_Um7YI",
-      "channel_title": "Apple",
-      "description": "The new iPad mini is thinner, lighter, and ultraportable* — now with an 8.5-inch Super Retina XDR display with OLED for deeper ...",
-      "published_at": "2026-10-26T13:17:04Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3pQYJ_Um7YI/hqdefault.jpg"
     }
   ]
 }

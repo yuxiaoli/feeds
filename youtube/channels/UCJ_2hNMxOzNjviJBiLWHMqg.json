@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-15T05:29:34.451318",
+  "fetched_at": "2026-11-22T05:43:50.392544",
   "channel_id": "UCJ_2hNMxOzNjviJBiLWHMqg",
   "channel_title": "DamiLee",
   "count": 10,
   "videos": [
+    {
+      "title": "Why Hong Kong Has the Longest Outdoor Escalator System",
+      "video_id": "0BcEu7SKX_A",
+      "channel_title": "DamiLee",
+      "description": "The first time I rode the Central–Mid-Levels escalator, I didn't realize it only runs one way at a time: downhill from 6 to 10AM for the ...",
+      "published_at": "2026-11-19T15:00:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0BcEu7SKX_A/hqdefault.jpg"
+    },
     {
       "title": "The Buildings That Built Hong Kong",
       "video_id": "bqvGRr4vi4I",
@@ -75,14 +83,6 @@
       "description": "Is it possible the Great Pyramid of Giza got its shape from the top down? The oldest written account says so. The Greek historian ...",
       "published_at": "2026-10-19T15:00:16Z",
       "thumbnail_url": "https://i.ytimg.com/vi/UtIOsofP0WI/hqdefault.jpg"
-    },
-    {
-      "title": "The Point of the Pyramids",
-      "video_id": "GbMl4cPHOZc",
-      "channel_title": "DamiLee",
-      "description": "Did you know the tip of an Egyptian pyramid had its own name and its own celebration? It's called a pyramidion, or benbenet in ...",
-      "published_at": "2026-10-15T16:00:25Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/GbMl4cPHOZc/hqdefault.jpg"
     }
   ]
 }
