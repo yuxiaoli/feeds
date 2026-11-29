@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-22T05:43:47.604728",
+  "fetched_at": "2026-11-29T06:18:07.530826",
   "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
   "channel_title": "Microsoft",
   "count": 10,
@@ -45,14 +45,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Jwp2aZDSVss/hqdefault.jpg"
     },
     {
-      "title": "A moment unlike any other | Microsoft Ignite 2026",
-      "video_id": "I7ovGye-ACc",
-      "channel_title": "Microsoft",
-      "description": "This moment is about ensuring the benefits of AI reach us all. That's why Microsoft is building a frontier ecosystem - where ...",
-      "published_at": "2026-11-17T18:06:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I7ovGye-ACc/hqdefault.jpg"
-    },
-    {
       "title": "Majorana 2 Explained: The road to 1000x improvement",
       "video_id": "ytfzbmLCTas",
       "channel_title": "Microsoft",
@@ -83,6 +75,14 @@
       "description": "ATT data scientists Natalie Gilbert and Hector Tejada are building ways to help employees navigate critical HR tasks when they ...",
       "published_at": "2026-10-23T16:54:02Z",
       "thumbnail_url": "https://i.ytimg.com/vi/l7HGtHMDx38/hqdefault.jpg"
+    },
+    {
+      "title": "How agentic discovery can help the construction industry reduce its carbon footprint",
+      "video_id": "i8IZfeuQypc",
+      "channel_title": "Microsoft",
+      "description": "Researchers at Saint-Gobain are using Microsoft Discovery to accelerate scientific research and identify promising new molecules ...",
+      "published_at": "2026-10-20T08:15:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/i8IZfeuQypc/hqdefault.jpg"
     }
   ]
 }

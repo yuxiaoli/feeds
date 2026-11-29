@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-22T05:44:22.272476",
+  "fetched_at": "2026-11-29T06:18:42.799616",
   "channel_id": "UCnyJbOnQSqZ6WrTv32mX4Dg",
   "channel_title": "Brutal Bikes",
   "count": 10,
   "videos": [
+    {
+      "title": "NIGHT TAKEOVER - SUPERBIKES (feat. Beyond101)",
+      "video_id": "RbCoJNfK93Y",
+      "channel_title": "Brutal Bikes",
+      "description": "Shop ▻ http://brutalbikes.shop Instagram ▻ https://www.instagram.com/brutal_bikes Show some love to ▻ Beyond 101 ...",
+      "published_at": "2026-11-27T12:34:47Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/RbCoJNfK93Y/hqdefault.jpg"
+    },
     {
       "title": "WE WILL RIDE - TILL WE DIE - MV Agusta RUSH 1000 (feat. ImKay, Jose Gallina &amp; Steve Stacey)",
       "video_id": "Q8bXtAV-Tx0",
@@ -75,14 +83,6 @@
       "description": "Shop ▻ http://brutalbikes.shop Instagram ▻ https://www.instagram.com/brutal_bikes Show some love to ▻ Michele Fantazzini ...",
       "published_at": "2026-03-19T14:00:23Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Dn7ZUhkPHNc/hqdefault.jpg"
-    },
-    {
-      "title": "WE WILL RIDE - TILL WE DIE (feat. BrickCityMedia, Revrozell, FlicksbyJames)",
-      "video_id": "lFTaP2CvsA0",
-      "channel_title": "Brutal Bikes",
-      "description": "Shop ▻ http://brutalbikes.shop Instagram ▻ https://www.instagram.com/brutal_bikes Show some love to ▻ BrickCityMedia ...",
-      "published_at": "2026-03-12T14:01:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/lFTaP2CvsA0/hqdefault.jpg"
     }
   ]
 }

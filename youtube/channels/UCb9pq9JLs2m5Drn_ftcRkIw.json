@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-22T05:44:11.553635",
+  "fetched_at": "2026-11-29T06:18:32.012514",
   "channel_id": "UCb9pq9JLs2m5Drn_ftcRkIw",
   "channel_title": "Hemo Calisthenics",
   "count": 10,
   "videos": [
+    {
+      "title": "كيف ترفع رجولك من الPike push-up",
+      "video_id": "O6pvNZukyZ0",
+      "channel_title": "Hemo Calisthenics",
+      "description": "",
+      "published_at": "2026-11-25T11:31:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/O6pvNZukyZ0/hqdefault.jpg"
+    },
+    {
+      "title": "كيف تسوي تمرين Straight bar dip",
+      "video_id": "rBUyacZ2He8",
+      "channel_title": "Hemo Calisthenics",
+      "description": "",
+      "published_at": "2026-11-22T11:18:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rBUyacZ2He8/hqdefault.jpg"
+    },
     {
       "title": "فلوق تمرين كالسثنكس متقدم",
       "video_id": "KcncAOG6vv0",
@@ -67,22 +83,6 @@
       "description": "",
       "published_at": "2026-10-23T11:00:22Z",
       "thumbnail_url": "https://i.ytimg.com/vi/PX5Sr8qNHNw/hqdefault.jpg"
-    },
-    {
-      "title": "الكالسثنكس ليست مجرد استعراض",
-      "video_id": "ZiGl1q1hFHw",
-      "channel_title": "Hemo Calisthenics",
-      "description": "",
-      "published_at": "2026-10-22T11:17:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ZiGl1q1hFHw/hqdefault.jpg"
-    },
-    {
-      "title": "تمرين في الحلقات",
-      "video_id": "HSTasNu-Ffg",
-      "channel_title": "Hemo Calisthenics",
-      "description": "",
-      "published_at": "2026-10-12T09:48:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/HSTasNu-Ffg/hqdefault.jpg"
     }
   ]
 }

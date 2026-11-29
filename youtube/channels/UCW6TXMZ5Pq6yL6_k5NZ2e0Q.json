@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-22T05:44:05.138485",
+  "fetched_at": "2026-11-29T06:18:25.527480",
   "channel_id": "UCW6TXMZ5Pq6yL6_k5NZ2e0Q",
   "channel_title": "Socratica",
   "count": 10,
   "videos": [
+    {
+      "title": "Socratica x Patreon #GiftCoal 🎁 the hidden beauty 🔥 Chemistry",
+      "video_id": "Qj8qti-2Lmk",
+      "channel_title": "Socratica",
+      "description": "We've all seen those diamond commercials...#GiftCoal is here to change your mind about what makes the perfect present!",
+      "published_at": "2026-11-23T08:00:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Qj8qti-2Lmk/hqdefault.jpg"
+    },
     {
       "title": "How to solve the Birthday Problem 🎂 Probability &amp; Statistics",
       "video_id": "otbfIorFkQ8",
@@ -75,14 +83,6 @@
       "description": "Join our Patreon: https://www.patreon.com/cw/socratica Sign up for Socratica Courses: ...",
       "published_at": "2026-03-03T11:01:31Z",
       "thumbnail_url": "https://i.ytimg.com/vi/u5kq2VpSAgo/hqdefault.jpg"
-    },
-    {
-      "title": "tkinter - Building UIs with Python",
-      "video_id": "VmCbkSEyMM0",
-      "channel_title": "Socratica",
-      "description": "Join our Patreon: https://www.patreon.com/cw/socratica Sign up for Socratica Courses: ...",
-      "published_at": "2026-02-02T11:01:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/VmCbkSEyMM0/hqdefault.jpg"
     }
   ]
 }

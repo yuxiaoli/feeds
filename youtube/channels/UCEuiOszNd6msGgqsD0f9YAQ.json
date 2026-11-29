@@ -1,9 +1,65 @@
 {
-  "fetched_at": "2026-11-22T05:43:45.583710",
+  "fetched_at": "2026-11-29T06:18:05.397613",
   "channel_id": "UCEuiOszNd6msGgqsD0f9YAQ",
   "channel_title": "Interesting Engineering",
   "count": 10,
   "videos": [
+    {
+      "title": "This suitcase-sized drone flies on four jet engines and refuels in under a minute",
+      "video_id": "f_6HsrNla64",
+      "channel_title": "Interesting Engineering",
+      "description": "Dallas-based FusionFlight is taking pre-orders for the JetQuad AB7, a VTOL drone lifted and steered by four microturbine jet ...",
+      "published_at": "2026-11-27T19:09:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/f_6HsrNla64/hqdefault.jpg"
+    },
+    {
+      "title": "The Korean swing robot that fact-checks golf brands",
+      "video_id": "kl8ggJq1618",
+      "channel_title": "Interesting Engineering",
+      "description": "The Korea Institute of Golf & Sports (KIGOS), a government-backed lab in Incheon set up in 2013, tests drivers, shafts, putters and ...",
+      "published_at": "2026-11-26T18:44:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/kl8ggJq1618/hqdefault.jpg"
+    },
+    {
+      "title": "NTU says this seed-sized robot packs five surgical tools into 4.4 millimetres",
+      "video_id": "TK2kHeNqv_0",
+      "channel_title": "Interesting Engineering",
+      "description": "Researchers at Nanyang Technological University, Singapore, have built a 4.4 mm soft robot that can move, cut tissue, release ...",
+      "published_at": "2026-11-25T19:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/TK2kHeNqv_0/hqdefault.jpg"
+    },
+    {
+      "title": "This robot can paint high-rises up to 100 metres tall",
+      "video_id": "t0CzZ0RMw_s",
+      "channel_title": "Interesting Engineering",
+      "description": "Shenzhen-based BrightMaster Robotics' T100 is a facade-painting robot that mounts on the standard 2 to 4-metre gondolas ...",
+      "published_at": "2026-11-24T16:30:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/t0CzZ0RMw_s/hqdefault.jpg"
+    },
+    {
+      "title": "Suitcases now &#39;climb stairs&#39; on their own at this Chinese train station",
+      "video_id": "QCOM-HvcQz8",
+      "channel_title": "Interesting Engineering",
+      "description": "Xinxiang Station in China's Henan province has put a sensor-triggered luggage conveyor into service beside its entrance ...",
+      "published_at": "2026-11-23T19:30:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QCOM-HvcQz8/hqdefault.jpg"
+    },
+    {
+      "title": "The race for fusion: Inside the leading companies",
+      "video_id": "ncVEmnF1d7s",
+      "channel_title": "Interesting Engineering",
+      "description": "For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very ...",
+      "published_at": "2026-11-22T09:00:14Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ncVEmnF1d7s/hqdefault.jpg"
+    },
+    {
+      "title": "ITER vs SPARC vs TAE vs China: Who Gets Fusion First?",
+      "video_id": "231oVeCt-WA",
+      "channel_title": "Interesting Engineering",
+      "description": "For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very ...",
+      "published_at": "2026-11-22T09:00:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/231oVeCt-WA/hqdefault.jpg"
+    },
     {
       "title": "Agrotonomy grows food on towers where it rains inside",
       "video_id": "JS73C4T-R04",
@@ -27,62 +83,6 @@
       "description": "Researchers at ETH Zurich's Robotic Systems Lab, with John Deere's Blue River Technology, Gravis Robotics and Intel, used ...",
       "published_at": "2026-11-18T19:30:22Z",
       "thumbnail_url": "https://i.ytimg.com/vi/YeDUlPtNCZo/hqdefault.jpg"
-    },
-    {
-      "title": "The 7,600-ton school in Shanghai that walked to a new address on robotic legs",
-      "video_id": "tVvPforE2NQ",
-      "channel_title": "Interesting Engineering",
-      "description": "In October 2020, engineers in Shanghai moved the 85-year-old Lagena Primary School out of the way of a new office and ...",
-      "published_at": "2026-11-17T23:00:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/tVvPforE2NQ/hqdefault.jpg"
-    },
-    {
-      "title": "X07: The 560-gram drone that can lift up to two kilograms",
-      "video_id": "BHEkxHXYESU",
-      "channel_title": "Interesting Engineering",
-      "description": "SkyLark System's SL-X07 is a seven-inch carbon-fibre FPV quadcopter that the company says flies at up to 150 km/h, reaches ...",
-      "published_at": "2026-11-16T23:00:20Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/BHEkxHXYESU/hqdefault.jpg"
-    },
-    {
-      "title": "This mini space shuttle just got cleared to land on a runway",
-      "video_id": "Es60F9cLBxI",
-      "channel_title": "Interesting Engineering",
-      "description": "The FAA has licensed Sierra Space to land its Dream Chaser spaceplane at Vandenberg Space Force Base in California, ...",
-      "published_at": "2026-11-13T18:00:32Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Es60F9cLBxI/hqdefault.jpg"
-    },
-    {
-      "title": "RAVEN drone walks, hops and leaps into flight like a crow",
-      "video_id": "QP48_pVEBLM",
-      "channel_title": "Interesting Engineering",
-      "description": "EPFL researchers have built RAVEN in 2024, a 620-gram fixed-wing drone with bird-inspired legs that let it walk, hop over gaps ...",
-      "published_at": "2026-11-12T21:55:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/QP48_pVEBLM/hqdefault.jpg"
-    },
-    {
-      "title": "This startup sends your groceries through underground pipes",
-      "video_id": "25d2kQgkl6g",
-      "channel_title": "Interesting Engineering",
-      "description": "Austin startup Pipedream Labs runs battery-powered robots on rails through pipes buried a few feet underground, delivering ...",
-      "published_at": "2026-11-11T17:30:08Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/25d2kQgkl6g/hqdefault.jpg"
-    },
-    {
-      "title": "Why Did Boston Dynamics Put Wheels on Its Humanoid?",
-      "video_id": "QZ7sgPUdTxk",
-      "channel_title": "Interesting Engineering",
-      "description": "Boston Dynamics has swapped its Atlas humanoid's feet for off-the-shelf scooter wheels, using a single custom adapter on the ...",
-      "published_at": "2026-11-10T21:30:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/QZ7sgPUdTxk/hqdefault.jpg"
-    },
-    {
-      "title": "These Tugboats Push Giant Ships Around on Battery Power",
-      "video_id": "8LZ734jaRuE",
-      "channel_title": "Interesting Engineering",
-      "description": "At Xiamen Port in China's Fujian province, fully electric tugboats now guide ships on routine berthing jobs and recharge in about ...",
-      "published_at": "2026-11-09T18:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8LZ734jaRuE/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-22T05:43:29.685060",
+  "fetched_at": "2026-11-29T06:17:49.391341",
   "channel_id": "UC04FyDIvYXNecpbG8gyOw4A",
   "channel_title": "Meta",
   "count": 10,
   "videos": [
+    {
+      "title": "Reel of the Week | The Harpist Living on a Turkey Farm",
+      "video_id": "_Bap4F2gaUk",
+      "channel_title": "Meta",
+      "description": "goldiilockx (@goldiilockx) is a harpist with a heart for music, community, and a little turkey magic ✨ living on a regenerative turkey ...",
+      "published_at": "2026-11-26T18:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/_Bap4F2gaUk/hqdefault.jpg"
+    },
     {
       "title": "How veteran Jerry LeBlanc uses Ray-Ban Meta smart glasses to help care for his farm",
       "video_id": "30R0WDgTf4o",
@@ -75,14 +83,6 @@
       "description": "Barber and creator Vic Blends is known for the conversations that happen in his chair. For Veterans Day, he gave U.S. Coast ...",
       "published_at": "2026-11-12T00:55:07Z",
       "thumbnail_url": "https://i.ytimg.com/vi/NNdJGAuj8HU/hqdefault.jpg"
-    },
-    {
-      "title": "Stories from Our Veterans, with Vic Blends — Sam Meyer",
-      "video_id": "nDBLJ2oj2LI",
-      "channel_title": "Meta",
-      "description": "Barber and creator Vic Blends is known for the conversations that happen in his chair. For Veterans Day, he gave 102-year-old ...",
-      "published_at": "2026-11-12T00:55:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/nDBLJ2oj2LI/hqdefault.jpg"
     }
   ]
 }

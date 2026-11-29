@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-22T05:43:55.326245",
+  "fetched_at": "2026-11-29T06:18:15.477190",
   "channel_id": "UCKo61AAaRD00ibCWJZ321MQ",
   "channel_title": "SoKrispyMedia",
   "count": 10,
   "videos": [
+    {
+      "title": "Chalk Warfare 4.5 | BEFORE &amp; AFTER #vfx",
+      "video_id": "8kRsv4iPS3U",
+      "channel_title": "SoKrispyMedia",
+      "description": "",
+      "published_at": "2026-11-29T02:45:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8kRsv4iPS3U/hqdefault.jpg"
+    },
     {
       "title": "The Chalk Warfare Closed Beta is Finally Here",
       "video_id": "YLuwPgJkUNw",
@@ -75,14 +83,6 @@
       "description": "Drawing a Chalk Warfare pickaxe based on comments from previous videos! Leave a comment what you'd like to see drawn next!",
       "published_at": "2025-12-15T02:30:02Z",
       "thumbnail_url": "https://i.ytimg.com/vi/1psV1miZVL8/hqdefault.jpg"
-    },
-    {
-      "title": "Realistic Rick and Morty | BEFORE &amp; AFTER #vfx",
-      "video_id": "UiMLVW1CFRU",
-      "channel_title": "SoKrispyMedia",
-      "description": "Behind the Scenes Magic on how we pulled off realistic Rick and Morty.",
-      "published_at": "2025-10-20T01:30:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/UiMLVW1CFRU/hqdefault.jpg"
     }
   ]
 }

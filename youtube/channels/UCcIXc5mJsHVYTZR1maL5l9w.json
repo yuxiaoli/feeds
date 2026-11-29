@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-22T05:44:13.751290",
+  "fetched_at": "2026-11-29T06:18:34.185405",
   "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
   "channel_title": "DeepLearningAI",
   "count": 10,
   "videos": [
+    {
+      "title": "Agents that learn while they&#39;re idle #deeplearningai #aiagents #oracle",
+      "video_id": "RrepvxPUGko",
+      "channel_title": "DeepLearningAI",
+      "description": "Your agents can learn while they sleep. When an agent isn't serving requests, it can review its past runs, learn from its mistakes, ...",
+      "published_at": "2026-11-24T16:00:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/RrepvxPUGko/hqdefault.jpg"
+    },
     {
       "title": "Andrew Ng on adding voice to his daughter’s math quiz #deeplearningai #aiagents",
       "video_id": "8cPAg4KEtNM",
@@ -27,6 +35,14 @@
       "description": "Why do AI agents keep making the same mistakes? Most carry nothing forward between sessions. A coding agent that spends 10 ...",
       "published_at": "2026-11-18T14:16:16Z",
       "thumbnail_url": "https://i.ytimg.com/vi/yvFC-X0pAZY/hqdefault.jpg"
+    },
+    {
+      "title": "What could you build with voice? | Andrew Ng #deeplearningai #aiagents",
+      "video_id": "j246dqfIJJg",
+      "channel_title": "DeepLearningAI",
+      "description": "The mouse brought point-and-click. Touchscreens opened up mobile apps. What can better voice interfaces make possible?",
+      "published_at": "2026-11-12T16:00:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/j246dqfIJJg/hqdefault.jpg"
     },
     {
       "title": "Tabular Foundation Models for Data Science Agents",
@@ -53,36 +69,20 @@
       "thumbnail_url": "https://i.ytimg.com/vi/5__Fm2TnPcU/hqdefault.jpg"
     },
     {
-      "title": "Join Andrew Ng at AI Dev NYC for two days of technical sessions and workshops.",
-      "video_id": "p1jhV6LlbFY",
+      "title": "7 AI code review best practices #deeplearningai #qodo",
+      "video_id": "CQ_Cfw6QxSk",
       "channel_title": "DeepLearningAI",
-      "description": "What AI engineering skills will you build next? Join Andrew Ng at AI Dev NYC for two days of technical sessions and workshops ...",
-      "published_at": "2026-10-28T15:00:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/p1jhV6LlbFY/hqdefault.jpg"
+      "description": "A pull request can look clean and still miss a requirement or hide a security issue. When AI writes more of your code, there is often ...",
+      "published_at": "2026-10-26T22:00:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/CQ_Cfw6QxSk/hqdefault.jpg"
     },
     {
-      "title": "Agents on longer tasks need more than one loop",
-      "video_id": "Zo2oyjbTEXA",
+      "title": "Learn from OpenAI, Hugging Face, Andrew Ng and Yann LeCun | AI Dev NYC #aidev #shorts",
+      "video_id": "VgF5aP0amXA",
       "channel_title": "DeepLearningAI",
-      "description": "Learn More: https://bit.ly/4BuaMVb An agent that calls tools and decides its next step can complete a task. Making that agent ...",
-      "published_at": "2026-10-28T11:30:33Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Zo2oyjbTEXA/hqdefault.jpg"
-    },
-    {
-      "title": "Learn to build better AI Agents through better context",
-      "video_id": "CUjHZlvQufk",
-      "channel_title": "DeepLearningAI",
-      "description": "Learn More: https://bit.ly/4yy5iWP The longer an agent works, the more repeated, contradictory, or stale information builds up in its ...",
-      "published_at": "2026-10-20T15:16:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/CUjHZlvQufk/hqdefault.jpg"
-    },
-    {
-      "title": "The Data Engineering Professional Certificate is now on DeepLearning.AI",
-      "video_id": "yUyfHQBXSzs",
-      "channel_title": "DeepLearningAI",
-      "description": "Learn More: https://bit.ly/3ViOXHF Data underlies all modern AI systems, and engineers who know how to build the systems that ...",
-      "published_at": "2026-09-29T05:51:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yUyfHQBXSzs/hqdefault.jpg"
+      "description": "Build your AI engineering skills at AI Dev NYC. Learn from Salil Sethi (OpenAI) on turning new model capabilities into reliable ...",
+      "published_at": "2026-10-26T15:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VgF5aP0amXA/hqdefault.jpg"
     }
   ]
 }

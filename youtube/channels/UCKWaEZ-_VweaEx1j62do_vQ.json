@@ -1,9 +1,49 @@
 {
-  "fetched_at": "2026-11-22T05:43:54.662721",
+  "fetched_at": "2026-11-29T06:18:14.758641",
   "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
   "channel_title": "IBM Technology",
   "count": 10,
   "videos": [
+    {
+      "title": "Is AI too pessimistic? Plus, Jensen Huang returns to NVIDIA",
+      "video_id": "8zo0sFIhTPI",
+      "channel_title": "IBM Technology",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~gZ5HStMQR Could a more pessimistic AI model be ...",
+      "published_at": "2026-11-27T11:00:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8zo0sFIhTPI/hqdefault.jpg"
+    },
+    {
+      "title": "AI Agent Architecture: Where Does Your Agent Actually Run?",
+      "video_id": "_iTbNy5aOR0",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about Agentic Architecture here → https://ibm.biz/~2K5kbPjQ2 Your AI agent isn't really one workload. Legare ...",
+      "published_at": "2026-11-26T12:00:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/_iTbNy5aOR0/hqdefault.jpg"
+    },
+    {
+      "title": "OpenAI&#39;s $1.2M bug hunt, Grok Bot after dark &amp; Optimizely malware",
+      "video_id": "51rbs_HA3m4",
+      "channel_title": "IBM Technology",
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~NbOgTyIYe What does a $1.2 million AI bug hunt ...",
+      "published_at": "2026-11-25T10:30:58Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/51rbs_HA3m4/hqdefault.jpg"
+    },
+    {
+      "title": "What Is Sovereign AI? Data, Models &amp; AI Agents Explained",
+      "video_id": "OX9-zSfT4xI",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about AI Sovereignty here → https://ibm.biz/~6CDCav44a Sovereign AI goes far beyond controlling where data lives.",
+      "published_at": "2026-11-24T12:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/OX9-zSfT4xI/hqdefault.jpg"
+    },
+    {
+      "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
+      "video_id": "h4tHDFCPmQE",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about Agentic Coding here → https://ibm.biz/~6fQmfF0jA Not every AI coding task needs the same workflow.",
+      "published_at": "2026-11-23T12:00:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/h4tHDFCPmQE/hqdefault.jpg"
+    },
     {
       "title": "Drug Design&#39;s Hidden Challenge",
       "video_id": "hWQjNS8iP7M",
@@ -13,44 +53,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/hWQjNS8iP7M/hqdefault.jpg"
     },
     {
-      "title": "Anthropic goes public, ChatGPT gets a wallet &amp; AI designs new drugs",
-      "video_id": "Y6npte_lEKU",
-      "channel_title": "IBM Technology",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~ute2Pt4qM Grand Theft Auto VI and Anthropic's ...",
-      "published_at": "2026-11-20T09:30:19Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Y6npte_lEKU/hqdefault.jpg"
-    },
-    {
-      "title": "4 Types of AI Agent Loops: From Human-Led to Autonomous",
-      "video_id": "4LINhsEZEDI",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Loop Engineering here → https://ibm.biz/~o7OvraY9S Not every AI agent should have the same autonomy.",
-      "published_at": "2026-11-19T12:00:08Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/4LINhsEZEDI/hqdefault.jpg"
-    },
-    {
       "title": "Preparing for Service Outages",
       "video_id": "w9VqhLZhRks",
       "channel_title": "IBM Technology",
       "description": "What happens when your communication tools go down? Watch Security Intelligence to learn how to keep your business running ...",
       "published_at": "2026-11-18T17:00:25Z",
       "thumbnail_url": "https://i.ytimg.com/vi/w9VqhLZhRks/hqdefault.jpg"
-    },
-    {
-      "title": "Grok Build leaks apps and Outlook goes dark worldwide",
-      "video_id": "Bn8DhYpy-qI",
-      "channel_title": "IBM Technology",
-      "description": "Visit Security Intelligence podcast page to get more AI content →https://ibm.biz/~NqgBKzBGg What happens when your private AI ...",
-      "published_at": "2026-11-18T09:30:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Bn8DhYpy-qI/hqdefault.jpg"
-    },
-    {
-      "title": "Is AI Really Superintelligence? ANI, AGI &amp; ASI Explained",
-      "video_id": "0MvcuIrects",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Artificial Superintelligence? here → https://ibm.biz/~ma2KWmdlF Is today's AI truly superintelligent, or are we ...",
-      "published_at": "2026-11-17T12:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/0MvcuIrects/hqdefault.jpg"
     },
     {
       "title": "Security&#39;s New Reality Check",
@@ -75,14 +83,6 @@
       "description": "Learn more about Knowledge Distillation here → https://ibm.biz/~9OAE6ZHmW Small AI models can learn from much larger ones.",
       "published_at": "2026-11-10T12:00:24Z",
       "thumbnail_url": "https://i.ytimg.com/vi/4uvq8Cz3A7Y/hqdefault.jpg"
-    },
-    {
-      "title": "Are Vector Databases Still Needed? RAG, AI Agents &amp; Search",
-      "video_id": "rXFV1ivDe6c",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Vector Databases here → https://ibm.biz/~aHY62ka9p Do AI applications still need vector databases?",
-      "published_at": "2026-11-05T12:00:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/rXFV1ivDe6c/hqdefault.jpg"
     }
   ]
 }

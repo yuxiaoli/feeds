@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-22T05:44:08.806907",
+  "fetched_at": "2026-11-29T06:18:29.168349",
   "channel_id": "UCYFpniqsDTy6uBaFUH7cWOg",
   "channel_title": "NS Production",
   "count": 10,
   "videos": [
+    {
+      "title": "Հույսն էր/Huysn er 2026",
+      "video_id": "K9pbs9UH7L8",
+      "channel_title": "NS Production",
+      "description": "Huysn er Հույսն էր Music & Lyrics: Movses Nikoghosyan #NSProduction © NS PRODUCTION.",
+      "published_at": "2026-11-27T18:15:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/K9pbs9UH7L8/hqdefault.jpg"
+    },
     {
       "title": "I’m still here",
       "video_id": "p0-MfDFI1RU",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-07-09T20:58:02Z",
       "thumbnail_url": "https://i.ytimg.com/vi/yARHYiIX89Y/hqdefault.jpg"
-    },
-    {
-      "title": "#shortvideo",
-      "video_id": "7BrU00zFkTg",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-07-06T16:55:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/7BrU00zFkTg/hqdefault.jpg"
     }
   ]
 }

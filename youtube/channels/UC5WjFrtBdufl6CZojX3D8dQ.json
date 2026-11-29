@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-22T05:43:36.914982",
+  "fetched_at": "2026-11-29T06:17:56.733724",
   "channel_id": "UC5WjFrtBdufl6CZojX3D8dQ",
   "channel_title": "Tesla",
   "count": 10,
   "videos": [
+    {
+      "title": "Gold Rush",
+      "video_id": "FL58BOWs0Ig",
+      "channel_title": "Tesla",
+      "description": "",
+      "published_at": "2026-11-24T22:40:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/FL58BOWs0Ig/hqdefault.jpg"
+    },
+    {
+      "title": "Try it, you’ll like it",
+      "video_id": "2mifyGA7JIQ",
+      "channel_title": "Tesla",
+      "description": "april_lockhart.",
+      "published_at": "2026-11-24T20:09:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2mifyGA7JIQ/hqdefault.jpg"
+    },
     {
       "title": "Introducing Tesla Self-Driving V15",
       "video_id": "eNBqkc7V1nU",
@@ -67,22 +83,6 @@
       "description": "",
       "published_at": "2026-10-31T17:48:49Z",
       "thumbnail_url": "https://i.ytimg.com/vi/0oaW9AydaEo/hqdefault.jpg"
-    },
-    {
-      "title": "Tesla Halloween Mode",
-      "video_id": "P1s0L_RQ5MU",
-      "channel_title": "Tesla",
-      "description": "Trick or treaters beware Enable Trick or Treat in Halloween Mode and your Tesla will play spooky sounds & lights when visitors ...",
-      "published_at": "2026-10-29T00:46:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/P1s0L_RQ5MU/hqdefault.jpg"
-    },
-    {
-      "title": "Tesla App, Big Screens",
-      "video_id": "PFVOThWzcAQ",
-      "channel_title": "Tesla",
-      "description": "",
-      "published_at": "2026-10-24T20:20:33Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/PFVOThWzcAQ/hqdefault.jpg"
     }
   ]
 }

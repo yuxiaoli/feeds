@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-11-22T05:43:53.945369",
+  "fetched_at": "2026-11-29T06:18:14.043093",
   "channel_id": "UCKV2yWPB3wn0RTZh3cTD8YA",
   "channel_title": "硅谷101",
   "count": 10,
   "videos": [
+    {
+      "title": "个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】",
+      "video_id": "1Ogy04Rv7Wg",
+      "channel_title": "硅谷101",
+      "description": "个人智能体，究竟是一门好生意吗？ 几周前，马斯克坦言，Grok Bot的运行成本相对于收入而言，已经高得难以持续。一边是快速 ...",
+      "published_at": "2026-11-28T16:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/1Ogy04Rv7Wg/hqdefault.jpg"
+    },
+    {
+      "title": "黄仁勋的“光”：详解AI算力背后的光通信产业链、英伟达赌注与技术博弈",
+      "video_id": "TYo20zW3MCo",
+      "channel_title": "硅谷101",
+      "description": "黄仁勋从辞职到回归，只用了11天。在这11天里，整个AI产业链经历了一场过山车式的震荡，其中就包括黄仁勋过去一年投入数十亿 ...",
+      "published_at": "2026-11-25T16:00:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/TYo20zW3MCo/hqdefault.jpg"
+    },
+    {
+      "title": "Anthropic上市之际，深聊AI末日论、失控风险与中美合作｜对话《造神之后》作家Robert Wright【101视频播客】",
+      "video_id": "EKJJyVzS340",
+      "channel_title": "硅谷101",
+      "description": "11月19日，Anthropic在纳斯达克上市。三年前，公司CEO Dario Amodei和“AI教父”Geoffrey Hinton在一份只有一句话的声明上签了 ...",
+      "published_at": "2026-11-23T02:47:59Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/EKJJyVzS340/hqdefault.jpg"
+    },
     {
       "title": "Anthropic崛起史：最强AI背后的矛与盾，布道者与伪君子",
       "video_id": "sYdN4b14rHU",
@@ -59,30 +83,6 @@
       "description": "人类正在迎来一个全新的宇宙探索时代。新一代观测设施正以前所未有的速度，收集来自宇宙深处的数据。每天数TB甚至数十TB的 ...",
       "published_at": "2026-10-28T04:20:03Z",
       "thumbnail_url": "https://i.ytimg.com/vi/hrQBNhpIFlc/hqdefault.jpg"
-    },
-    {
-      "title": "半导体的未来：从新材料到新芯片，AI能否推动自身进化？｜硅谷101年度线下大会",
-      "video_id": "cmhym0OcoS8",
-      "channel_title": "硅谷101",
-      "description": "下一代芯片会用上什么新材料？AI又能怎样参与研发与制造？ 在硅谷101 Alignment 2026大会上，杜克大学助理教授Harry Wang从 ...",
-      "published_at": "2026-10-27T04:48:12Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/cmhym0OcoS8/hqdefault.jpg"
-    },
-    {
-      "title": "AI重构跨境支付：效率、风控与Agent商业时代",
-      "video_id": "wPMjMlgJuU4",
-      "channel_title": "硅谷101",
-      "description": "本期视频由蚂蚁国际赞助播出。 跨境支付，正在变得越来越简单。点一下、扫一下，一笔付款就完成了。但看似简单的操作，背后却 ...",
-      "published_at": "2026-10-25T23:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/wPMjMlgJuU4/hqdefault.jpg"
-    },
-    {
-      "title": "AI助理争夺战：解析Muse、Grok Bot与Instinct背后的产品布局、入口生意与盈利难题",
-      "video_id": "ARocqV7DtC8",
-      "channel_title": "硅谷101",
-      "description": "10月21日，Anthropic发布了Claude Duet：AI不只等着回答问题，还能主动提醒、在后台持续处理任务。从卖二手家具、订机票， ...",
-      "published_at": "2026-10-22T23:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ARocqV7DtC8/hqdefault.jpg"
     }
   ]
 }

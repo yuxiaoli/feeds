@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-22T05:43:43.396316",
+  "fetched_at": "2026-11-29T06:18:03.191453",
   "channel_id": "UCE_M8A5yxnLfW0KghEeajjw",
   "channel_title": "Apple",
   "count": 10,
   "videos": [
+    {
+      "title": "iPhone 18 Pro Max: New Pro camera and the longest battery life ever in an iPhone",
+      "video_id": "44U6BDnqBko",
+      "channel_title": "Apple",
+      "description": "iPhone 18 Pro Max delivers the longest battery life ever in an iPhone — 6 more hours of video playback on iPhone 18 Pro Max ...",
+      "published_at": "2026-11-28T21:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/44U6BDnqBko/hqdefault.jpg"
+    },
+    {
+      "title": "iPhone 18 Pro Max: Longest battery life ever in an iPhone",
+      "video_id": "K87v25BtHw4",
+      "channel_title": "Apple",
+      "description": "The iPhone 18 Pro Max delivers the longest battery life ever in an iPhone — 6 more hours of video playback on iPhone 18 Pro ...",
+      "published_at": "2026-11-25T17:00:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/K87v25BtHw4/hqdefault.jpg"
+    },
     {
       "title": "Take a behind-the-scenes look at the making of the new action-packed Apple Pay film.",
       "video_id": "Hz64WOtsT4Y",
@@ -61,28 +77,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg"
     },
     {
-      "title": "Apple Watch Heart Rate: Morgan’s True Apple Watch Story",
-      "video_id": "NOUuyzWx8WI",
+      "title": "Apple Watch Activity Rings: Josh&#39;s True Apple Watch Story",
+      "video_id": "nBmS3DOebLc",
       "channel_title": "Apple",
-      "description": "After receiving multiple high heart rate alerts on her Apple Watch, Morgan sought medical care. Doctors identified a kidney ...",
+      "description": "Activity Rings on Apple Watch helped Josh take control of his fitness, completely changing his life in the process. Learn more ...",
       "published_at": "2026-10-27T23:08:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/NOUuyzWx8WI/hqdefault.jpg"
-    },
-    {
-      "title": "The new MacBook Pro with M6 delivers blazing-fast performance and up to 24 hours of battery life.",
-      "video_id": "vT-o5hh1cVc",
-      "channel_title": "Apple",
-      "description": "The new MacBook Pro with M6 delivers blazing-fast performance and the longest battery life ever in a Mac — up to 24 hours.",
-      "published_at": "2026-10-27T13:28:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/vT-o5hh1cVc/hqdefault.jpg"
-    },
-    {
-      "title": "The new 14” MacBook Pro with M6",
-      "video_id": "xWfNhWn88Bc",
-      "channel_title": "Apple",
-      "description": "Open possibilities with the new 14-inch MacBook Pro. Powered by the new M6 chip, with up to 13x faster on-device AI ...",
-      "published_at": "2026-10-27T13:16:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xWfNhWn88Bc/hqdefault.jpg"
+      "thumbnail_url": "https://i.ytimg.com/vi/nBmS3DOebLc/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-22T05:43:41.932691",
+  "fetched_at": "2026-11-29T06:18:01.744732",
   "channel_id": "UCBobmJyzsJ6Ll7UbfhI4iwQ",
   "channel_title": "Unreal Engine",
   "count": 10,
   "videos": [
+    {
+      "title": "Getting Started with Mesh Terrain in UE 5.8 | Epic Games Education Webinar",
+      "video_id": "eD_4nV2sVwM",
+      "channel_title": "Unreal Engine",
+      "description": "Mesh Terrain has arrived in Unreal Engine 5.8. In this recorded Office Hours session, the Epic Games education team opens the ...",
+      "published_at": "2026-11-26T15:00:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/eD_4nV2sVwM/hqdefault.jpg"
+    },
+    {
+      "title": "Lumen and MegaLights allowed Neon Giant to fill NO LAW with dynamic and even destructible lighting💡",
+      "video_id": "yhSIxBbl3Xk",
+      "channel_title": "Unreal Engine",
+      "description": "We shared out illuminating feature on the game a few weeks ago, that you can still check out here!",
+      "published_at": "2026-11-24T15:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/yhSIxBbl3Xk/hqdefault.jpg"
+    },
     {
       "title": "Unreal Engine&#39;s Nanite helped Neon Giant make NO LAW&#39;s Port Desire dense without clutter",
       "video_id": "wez4C3KWdCQ",
@@ -21,28 +37,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/zd7DCFBLCcc/hqdefault.jpg"
     },
     {
-      "title": "How to Set Up Unreal MCP in UE 5.8 | Connect Claude Code, Cursor &amp; More",
-      "video_id": "sudSws4rauU",
-      "channel_title": "Unreal Engine",
-      "description": "Connect the agentic AI tools that work for you, including Claude Code, Cursor, Visual Studio Code, Gemini CLI, and Codex, ...",
-      "published_at": "2026-11-19T19:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/sudSws4rauU/hqdefault.jpg"
-    },
-    {
       "title": "Unreal MCP Settings &amp; Console Commands You Should Know",
       "video_id": "2KnEEa0yTpQ",
       "channel_title": "Unreal Engine",
       "description": "A quick reference for where Unreal MCP's settings live. Revisit the Model Context Protocol section of Editor Preferences, including ...",
       "published_at": "2026-11-19T19:00:39Z",
       "thumbnail_url": "https://i.ytimg.com/vi/2KnEEa0yTpQ/hqdefault.jpg"
-    },
-    {
-      "title": "Getting Started with Unreal MCP | Turn AI into Action in UE 5.8",
-      "video_id": "OjffwpbcQsQ",
-      "channel_title": "Unreal Engine",
-      "description": "Unreal MCP is the official, Epic-supported way to connect your favorite agentic AI tools directly to Unreal Engine. Built on the open ...",
-      "published_at": "2026-11-19T19:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/OjffwpbcQsQ/hqdefault.jpg"
     },
     {
       "title": "Unreal MCP Terminal Plugin: Use Your AI Agent Without Leaving Unreal",
@@ -69,20 +69,20 @@
       "thumbnail_url": "https://i.ytimg.com/vi/qS1G6VTXH2k/hqdefault.jpg"
     },
     {
-      "title": "Unreal MCP Toolsets Explained: Tool Registry, Tool Search &amp; Custom Tools",
-      "video_id": "ekLlS4Csu8w",
+      "title": "5 Unreal MCP Tips: Cut Tool Calls from 46 Seconds to 1",
+      "video_id": "E-aygTcDK5g",
       "channel_title": "Unreal Engine",
-      "description": "Every action an AI agent takes in your project starts as a toolset. Learn how toolsets and the tool registry work together, why Tool ...",
+      "description": "Spend less time waiting and more time iterating with five tips we picked up while building this course. Turn off background CPU ...",
       "published_at": "2026-11-19T19:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ekLlS4Csu8w/hqdefault.jpg"
+      "thumbnail_url": "https://i.ytimg.com/vi/E-aygTcDK5g/hqdefault.jpg"
     },
     {
-      "title": "Unreal MCP Explained: MCP, Models, Harnesses, Context &amp; Toolsets",
-      "video_id": "EP_LMWhWizM",
+      "title": "Expanding Anyma’s Coachella performance into broadcast AR with Unreal Engine",
+      "video_id": "04APa0rvhUs",
       "channel_title": "Unreal Engine",
-      "description": "Before setting up Unreal MCP, get to know the six terms you'll hear throughout this course: MCP, model, harness, context, ...",
-      "published_at": "2026-11-19T19:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/EP_LMWhWizM/hqdefault.jpg"
+      "description": "Watch this video to discover how Anyma's Coachella performance pushed the boundaries of live music visuals. Learn how Unreal ...",
+      "published_at": "2026-11-17T14:59:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/04APa0rvhUs/hqdefault.jpg"
     }
   ]
 }

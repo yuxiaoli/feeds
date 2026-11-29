@@ -1,32 +1,40 @@
 {
-  "fetched_at": "2026-11-22T05:43:56.025123",
+  "fetched_at": "2026-11-29T06:18:16.219349",
   "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channel_title": "NASA",
   "count": 10,
   "videos": [
     {
-      "title": "NASA&#39;s SpaceX 35th Commercial Resupply Services Undocking",
-      "video_id": "fTDvp9CBXoQ",
+      "title": "Progress 97 Cargo Ship Docking",
+      "video_id": "nCJQZHBkSsU",
       "channel_title": "NASA",
-      "description": "Watch as a SpaceX Dragon spacecraft undocks from the International Space Station and begins its journey back to Earth.",
-      "published_at": "2026-11-20T17:32:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/fTDvp9CBXoQ/hqdefault.jpg"
+      "description": "Watch the unpiloted Roscosmos Progress 97 resupply spacecraft approach the International Space Station after a two-day ...",
+      "published_at": "2026-11-26T12:19:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/nCJQZHBkSsU/hqdefault.jpg"
     },
     {
-      "title": "Voyager 1 Light-Day Mission Update and Conversation",
-      "video_id": "oPgE-ECuJEs",
+      "title": "Progress 97 Cargo Ship Launch",
+      "video_id": "LwQMevphh10",
       "channel_title": "NASA",
-      "description": "We're making history with our Voyager spacecraft. Join us for the latest updates. In this discussion, NASA leadership and mission ...",
-      "published_at": "2026-11-19T18:26:52Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/oPgE-ECuJEs/hqdefault.jpg"
+      "description": "A spacecraft carrying food, fuel, and supplies is launching to the International Space Station. Watch along with us! The unpiloted ...",
+      "published_at": "2026-11-24T10:34:48Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/LwQMevphh10/hqdefault.jpg"
     },
     {
-      "title": "Who Can Be a NASA Astronaut? Myth or Fact",
-      "video_id": "K8DG7LUTbaM",
+      "title": "2026 Thanksgiving Message from the International Space Station",
+      "video_id": "TQUqnOtUC_M",
       "channel_title": "NASA",
-      "description": "Who can be a NASA astronaut? The answer may be different than you think. Applications for astronaut candidates are open until ...",
-      "published_at": "2026-11-16T19:05:29Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/K8DG7LUTbaM/hqdefault.jpg"
+      "description": "NASA astronauts Anil Menon, Luke Delaney, Jessica Watkins and CSA (Canadian Space Agency) astronaut Josh Kutryk share ...",
+      "published_at": "2026-11-23T19:01:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/TQUqnOtUC_M/hqdefault.jpg"
+    },
+    {
+      "title": "The Europa Concept (Official NASA+ Trailer)",
+      "video_id": "224QFgY9PTM",
+      "channel_title": "NASA",
+      "description": "What mysteries await on Europa? This moon of Jupiter has long been thought to potentially hold life beneath its icy surface. A new ...",
+      "published_at": "2026-11-23T16:20:05Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/224QFgY9PTM/hqdefault.jpg"
     },
     {
       "title": "Become a NASA Astronaut!",
@@ -75,14 +83,6 @@
       "description": "Watch the four members of NASA's SpaceX Crew-12 mission — NASA astronauts Jessica Meir and Jack Hathaway, ESA ...",
       "published_at": "2026-10-07T12:32:13Z",
       "thumbnail_url": "https://i.ytimg.com/vi/dGSqblvgLIE/hqdefault.jpg"
-    },
-    {
-      "title": "From the Moon to the 50-Yard Line",
-      "video_id": "-62C9R_41Sc",
-      "channel_title": "NASA",
-      "description": "From the Moon to the 50-yard line. Six months ago, NASA astronaut Christina Koch flew Philadelphia Eagles Super Bowl confetti ...",
-      "published_at": "2026-10-05T23:21:46Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/-62C9R_41Sc/hqdefault.jpg"
     }
   ]
 }
