@@ -1,9 +1,49 @@
 {
-  "fetched_at": "2026-11-29T06:18:05.397613",
+  "fetched_at": "2026-12-06T06:28:45.361778",
   "channel_id": "UCEuiOszNd6msGgqsD0f9YAQ",
   "channel_title": "Interesting Engineering",
   "count": 10,
   "videos": [
+    {
+      "title": "How Switzerland gives standard freight wagons a piggyback ride on metre-gauge track",
+      "video_id": "ge_aWXYFOqM",
+      "channel_title": "Interesting Engineering",
+      "description": "A clip shared by Les Barons du rail VD shows rollbocks, small metre-gauge bogies that let standard-gauge freight wagons (1435 ...",
+      "published_at": "2026-12-04T20:00:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ge_aWXYFOqM/hqdefault.jpg"
+    },
+    {
+      "title": "This LED screen stretches 220% without a single dead pixel",
+      "video_id": "2Va3VMcY4z0",
+      "channel_title": "Interesting Engineering",
+      "description": "Researchers at Capital Medical University in Beijing and the Southern University of Science and Technology in Shenzhen built a ...",
+      "published_at": "2026-12-03T21:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2Va3VMcY4z0/hqdefault.jpg"
+    },
+    {
+      "title": "AVERO: The drone that hides its propellers inside tubes",
+      "video_id": "K7DBMAg3twY",
+      "channel_title": "Interesting Engineering",
+      "description": "Eleven students from ETH Zurich and the Zurich University of the Arts built AVERO, an inspection drone that houses its propellers ...",
+      "published_at": "2026-12-02T22:00:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/K7DBMAg3twY/hqdefault.jpg"
+    },
+    {
+      "title": "This space robotics company is building its own igniters",
+      "video_id": "B-1Q61sPPeo",
+      "channel_title": "Interesting Engineering",
+      "description": "Space robotics and defence space company GITAI just showed igniter, which it developed and tested in-house. It sprayed hot ...",
+      "published_at": "2026-12-01T17:00:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/B-1Q61sPPeo/hqdefault.jpg"
+    },
+    {
+      "title": "Skydagger Hunter: Türkiye’s 300 km/h Drone-Hunting Interceptor",
+      "video_id": "sgf4h0qjTaY",
+      "channel_title": "Interesting Engineering",
+      "description": "Meet the Skydagger Hunter (Avcı), a high-speed counter-UAV interceptor drone built to detect, track, and neutralize hostile drones ...",
+      "published_at": "2026-11-30T23:00:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sgf4h0qjTaY/hqdefault.jpg"
+    },
     {
       "title": "This suitcase-sized drone flies on four jet engines and refuels in under a minute",
       "video_id": "f_6HsrNla64",
@@ -43,46 +83,6 @@
       "description": "Xinxiang Station in China's Henan province has put a sensor-triggered luggage conveyor into service beside its entrance ...",
       "published_at": "2026-11-23T19:30:09Z",
       "thumbnail_url": "https://i.ytimg.com/vi/QCOM-HvcQz8/hqdefault.jpg"
-    },
-    {
-      "title": "The race for fusion: Inside the leading companies",
-      "video_id": "ncVEmnF1d7s",
-      "channel_title": "Interesting Engineering",
-      "description": "For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very ...",
-      "published_at": "2026-11-22T09:00:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ncVEmnF1d7s/hqdefault.jpg"
-    },
-    {
-      "title": "ITER vs SPARC vs TAE vs China: Who Gets Fusion First?",
-      "video_id": "231oVeCt-WA",
-      "channel_title": "Interesting Engineering",
-      "description": "For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very ...",
-      "published_at": "2026-11-22T09:00:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/231oVeCt-WA/hqdefault.jpg"
-    },
-    {
-      "title": "Agrotonomy grows food on towers where it rains inside",
-      "video_id": "JS73C4T-R04",
-      "channel_title": "Interesting Engineering",
-      "description": "Agrotonomy, which began in Spain as Ibiza Farms, builds vertical farms from Tower Garden aeroponic towers, where a 45-watt ...",
-      "published_at": "2026-11-20T20:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/JS73C4T-R04/hqdefault.jpg"
-    },
-    {
-      "title": "Lishi 2-in-1: The tiny tool that picks a lock and reads its key",
-      "video_id": "xZ4mXkj_KGM",
-      "channel_title": "Interesting Engineering",
-      "description": "The Lishi 2-in-1 is a locksmith tool that picks a lock and then decodes it, reading the depth of each wafer or pin from a scale on its ...",
-      "published_at": "2026-11-19T23:00:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xZ4mXkj_KGM/hqdefault.jpg"
-    },
-    {
-      "title": "AI teaches a 5-ton John Deere loader to balance, spin and drive on two wheels",
-      "video_id": "YeDUlPtNCZo",
-      "channel_title": "Interesting Engineering",
-      "description": "Researchers at ETH Zurich's Robotic Systems Lab, with John Deere's Blue River Technology, Gravis Robotics and Intel, used ...",
-      "published_at": "2026-11-18T19:30:22Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/YeDUlPtNCZo/hqdefault.jpg"
     }
   ]
 }

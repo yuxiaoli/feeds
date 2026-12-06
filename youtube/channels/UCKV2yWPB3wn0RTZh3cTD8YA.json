@@ -1,9 +1,57 @@
 {
-  "fetched_at": "2026-11-29T06:18:14.043093",
+  "fetched_at": "2026-12-06T06:28:53.685034",
   "channel_id": "UCKV2yWPB3wn0RTZh3cTD8YA",
   "channel_title": "硅谷101",
   "count": 10,
   "videos": [
+    {
+      "title": "硅谷101对话亚马逊CTO：“AI恐惧是糟糕的决策者”",
+      "video_id": "0dbO-pDByyk",
+      "channel_title": "硅谷101",
+      "description": "当AI成为企业管理层最关注的议题之一，有多少企业是真的需要AI，又有多少只是害怕错过？ 在与硅谷101的独家对话中， ...",
+      "published_at": "2026-12-06T02:00:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0dbO-pDByyk/hqdefault.jpg"
+    },
+    {
+      "title": "硅谷101对话亚马逊CTO：“AWS有最好的芯片”",
+      "video_id": "1Dete3qhUZQ",
+      "channel_title": "硅谷101",
+      "description": "当科技巨头都在追逐更强的模型、更快的芯片，技术的最优解究竟是什么？ 在与硅谷101的独家对话中，当被问及亚马逊是否可以 ...",
+      "published_at": "2026-12-05T20:00:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/1Dete3qhUZQ/hqdefault.jpg"
+    },
+    {
+      "title": "硅谷101对话亚马逊CTO：Vibe Coding就像赌博？",
+      "video_id": "0FtLwVcJH-k",
+      "channel_title": "硅谷101",
+      "description": "当AI越来越擅长写代码，工程师的价值究竟在哪里？ 在与硅谷101的独家对话中，亚马逊CTO、“云计算教父”Werner Vogels谈到， ...",
+      "published_at": "2026-12-05T14:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0FtLwVcJH-k/hqdefault.jpg"
+    },
+    {
+      "title": "硅谷疯狂且失灵的估值体系，与Neolabs的未来｜对话Menlo Ventures合伙人Deedy Das 【101视频播客】",
+      "video_id": "M9jLT8Q0dXM",
+      "channel_title": "硅谷101",
+      "description": "成立仅4个月，种子轮融资12亿美元。美国时间12月2日，谷歌前首席科学家Jeff Dean创办的AI实验室Discovery Loop，宣布完成新 ...",
+      "published_at": "2026-12-04T04:14:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/M9jLT8Q0dXM/hqdefault.jpg"
+    },
+    {
+      "title": "“世界模型may work、WAM不work”？硅谷聊机器人的下一步｜硅谷101年度线下大会",
+      "video_id": "YRm4UuK-_tY",
+      "channel_title": "硅谷101",
+      "description": "让机器人替代人类劳动，是具身智能最令人期待的商业故事。但如果运行机器人的算力成本比雇佣一个人还要高，这个故事该如何 ...",
+      "published_at": "2026-12-03T00:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YRm4UuK-_tY/hqdefault.jpg"
+    },
+    {
+      "title": "独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？【101视频播客】",
+      "video_id": "ptwS_o3JcRg",
+      "channel_title": "硅谷101",
+      "description": "过去几年，全球科技巨头投入数千亿美元，争夺AI时代的算力主导权。亚马逊预计2026年全年的资本开支将达到2200亿美元， ...",
+      "published_at": "2026-11-29T23:30:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ptwS_o3JcRg/hqdefault.jpg"
+    },
     {
       "title": "个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】",
       "video_id": "1Ogy04Rv7Wg",
@@ -35,54 +83,6 @@
       "description": "五年时间，冲击万亿美元估值。Anthropic的增长，几乎可以用一条陡峭到难以置信的曲线来形容。在这场商业奇迹背后，是一个充满 ...",
       "published_at": "2026-11-19T06:38:42Z",
       "thumbnail_url": "https://i.ytimg.com/vi/sYdN4b14rHU/hqdefault.jpg"
-    },
-    {
-      "title": "“后黄仁勋时代”：英伟达的护城河、资本棋局与AI产业变数",
-      "video_id": "xJUWVxZfNVI",
-      "channel_title": "硅谷101",
-      "description": "掌舵33年后，黄仁勋突然辞去了英伟达CEO职务，并离开董事会。一场丑闻风波，让这家站在全球AI浪潮中心的科技巨头，猝然进入“ ...",
-      "published_at": "2026-11-17T16:22:25Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xJUWVxZfNVI/hqdefault.jpg"
-    },
-    {
-      "title": "AI撞上美国“新世界”：暴跌、监管、政治博弈，数据中心何去何从？【101视频播客】",
-      "video_id": "goiVFy4jqPA",
-      "channel_title": "硅谷101",
-      "description": "美国中期选举之后，美股AI板块突然遭遇暴跌。此前一路高歌猛进的数据中心建设，也开始面临监管、地方政治与社区反对带来的新 ...",
-      "published_at": "2026-11-12T17:11:43Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/goiVFy4jqPA/hqdefault.jpg"
-    },
-    {
-      "title": "聊聊中国版MUSE：蚂蚁灵光2.0，支付宝，超级App的生态优势与挑战｜对话蚂蚁灵光CTO  【101视频播客】",
-      "video_id": "luLrK_rHikE",
-      "channel_title": "硅谷101",
-      "description": "AI个人助理之战在硅谷打响了，Muse、Grokbot、OpenAI Dots与Anthropic Duet打得不可开交，而Personal Assistant在中国国内的 ...",
-      "published_at": "2026-11-11T02:58:00Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/luLrK_rHikE/hqdefault.jpg"
-    },
-    {
-      "title": "“只要敢借，就有人敢贷”：聊数据中心融资、电力、算力与泡沫｜硅谷101年度线下大会",
-      "video_id": "xzc99JOBMlY",
-      "channel_title": "硅谷101",
-      "description": "去年，我们在大会上把数据中心比作“新的石油”。一年过去，AI基建热潮仍在继续，能够按时通电、交付算力的机房却十分稀缺。",
-      "published_at": "2026-11-05T15:05:26Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xzc99JOBMlY/hqdefault.jpg"
-    },
-    {
-      "title": "对话Maxinsights：具身“卖铲人”的250倍增长、机器人Ego数据狂潮、Doordash与丰田模式，与“自由的鸟”【101视频播客】",
-      "video_id": "1b6qVM0fKbk",
-      "channel_title": "硅谷101",
-      "description": "当机器人公司们还在探索模型、算法、数据和部署的时候，一家并不生产机器人的硅谷公司，把机器人数据做成了一门年化收入数亿 ...",
-      "published_at": "2026-11-02T00:30:26Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/1b6qVM0fKbk/hqdefault.jpg"
-    },
-    {
-      "title": "天文学的AI革命：在海量数据中寻找新天体，让微弱的宇宙信号被看见｜硅谷101年度线下大会",
-      "video_id": "hrQBNhpIFlc",
-      "channel_title": "硅谷101",
-      "description": "人类正在迎来一个全新的宇宙探索时代。新一代观测设施正以前所未有的速度，收集来自宇宙深处的数据。每天数TB甚至数十TB的 ...",
-      "published_at": "2026-10-28T04:20:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/hrQBNhpIFlc/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-29T06:18:34.185405",
+  "fetched_at": "2026-12-06T06:29:13.156279",
   "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
   "channel_title": "DeepLearningAI",
   "count": 10,
   "videos": [
+    {
+      "title": "Add voice without rebuilding the whole pipeline | Andrew Ng #deeplearningai #aiagents #vocalbridge",
+      "video_id": "TO9VUcgRbj8",
+      "channel_title": "DeepLearningAI",
+      "description": "Adding voice to an AI app used to mean rebuilding the whole pipeline. Andrew Ng explains how @VocalBridgeAI makes it easier ...",
+      "published_at": "2026-12-02T17:51:58Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/TO9VUcgRbj8/hqdefault.jpg"
+    },
     {
       "title": "Agents that learn while they&#39;re idle #deeplearningai #aiagents #oracle",
       "video_id": "RrepvxPUGko",
@@ -13,36 +21,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/RrepvxPUGko/hqdefault.jpg"
     },
     {
-      "title": "Andrew Ng on adding voice to his daughter’s math quiz #deeplearningai #aiagents",
-      "video_id": "8cPAg4KEtNM",
-      "channel_title": "DeepLearningAI",
-      "description": "How do you want people to feel when they use your app? A friendly spoken question and the chance to answer aloud can make a ...",
-      "published_at": "2026-11-19T20:00:20Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8cPAg4KEtNM/hqdefault.jpg"
-    },
-    {
       "title": "Full Course: AI Coding Workflows From Cloud to Local",
       "video_id": "H2tmNDX9FnQ",
       "channel_title": "DeepLearningAI",
       "description": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and ...",
       "published_at": "2026-11-19T18:02:34Z",
       "thumbnail_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg"
-    },
-    {
-      "title": "Why agents repeat their mistakes #deeplearningai #aiagents #oracle",
-      "video_id": "yvFC-X0pAZY",
-      "channel_title": "DeepLearningAI",
-      "description": "Why do AI agents keep making the same mistakes? Most carry nothing forward between sessions. A coding agent that spends 10 ...",
-      "published_at": "2026-11-18T14:16:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yvFC-X0pAZY/hqdefault.jpg"
-    },
-    {
-      "title": "What could you build with voice? | Andrew Ng #deeplearningai #aiagents",
-      "video_id": "j246dqfIJJg",
-      "channel_title": "DeepLearningAI",
-      "description": "The mouse brought point-and-click. Touchscreens opened up mobile apps. What can better voice interfaces make possible?",
-      "published_at": "2026-11-12T16:00:37Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/j246dqfIJJg/hqdefault.jpg"
     },
     {
       "title": "Tabular Foundation Models for Data Science Agents",
@@ -69,20 +53,36 @@
       "thumbnail_url": "https://i.ytimg.com/vi/5__Fm2TnPcU/hqdefault.jpg"
     },
     {
-      "title": "7 AI code review best practices #deeplearningai #qodo",
-      "video_id": "CQ_Cfw6QxSk",
+      "title": "Learn to build better AI Agents through better context",
+      "video_id": "CUjHZlvQufk",
       "channel_title": "DeepLearningAI",
-      "description": "A pull request can look clean and still miss a requirement or hide a security issue. When AI writes more of your code, there is often ...",
-      "published_at": "2026-10-26T22:00:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/CQ_Cfw6QxSk/hqdefault.jpg"
+      "description": "Learn More: https://bit.ly/4yy5iWP The longer an agent works, the more repeated, contradictory, or stale information builds up in its ...",
+      "published_at": "2026-10-20T15:16:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/CUjHZlvQufk/hqdefault.jpg"
     },
     {
-      "title": "Learn from OpenAI, Hugging Face, Andrew Ng and Yann LeCun | AI Dev NYC #aidev #shorts",
-      "video_id": "VgF5aP0amXA",
+      "title": "The Data Engineering Professional Certificate is now on DeepLearning.AI",
+      "video_id": "yUyfHQBXSzs",
       "channel_title": "DeepLearningAI",
-      "description": "Build your AI engineering skills at AI Dev NYC. Learn from Salil Sethi (OpenAI) on turning new model capabilities into reliable ...",
-      "published_at": "2026-10-26T15:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/VgF5aP0amXA/hqdefault.jpg"
+      "description": "Learn More: https://bit.ly/3ViOXHF Data underlies all modern AI systems, and engineers who know how to build the systems that ...",
+      "published_at": "2026-09-29T05:51:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/yUyfHQBXSzs/hqdefault.jpg"
+    },
+    {
+      "title": "Building AI Assistants with On-Device Memory",
+      "video_id": "uRGHx-1CqBQ",
+      "channel_title": "DeepLearningAI",
+      "description": "Learn More: https://bit.ly/4AlVW2n A cloud-based assistant can remember what it sees, hears, and is told, but only by staying ...",
+      "published_at": "2026-09-23T13:30:05Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/uRGHx-1CqBQ/hqdefault.jpg"
+    },
+    {
+      "title": "Full Course: Spec-Driven Development with Coding Agents",
+      "video_id": "hy8UstR2NEg",
+      "channel_title": "DeepLearningAI",
+      "description": "Vibe coding is fast, but it often produces code that doesn't match what you asked for. Spec-driven development is the disciplined ...",
+      "published_at": "2026-09-22T19:32:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/hy8UstR2NEg/hqdefault.jpg"
     }
   ]
 }

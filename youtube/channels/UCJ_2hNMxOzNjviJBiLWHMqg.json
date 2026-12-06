@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-29T06:18:10.430099",
+  "fetched_at": "2026-12-06T06:28:50.145473",
   "channel_id": "UCJ_2hNMxOzNjviJBiLWHMqg",
   "channel_title": "DamiLee",
   "count": 10,
   "videos": [
+    {
+      "title": "What Chongqing&#39;s Most Photographed Street Really Looks Like",
+      "video_id": "vp5YbzZvdMg",
+      "channel_title": "DamiLee",
+      "description": "This corner in Chongqing is all over social media, so of course I had to go. In person, it's a lot smaller than it looks on your phone; ...",
+      "published_at": "2026-12-02T15:00:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/vp5YbzZvdMg/hqdefault.jpg"
+    },
     {
       "title": "Chongqing Has a 24-Storey Building with No Elevators",
       "video_id": "aFrxX0piI4w",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-10-31T21:24:31Z",
       "thumbnail_url": "https://i.ytimg.com/vi/XFncrDhMDic/hqdefault.jpg"
-    },
-    {
-      "title": "The Hidden Pattern in Khafre’s Pyramid",
-      "video_id": "Dn5dCPg_yTc",
-      "channel_title": "DamiLee",
-      "description": "Why is Khafre's pyramid the only one at Giza that still has its smooth cap? The casing is Tura limestone: a fine white stone ...",
-      "published_at": "2026-10-28T15:00:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Dn5dCPg_yTc/hqdefault.jpg"
     }
   ]
 }

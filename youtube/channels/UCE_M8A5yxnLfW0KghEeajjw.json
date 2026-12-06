@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-29T06:18:03.191453",
+  "fetched_at": "2026-12-06T06:28:43.266718",
   "channel_id": "UCE_M8A5yxnLfW0KghEeajjw",
   "channel_title": "Apple",
   "count": 10,
   "videos": [
+    {
+      "title": "Apple Accessibility: Features to make parenting more accessible.",
+      "video_id": "B8vBySs1oqg",
+      "channel_title": "Apple",
+      "description": "Apple has built-in features with Apple Intelligence — like Magnifier, Voice Control, and VoiceOver — that can help parents with ...",
+      "published_at": "2026-12-02T14:00:58Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/B8vBySs1oqg/hqdefault.jpg"
+    },
     {
       "title": "iPhone 18 Pro Max: New Pro camera and the longest battery life ever in an iPhone",
       "video_id": "44U6BDnqBko",
@@ -75,14 +83,6 @@
       "description": "Introducing the new MacBook Pro with PROLED XDR Display. The first MacBook Pro with Touch, it features a stunning tandem ...",
       "published_at": "2026-10-28T17:13:26Z",
       "thumbnail_url": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg"
-    },
-    {
-      "title": "Apple Watch Activity Rings: Josh&#39;s True Apple Watch Story",
-      "video_id": "nBmS3DOebLc",
-      "channel_title": "Apple",
-      "description": "Activity Rings on Apple Watch helped Josh take control of his fitness, completely changing his life in the process. Learn more ...",
-      "published_at": "2026-10-27T23:08:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/nBmS3DOebLc/hqdefault.jpg"
     }
   ]
 }

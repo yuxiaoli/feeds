@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-29T06:18:11.148678",
+  "fetched_at": "2026-12-06T06:28:50.856047",
   "channel_id": "UCJhxD5EcWFKhw__8hnr3yUg",
   "channel_title": "码农高天",
   "count": 10,
   "videos": [
+    {
+      "title": "Python最高技术决策委员会，没人参选了？",
+      "video_id": "-MvqY5wqePE",
+      "channel_title": "码农高天",
+      "description": "我们今年注定要迎来最“新”的一届Python Steering Council，所有候选人里只有两个人有过Steering Council的经验。是什么造成了 ...",
+      "published_at": "2026-12-05T10:00:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/-MvqY5wqePE/hqdefault.jpg"
+    },
+    {
+      "title": "有了AI，就可以成为大型开源项目贡献者了？",
+      "video_id": "loTeb_DS7Ao",
+      "channel_title": "码农高天",
+      "description": "随着AI 的快速发展，写代码变得容易多了。那对有开源梦想的小伙伴来说，这是不是意味着人人都能轻松参与开源，成为大型开源 ...",
+      "published_at": "2026-12-02T10:00:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/loTeb_DS7Ao/hqdefault.jpg"
+    },
     {
       "title": "我决定，进军短视频！",
       "video_id": "UsiXW087moo",
@@ -67,22 +83,6 @@
       "description": "我会在10月11号的PyCon TW sprint上host一个专门帮助大家给spark做贡献的项目。到时候我会带着大家从零开始做好给spark做 ...",
       "published_at": "2026-10-04T04:00:02Z",
       "thumbnail_url": "https://i.ytimg.com/vi/fTU0SFfweNQ/hqdefault.jpg"
-    },
-    {
-      "title": "【Code Review】AI时代的CR还有意义么？一起看一个模板解析库",
-      "video_id": "lWbY9R8qR-w",
-      "channel_title": "码农高天",
-      "description": "很多人会觉得AI时代，Code Review已经没有什么意义了。我们今天就一起来看一个小巧的模板解析库。研究一下在看似“规整”的 ...",
-      "published_at": "2026-10-03T04:00:01Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/lWbY9R8qR-w/hqdefault.jpg"
-    },
-    {
-      "title": "登顶First，然后坐车车滑下来！瑞士确实好看",
-      "video_id": "o-RcsAQm_7g",
-      "channel_title": "码农高天",
-      "description": "瑞士第二天，我们缆车上了First！小镇和山景都太好看了！下山还可以玩着滑下来！",
-      "published_at": "2026-09-26T04:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/o-RcsAQm_7g/hqdefault.jpg"
     }
   ]
 }

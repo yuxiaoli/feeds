@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-29T06:18:18.341569",
+  "fetched_at": "2026-12-06T06:28:57.828992",
   "channel_id": "UCMpdDePtwZ6Zr3-IewEOQUg",
   "channel_title": "科學漫聊",
   "count": 10,
   "videos": [
+    {
+      "title": "刨根问底：磁和磁场，到底是什么？【上集】",
+      "video_id": "MrbefTXX0eE",
+      "channel_title": "科學漫聊",
+      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
+      "published_at": "2026-12-05T12:45:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/MrbefTXX0eE/hqdefault.jpg"
+    },
     {
       "title": "用80分鐘重新發明微積分：從無窮到極限，再到積分與微分  微積分  數學",
       "video_id": "sl34mZCrZkk",
@@ -75,14 +83,6 @@
       "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
       "published_at": "2026-08-19T09:17:49Z",
       "thumbnail_url": "https://i.ytimg.com/vi/TnNcRHcTtu8/hqdefault.jpg"
-    },
-    {
-      "title": "你看到的世界，可能是大腦編出來的",
-      "video_id": "Npy1JZDj5M0",
-      "channel_title": "科學漫聊",
-      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
-      "published_at": "2026-07-24T11:02:46Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Npy1JZDj5M0/hqdefault.jpg"
     }
   ]
 }

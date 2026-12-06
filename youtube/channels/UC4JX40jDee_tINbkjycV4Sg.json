@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-29T06:17:56.019138",
+  "fetched_at": "2026-12-06T06:28:35.817619",
   "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
   "channel_title": "Tech With Tim",
   "count": 10,
   "videos": [
     {
-      "title": "The New Coding Roadmap for Beginners (AI Changed Everything)",
-      "video_id": "JH_5BoTFeps",
+      "title": "3 Questions Before Adding Any AI Tool",
+      "video_id": "IUZNxUA3n1w",
       "channel_title": "Tech With Tim",
-      "description": "Join my FREE live AI Agent Launch Masterclass (Dec 1 + 2, 7 PM ET): ...",
-      "published_at": "2026-11-28T13:00:32Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/JH_5BoTFeps/hqdefault.jpg"
+      "description": "How do you stop AI tools from quietly draining your budget? Before adding any tool to your agent, ask three questions: what does ...",
+      "published_at": "2026-12-05T12:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/IUZNxUA3n1w/hqdefault.jpg"
     },
     {
-      "title": "Software Is Becoming Open Source",
-      "video_id": "bGGSOS7emXg",
+      "title": "I Rebuilt a $1M AI Startup With Claude (Full Build)",
+      "video_id": "KaHryxOAMzY",
       "channel_title": "Tech With Tim",
-      "description": "Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about Is guarding your source code still worth ...",
-      "published_at": "2026-11-28T12:00:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/bGGSOS7emXg/hqdefault.jpg"
+      "description": "Get started with Cloudinary for free, and get 3 extra credits with my link: https://cloudinary.com/pages/techwithtim/ I rebuild Virtual ...",
+      "published_at": "2026-12-04T20:00:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/KaHryxOAMzY/hqdefault.jpg"
     },
     {
-      "title": "Two Kinds Of People",
-      "video_id": "JzjLyr9wb8I",
+      "title": "Why Scraping a Page Can Break Your AI",
+      "video_id": "NELqONo863I",
       "channel_title": "Tech With Tim",
-      "description": "What if you could build your own AI Super Employee? We're exploring how AI agents can work for you in our 2-Day Live ...",
-      "published_at": "2026-11-27T23:08:19Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/JzjLyr9wb8I/hqdefault.jpg"
+      "description": "How many tokens does scraping a web page actually cost? Way more than you'd think. In a price-and-stock check across seven ...",
+      "published_at": "2026-12-04T12:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/NELqONo863I/hqdefault.jpg"
     },
     {
-      "title": "AI Super Employee",
-      "video_id": "TldgXOZVKW0",
+      "title": "Base44 vs AI Coding Tools: What&#39;s Actually Different",
+      "video_id": "jdpHIp1M5vs",
       "channel_title": "Tech With Tim",
-      "description": "Ready to build your own AI Super Employee? Join the 2-Day Live Masterclass on December 1–2 and learn how to put AI agents ...",
-      "published_at": "2026-11-27T16:28:40Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/TldgXOZVKW0/hqdefault.jpg"
+      "description": "Get started with Base44 for free: https://base44.pxf.io/QYrkgP Everyone keeps asking me which AI coding tool they should use.",
+      "published_at": "2026-12-03T14:20:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/jdpHIp1M5vs/hqdefault.jpg"
     },
     {
-      "title": "Give Your AI Agent a Brain That Updates Itself",
-      "video_id": "dZ-Uj4bZBsY",
+      "title": "3 Things That Go Wrong as Context Fills",
+      "video_id": "L1bHVDSvnXM",
       "channel_title": "Tech With Tim",
-      "description": "Build this on Decodo's free plan: up to 10000 requests a month, no credit card required: ...",
-      "published_at": "2026-11-27T13:00:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/dZ-Uj4bZBsY/hqdefault.jpg"
+      "description": "What happens as your AI's context window fills up? Three things, and they all cost you. First, money: every message resends the ...",
+      "published_at": "2026-12-03T12:00:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/L1bHVDSvnXM/hqdefault.jpg"
     },
     {
-      "title": "How Reverse Engineer Anything Works",
-      "video_id": "sHkf7veUb9U",
+      "title": "You&#39;re Burning Tokens and Don&#39;t Even Know It",
+      "video_id": "pna9nPdu6qw",
       "channel_title": "Tech With Tim",
-      "description": "Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about How does AI reverse-engineer an ...",
-      "published_at": "2026-11-27T12:00:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/sHkf7veUb9U/hqdefault.jpg"
+      "description": "Why does the context window matter so much for AI agents? It's the single most important factor in how well your agent works, ...",
+      "published_at": "2026-12-02T12:00:21Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pna9nPdu6qw/hqdefault.jpg"
     },
     {
-      "title": "Claude Can Finally Make Good PowerPoints (Full Tutorial)",
-      "video_id": "F8D9P1wO1PY",
+      "title": "n8n Just Released a FREE + Open Source Version of Claude Duet, Grok Bot, dots &amp; Muse",
+      "video_id": "J2xSrDdZSLQ",
       "channel_title": "Tech With Tim",
-      "description": "Start a free 14-day trial of Templafy Teams, no credit card required: https://link.omane.media/techwithtim-templafy-november ...",
-      "published_at": "2026-11-26T13:00:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/F8D9P1wO1PY/hqdefault.jpg"
+      "description": "Deploy Nod with Hostinger's one-click template: https://www.hostg.xyz/SHKS2 Use code TECHWITHTIM for an additional 10% off.",
+      "published_at": "2026-12-01T13:52:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/J2xSrDdZSLQ/hqdefault.jpg"
     },
     {
-      "title": "Can You Tell Which Is the Clone",
-      "video_id": "A50Q-Yk9wtg",
+      "title": "You&#39;re Burning Tokens and Don&#39;t Even Know It",
+      "video_id": "cutv5WGp1jg",
       "channel_title": "Tech With Tim",
-      "description": "Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about Can you tell a real app from an AI-built ...",
-      "published_at": "2026-11-26T11:49:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/A50Q-Yk9wtg/hqdefault.jpg"
+      "description": "Why does the context window matter so much for AI agents? It's the single most important factor in how well your agent works, ...",
+      "published_at": "2026-12-01T12:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/cutv5WGp1jg/hqdefault.jpg"
     },
     {
-      "title": "How I’d Learn Claude FAST (Do This Instead of Watching Tutorials)",
-      "video_id": "7KfSA7HvavE",
+      "title": "Ollama Isn&#39;t the Fastest Way to Run Local AI Anymore",
+      "video_id": "6B0rdCDR7E8",
       "channel_title": "Tech With Tim",
-      "description": "Best course to learn Claude hands-on! Follow the same path I walk through in this video: DataCamp's Claude Fundamentals ...",
-      "published_at": "2026-11-24T13:00:01Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/7KfSA7HvavE/hqdefault.jpg"
+      "description": "Try Stagehand free, the open source browser tool for AI agents: https://browserbase.run/yt-twt2 In this video I show you how to run ...",
+      "published_at": "2026-11-30T13:00:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/6B0rdCDR7E8/hqdefault.jpg"
     },
     {
-      "title": "I Asked GitHub&#39;s COO if CS Grads Are Cooked",
-      "video_id": "zqswGa4erWc",
+      "title": "Code Isn’t Valuable Anymore",
+      "video_id": "qbDXa-lk42U",
       "channel_title": "Tech With Tim",
-      "description": "Are CS grads cooked? I sat down with Kyle Daigle, COO of GitHub, at Microsoft Ignite and asked him directly. We get into whether ...",
-      "published_at": "2026-11-23T15:26:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/zqswGa4erWc/hqdefault.jpg"
+      "description": "Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about Is writing code still the valuable part of ...",
+      "published_at": "2026-11-30T12:00:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/qbDXa-lk42U/hqdefault.jpg"
     }
   ]
 }

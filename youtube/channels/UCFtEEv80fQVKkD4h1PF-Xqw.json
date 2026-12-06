@@ -1,9 +1,41 @@
 {
-  "fetched_at": "2026-11-29T06:18:07.530826",
+  "fetched_at": "2026-12-06T06:28:47.354095",
   "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
   "channel_title": "Microsoft",
   "count": 10,
   "videos": [
+    {
+      "title": "Steven Gerrard on choosing Hall of Fame legends",
+      "video_id": "QJq0GJ9Gmmw",
+      "channel_title": "Microsoft",
+      "description": "17 seasons. One club. Premier League legend Steven Gerrard reflects on his Hall of Fame induction and what it takes to ...",
+      "published_at": "2026-12-05T14:00:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QJq0GJ9Gmmw/hqdefault.jpg"
+    },
+    {
+      "title": "Know your @premierleague legends?",
+      "video_id": "aPfqZtT6OSc",
+      "channel_title": "Microsoft",
+      "description": "Can you name these Premier League Hall of fame legends from their stats alone? Play along with Tom Greenwood, the Premier ...",
+      "published_at": "2026-12-04T17:30:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/aPfqZtT6OSc/hqdefault.jpg"
+    },
+    {
+      "title": "Building the superfactories that power AI",
+      "video_id": "S-qFGEr6Z7o",
+      "channel_title": "Microsoft",
+      "description": "The latest episode of Catalyst goes behind the scenes of what it takes to build infrastructure that supports the full AI stack.",
+      "published_at": "2026-12-01T20:00:18Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/S-qFGEr6Z7o/hqdefault.jpg"
+    },
+    {
+      "title": "What does it take to build a datacenter for 200,000 GPUs? | Microsoft Azure and NVIDIA | Catalyst E6",
+      "video_id": "R6NGpXDSfIQ",
+      "channel_title": "Microsoft",
+      "description": "What does it take to build the infrastructure behind AI? A bold approach to datacenter design, and two industry leaders pushing ...",
+      "published_at": "2026-12-01T17:00:49Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/R6NGpXDSfIQ/hqdefault.jpg"
+    },
     {
       "title": "Copilot goes multiplayer: Autopilot and Workspaces #msignite",
       "video_id": "QJ0AfOosQQU",
@@ -51,38 +83,6 @@
       "description": "Hear from the Microsoft team behind Majorana 2, Microsoft's next-generation topological quantum processor, featuring a new ...",
       "published_at": "2026-11-16T19:27:54Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ytfzbmLCTas/hqdefault.jpg"
-    },
-    {
-      "title": "These crises were impossible to solve. Now they aren&#39;t. | Microsoft Elevate + Prosper Global",
-      "video_id": "cnJUlm-ktKA",
-      "channel_title": "Microsoft",
-      "description": "How can promising AI ideas make a bigger difference in humanitarian work? Through Microsoft Elevate for Changemakers, ...",
-      "published_at": "2026-11-09T20:03:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/cnJUlm-ktKA/hqdefault.jpg"
-    },
-    {
-      "title": "​@Seahawks 🤝 Copilot in Excel",
-      "video_id": "aCNvcXxTSlE",
-      "channel_title": "Microsoft",
-      "description": "Brian Eayrs runs football analysis for the Seattle Seahawks. He works with Copilot in Excel to turn real-time data into insights, ...",
-      "published_at": "2026-10-26T16:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/aCNvcXxTSlE/hqdefault.jpg"
-    },
-    {
-      "title": "Building smarter tools for the way we work",
-      "video_id": "l7HGtHMDx38",
-      "channel_title": "Microsoft",
-      "description": "ATT data scientists Natalie Gilbert and Hector Tejada are building ways to help employees navigate critical HR tasks when they ...",
-      "published_at": "2026-10-23T16:54:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/l7HGtHMDx38/hqdefault.jpg"
-    },
-    {
-      "title": "How agentic discovery can help the construction industry reduce its carbon footprint",
-      "video_id": "i8IZfeuQypc",
-      "channel_title": "Microsoft",
-      "description": "Researchers at Saint-Gobain are using Microsoft Discovery to accelerate scientific research and identify promising new molecules ...",
-      "published_at": "2026-10-20T08:15:20Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/i8IZfeuQypc/hqdefault.jpg"
     }
   ]
 }

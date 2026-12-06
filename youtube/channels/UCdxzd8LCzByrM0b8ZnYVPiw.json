@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-29T06:18:36.357275",
+  "fetched_at": "2026-12-06T06:29:15.313928",
   "channel_id": "UCdxzd8LCzByrM0b8ZnYVPiw",
   "channel_title": "Bang & Olufsen",
   "count": 10,
   "videos": [
+    {
+      "title": "Beosound 2",
+      "video_id": "A7nq5XMiR5A",
+      "channel_title": "Bang & Olufsen",
+      "description": "Raise the bar. And the roof. Get you a gift that can do both. #BangOlufsen.",
+      "published_at": "2026-12-03T13:01:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/A7nq5XMiR5A/hqdefault.jpg"
+    },
+    {
+      "title": "Time to take your holiday playlist out for another spin.",
+      "video_id": "Y4C3Th1XoWM",
+      "channel_title": "Bang & Olufsen",
+      "description": "Beoplay H100.",
+      "published_at": "2026-12-03T09:25:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Y4C3Th1XoWM/hqdefault.jpg"
+    },
     {
       "title": "Besound A5",
       "video_id": "uUs39THs6-Q",
@@ -67,22 +83,6 @@
       "description": "Sculptural. Intentional. Balanced for home. #BangOlufsen.",
       "published_at": "2026-10-17T13:31:14Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ZCaGyS1YQy4/hqdefault.jpg"
-    },
-    {
-      "title": "Beosound Balance | Sculptural speaker for your home",
-      "video_id": "eqFW-jCRZaw",
-      "channel_title": "Bang & Olufsen",
-      "description": "We see sound differently. Sculptural. Intentional. Balanced for home. #BangOlufsen​",
-      "published_at": "2026-10-17T13:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/eqFW-jCRZaw/hqdefault.jpg"
-    },
-    {
-      "title": "Beosound Balance | Sculptural Speaker for your home",
-      "video_id": "wWbL82p2Xkw",
-      "channel_title": "Bang & Olufsen",
-      "description": "We see sound differently. Sculptural. Intentional. Balanced for home. #bangolufsen ​",
-      "published_at": "2026-10-17T13:00:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/wWbL82p2Xkw/hqdefault.jpg"
     }
   ]
 }

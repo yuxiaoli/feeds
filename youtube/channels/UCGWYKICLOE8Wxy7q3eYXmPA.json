@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-11-29T06:18:08.216093",
+  "fetched_at": "2026-12-06T06:28:48.016260",
   "channel_id": "UCGWYKICLOE8Wxy7q3eYXmPA",
   "channel_title": "Best Partners TV",
   "count": 10,
   "videos": [
     {
-      "title": "一路“卧槽”，在湘西深山老林里体验砍柴搬柴 | 开启野生博主之路 | 大飞的日常",
-      "video_id": "872jT8WulvA",
+      "title": "马斯克谈上帝、AI与人类的未来​ | 马斯克 | God Coded | 编码上帝 | 人工智能 | 超级智能 | 模拟假说 | OpenAI | 拉里·佩奇 | 基地 | AI安全 | 人类未来",
+      "video_id": "jlWzfMuo7BQ",
+      "channel_title": "最佳拍档",
+      "description": "马斯克在《编码上帝》访谈中，从童年存在危机讲到AI 崇拜、模拟世界与OpenAI 的由来。他认为人类可能只是数字超级智能的启动 ...",
+      "published_at": "2026-12-05T12:00:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/jlWzfMuo7BQ/hqdefault.jpg"
+    },
+    {
+      "title": "八大科技巨头联合声明：互联网密码体系要提前重构​ | 后量子密码 | PQC | NIST标准 | 量子计算 | RSA加密 | 格密码 | AI密码分析 | 比特币 | BIP 360 | 网络安全",
+      "video_id": "p7VkTc2aKUk",
+      "channel_title": "最佳拍档",
+      "description": "12 月2 日，美国国家网络总监办公室、NSA 与CISA 确认前沿AI 公司已披露影响现役密码体系的研究；次日，亚马逊、Anthropic、 ...",
+      "published_at": "2026-12-05T00:00:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/p7VkTc2aKUk/hqdefault.jpg"
+    },
+    {
+      "title": "Claude 证伪希尔伯特空间不变子空间猜想​ | Claude｜Anthropic｜不变子空间｜希尔伯特空间｜Lean 4｜形式化验证｜AI 数学｜数学证明｜OpenAI｜超不变子空间",
+      "video_id": "xOrqngf-hD4",
+      "channel_title": "最佳拍档",
+      "description": "Anthropic 内部研究版Claude 在2026 年11 月14 日独立构造出ℓ² 空间上的一个反例，证明存在有界线性算子，其闭不变子空间只有 ...",
+      "published_at": "2026-12-04T12:00:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/xOrqngf-hD4/hqdefault.jpg"
+    },
+    {
+      "title": "麦克斯韦方程组造不出烤箱：贝索斯押注物理AI​ | Jeff Bezos | 物理AI | Physical AI | Prometheus | 普罗米修斯 | 人工智能 | 大模型 | 黄仁勋",
+      "video_id": "y2o5_EwWV_8",
+      "channel_title": "最佳拍档",
+      "description": "贝索斯在Semafor峰会上聊了他押注的AI公司普罗米修斯。他的核心判断是：大语言模型是符号操纵器，能读遍互联网却造不出实体 ...",
+      "published_at": "2026-12-04T00:00:30Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/y2o5_EwWV_8/hqdefault.jpg"
+    },
+    {
+      "title": "Sora主创离职：AI安全没有差异，RSI本可禁止 | Will DePue | OpenAI | Anthropic | Sora | RSI | Sam Altman | AI实验室 | 蒸馏​",
+      "video_id": "EHyuIDyh28I",
+      "channel_title": "最佳拍档",
+      "description": "23 岁的威尔·德普（Will DePue）曾参与Sora、GPT-4o、o3、o4-mini 与GPT-5 的后训练，2026 年4 月离职。他在访谈里直言：两 ...",
+      "published_at": "2026-12-03T12:00:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/EHyuIDyh28I/hqdefault.jpg"
+    },
+    {
+      "title": "AI时代只剩10家超级巨头，回购等于承认没方向​ | Anthropic上市 | 英伟达 | 黄仁勋 | 开源模型 | 垂直整合 | 股票回购 | 自由现金流 | AI智能体 | 科技股 | IPO",
+      "video_id": "owh1lyvfFRk",
+      "channel_title": "最佳拍档",
+      "description": "同一天，Anthropic 以2 万亿美元估值上市，募资超过1070 亿美元；英伟达则在30 天里蒸发2 万亿美元市值。查马斯认为未来只会剩 ...",
+      "published_at": "2026-12-03T00:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/owh1lyvfFRk/hqdefault.jpg"
+    },
+    {
+      "title": "Roblox CEO：AI让人人都能造游戏，平台靠什么赚钱 | Roblox | AI做游戏 |大卫·巴斯祖基 | AI游戏开发 | Roblox Build | AI创作工具 | 推荐算法 |元宇宙",
+      "video_id": "wOa3CNPiysI",
+      "channel_title": "最佳拍档",
+      "description": "Roblox第三季度财报出现罕见反差：营收15.72亿美元同比增16%，但预订额降12%、日活降9%、时长降15%；同一份财报里， ...",
+      "published_at": "2026-12-02T12:00:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/wOa3CNPiysI/hqdefault.jpg"
+    },
+    {
+      "title": "频道四周年 20261202",
+      "video_id": "RuQ8vJmWt18",
       "channel_title": "最佳拍档",
       "description": "",
-      "published_at": "2026-11-28T00:00:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/872jT8WulvA/hqdefault.jpg"
+      "published_at": "2026-12-02T09:37:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/RuQ8vJmWt18/hqdefault.jpg"
     },
     {
-      "title": "1.3年后超人类 AI 到来，人类将永久失业​ | 超人类AI | Anthropic | AI安全 | 永久失业 | AI接管 | AI风险 | Claude | OpenAI | 减速发展",
-      "video_id": "iIeQROirzLg",
+      "title": "AI找到后量子密码破绽？Anthropic四篇论文的真相 | 密码学 | 格密码| Anthropic | Claude | ML-KEM | ML-DSA | NIST | 量子算法 | Lean4",
+      "video_id": "X1chTdTHC2s",
       "channel_title": "最佳拍档",
-      "description": "Anthropic 安全研究员林涛给出的判断是，约1.3 年后，也就是2027 年底前后，会出现几乎在所有领域都强于人类专家的AI。他估计 ...",
-      "published_at": "2026-11-27T12:00:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/iIeQROirzLg/hqdefault.jpg"
+      "description": "11 月最后一个周末，科技圈一度以为互联网加密已被AI 攻破。真相是Anthropic 开源了四篇共541 页的格密码论文，核心数学成果由 ...",
+      "published_at": "2026-12-02T00:00:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/X1chTdTHC2s/hqdefault.jpg"
     },
     {
-      "title": "从北京驱车广州的路上，借宿湖南朋友家中，早上一起来就是各种鸡鸭鹅牛的叫声，今天的任务是上山砍柴🤣",
-      "video_id": "5byZkxeqoWI",
+      "title": "为什么 AI 让 DHH 每天工作 16 小时 | DHH | Omarchy | 智能体 | 操作系统 | Linux桌面 | AI编程 | 开放权重 | 超级智能 | Ruby on Rails",
+      "video_id": "Yw0DbUoNsgo",
       "channel_title": "最佳拍档",
-      "description": "湖南省怀化市辰溪县拓木屯村.",
-      "published_at": "2026-11-27T00:09:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/5byZkxeqoWI/hqdefault.jpg"
-    },
-    {
-      "title": "对话纳德拉​：代码变便宜之后的软件工程 | 微软 | Satya Nadella | AI编程 | Claude Code | GitHub Copilot | 软件工程 | 决策引擎",
-      "video_id": "aUmH8iMIA-I",
-      "channel_title": "最佳拍档",
-      "description": "微软CEO纳德拉与The Pragmatic Engineer深度对谈：当代码生成变得便宜，软件工程的壁垒从编码转向验证。他复盘微软从 ...",
-      "published_at": "2026-11-26T12:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/aUmH8iMIA-I/hqdefault.jpg"
-    },
-    {
-      "title": "德鲁肯米勒：干了50年，从没像现在这样看不清​ | 德鲁肯米勒 | Druckenmiller | AI泡沫 | 卖任务不卖token | 量子基金 | 太空数据中心 | TomorrowX峰会",
-      "video_id": "IKHwGLILcnU",
-      "channel_title": "最佳拍档",
-      "description": "传奇投资人德鲁肯米勒在TomorrowX峰会上透露，1月的重仓组合已基本清空。当时利率3.5%、名义增速6%、商品与涨跌家数线创 ...",
-      "published_at": "2026-11-25T12:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/IKHwGLILcnU/hqdefault.jpg"
-    },
-    {
-      "title": "AMD也有自己的中国问题​ | AMD | 英伟达 | 浪潮信息 | 浪潮信息 Systems | Aivres | Kaytus | Maginfra | 实体清单 | 出口管制 | BIOS固件",
-      "video_id": "XMpdJ4I4wyY",
-      "channel_title": "最佳拍档",
-      "description": "浪潮信息被列入美国实体清单后，服务器BIOS仍持续集成AMD新版固件；Maginfra、Kaytus与Aivres的下载站又出现高度相似文件。",
-      "published_at": "2026-11-24T12:00:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/XMpdJ4I4wyY/hqdefault.jpg"
-    },
-    {
-      "title": "【分享】付鹏：为什么每次市场崩盘，大多数人都跑不掉？",
-      "video_id": "5VId1hm6vFc",
-      "channel_title": "最佳拍档",
-      "description": "",
-      "published_at": "2026-11-24T04:27:48Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/5VId1hm6vFc/hqdefault.jpg"
-    },
-    {
-      "title": "每个拥抱金融泡沫的人，都坚信自己能全身而退​ | 爱德华·钱塞勒 | 金融泡沫 | AI泡沫 | 金融投机史 | 金融狂热 | 互联网泡沫 | 道德风险 | 动量投资 | 被动投资 | 迷因股",
-      "video_id": "PlnT4uQQZlg",
-      "channel_title": "最佳拍档",
-      "description": "《金融投机史》作者爱德华·钱塞勒在访谈中把400年金融狂热与当下AI热潮逐段对照：投机狂热本质是经济领域的社会运动，泡沫的 ...",
-      "published_at": "2026-11-24T00:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/PlnT4uQQZlg/hqdefault.jpg"
-    },
-    {
-      "title": "167年的黎曼猜想被Claude证明，人类证明却被AI找出Bug？ | Anthropic | Lean | 形式化验证 | GPT-6 | 千禧年难题 | 陶哲轩 | 数学证明| AI科研",
-      "video_id": "qraBxKBZxRw",
-      "channel_title": "最佳拍档",
-      "description": "167年的黎曼猜想，在48小时里出现了两份证明。Anthropic数学家阿尔珀格与Claude交出1700万行Lean代码，一天内通过Lean ...",
-      "published_at": "2026-11-23T12:06:32Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/qraBxKBZxRw/hqdefault.jpg"
-    },
-    {
-      "title": "AWS CEO马特·加曼：万亿美元赌注与算力边界 | AWS | 马特·加曼 | 万亿美元营收 | AI推理 | 数据中心 | 算力短缺 | 自动推理 | Trainium芯片 | 亚马逊财报",
-      "video_id": "yAXBJUdwD_A",
-      "channel_title": "最佳拍档",
-      "description": "AWS CEO马特·加曼把万亿营收目标拆成三件事讲清楚：推理还远没到爆发期，成本每降50%用量涨一个量级，而今天的推理量可能 ...",
-      "published_at": "2026-11-22T10:03:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yAXBJUdwD_A/hqdefault.jpg"
+      "description": "DHH 是Ruby on Rails 作者、Basecamp 创始人，如今每天工作16小时，因为他在用智能体从零造操作系统Omarchy——第一个为 ...",
+      "published_at": "2026-12-01T12:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Yw0DbUoNsgo/hqdefault.jpg"
     }
   ]
 }

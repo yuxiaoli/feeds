@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-11-29T06:18:47.101168",
+  "fetched_at": "2026-12-06T06:29:25.955224",
   "channel_id": "UCsQdi6X-12eUKBBBze46STA",
   "channel_title": "Glucose Revolution",
   "count": 10,
   "videos": [
+    {
+      "title": "When Should You Drink Coffee?",
+      "video_id": "pLZBfIke4Ak",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-04T20:41:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pLZBfIke4Ak/hqdefault.jpg"
+    },
+    {
+      "title": "I Broke My Back at 19",
+      "video_id": "FWBYDdBwRGM",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-01T16:15:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/FWBYDdBwRGM/hqdefault.jpg"
+    },
+    {
+      "title": "What Alcohol Does to Your Brain",
+      "video_id": "fqdcJK_BQ0s",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-11-29T19:20:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/fqdcJK_BQ0s/hqdefault.jpg"
+    },
     {
       "title": "The Fasting Mistake I Made",
       "video_id": "rUo5Dgtcw8s",
@@ -59,30 +83,6 @@
       "description": "",
       "published_at": "2026-11-09T13:32:59Z",
       "thumbnail_url": "https://i.ytimg.com/vi/mla6i5NzLPA/hqdefault.jpg"
-    },
-    {
-      "title": "A Simple Hack For Cravings",
-      "video_id": "CjGquiUoU2g",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-06T17:41:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/CjGquiUoU2g/hqdefault.jpg"
-    },
-    {
-      "title": "My Top 3 GLP-1 Hacks",
-      "video_id": "I07p53M8tAk",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-03T18:32:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I07p53M8tAk/hqdefault.jpg"
-    },
-    {
-      "title": "Syrup Or Peanut Butter?",
-      "video_id": "pqYQ1MCG7qI",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-01T19:15:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pqYQ1MCG7qI/hqdefault.jpg"
     }
   ]
 }

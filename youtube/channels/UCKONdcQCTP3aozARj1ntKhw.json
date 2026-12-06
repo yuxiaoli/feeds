@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-11-29T06:18:12.557068",
+  "fetched_at": "2026-12-06T06:28:52.262965",
   "channel_id": "UCKONdcQCTP3aozARj1ntKhw",
   "channel_title": "Warp",
   "count": 10,
   "videos": [
+    {
+      "title": "Formal verification for coding agents: a complete guide",
+      "video_id": "V549brOY5ow",
+      "channel_title": "Warp",
+      "description": "Build your own software factory with Warp: https://www.warp.dev/factories Coding agents are patient enough to uncover bugs ...",
+      "published_at": "2026-12-04T19:02:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/V549brOY5ow/hqdefault.jpg"
+    },
+    {
+      "title": "How to define software factories as code",
+      "video_id": "PV7m8p-fsxc",
+      "channel_title": "Warp",
+      "description": "Docs: https://docs.warp.dev/factories/blueprints/ Get started with Warp Factories: https://warp.dev/get-started Build your first factory ...",
+      "published_at": "2026-12-01T22:23:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/PV7m8p-fsxc/hqdefault.jpg"
+    },
     {
       "title": "How to fix the code review bottleneck (full walkthrough)",
       "video_id": "uPCH2axUpbc",
@@ -67,22 +83,6 @@
       "description": "Try Warp Factories: warp.dev/get-started DevEx Engineer Lead Ben Holmes shows the Warp Factories agent debugger.",
       "published_at": "2026-10-30T20:44:58Z",
       "thumbnail_url": "https://i.ytimg.com/vi/77aU_J2vpb0/hqdefault.jpg"
-    },
-    {
-      "title": "Get agent sessions off your machine",
-      "video_id": "3lz_QKhL18w",
-      "channel_title": "Warp",
-      "description": "Try Warp Factories: warp.dev/get-started DevEx Engineering Lead Ben Holmes shows how conversations are stored in Warp ...",
-      "published_at": "2026-10-29T17:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3lz_QKhL18w/hqdefault.jpg"
-    },
-    {
-      "title": "The framework for building software factories as code",
-      "video_id": "GRs7VeI7M94",
-      "channel_title": "Warp",
-      "description": "Try Warp Factories: warp.dev/get-started DevEx Engineer Sathvik Vangavolu shows how to configure software factories as code ...",
-      "published_at": "2026-10-28T17:00:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/GRs7VeI7M94/hqdefault.jpg"
     }
   ]
 }

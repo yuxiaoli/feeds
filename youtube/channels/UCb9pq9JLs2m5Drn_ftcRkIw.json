@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-11-29T06:18:32.012514",
+  "fetched_at": "2026-12-06T06:29:11.070360",
   "channel_id": "UCb9pq9JLs2m5Drn_ftcRkIw",
   "channel_title": "Hemo Calisthenics",
   "count": 10,
   "videos": [
+    {
+      "title": "تمارين كالسثنكس متقدمة",
+      "video_id": "zImYzY_3xrE",
+      "channel_title": "Hemo Calisthenics",
+      "description": "",
+      "published_at": "2026-12-04T11:00:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/zImYzY_3xrE/hqdefault.jpg"
+    },
     {
       "title": "كيف ترفع رجولك من الPike push-up",
       "video_id": "O6pvNZukyZ0",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-11-07T11:00:27Z",
       "thumbnail_url": "https://i.ytimg.com/vi/AsA8a54_BCg/hqdefault.jpg"
-    },
-    {
-      "title": "تمرين مهارات كالسثنكس",
-      "video_id": "PX5Sr8qNHNw",
-      "channel_title": "Hemo Calisthenics",
-      "description": "",
-      "published_at": "2026-10-23T11:00:22Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/PX5Sr8qNHNw/hqdefault.jpg"
     }
   ]
 }
