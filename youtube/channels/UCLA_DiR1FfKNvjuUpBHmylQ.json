@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-06T06:28:55.801571",
+  "fetched_at": "2026-12-13T12:18:37.921367",
   "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channel_title": "NASA",
   "count": 10,
   "videos": [
+    {
+      "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+      "video_id": "sdqmf-ZuWJ4",
+      "channel_title": "NASA",
+      "description": "We're sharing the first images from our newest space telescope. Come watch with us. NASA's Nancy Grace Roman Space ...",
+      "published_at": "2026-12-07T21:20:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sdqmf-ZuWJ4/hqdefault.jpg"
+    },
+    {
+      "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)",
+      "video_id": "1NnJYU17ulc",
+      "channel_title": "NASA",
+      "description": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module.",
+      "published_at": "2026-12-07T14:35:57Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/1NnJYU17ulc/hqdefault.jpg"
+    },
+    {
+      "title": "Live Video from the International Space Station (Official NASA Stream)",
+      "video_id": "zY-ep8L9KGQ",
+      "channel_title": "NASA",
+      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
+      "published_at": "2026-12-07T14:35:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/zY-ep8L9KGQ/hqdefault.jpg"
+    },
     {
       "title": "The Europa Concept (Full Documentary)",
       "video_id": "Lbnb_HZP9io",
@@ -11,14 +35,6 @@
       "description": "What mysteries lie within Jupiter's moon, Europa? Our Europa Clipper spacecraft is on its way to find out. Europa Clipper lifted off ...",
       "published_at": "2026-12-03T20:59:53Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Lbnb_HZP9io/hqdefault.jpg"
-    },
-    {
-      "title": "NASA’s Northrop Grumman Commercial Resupply Services 25 Rendezvous and Capture",
-      "video_id": "OcSLIfTf4uY",
-      "channel_title": "NASA",
-      "description": "After a successful Nov. 29 launch from Cape Canaveral Space Force Station in Florida, the Northrop Grumman Cygnus XL ...",
-      "published_at": "2026-12-01T08:06:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/OcSLIfTf4uY/hqdefault.jpg"
     },
     {
       "title": "The Europa Concept (Official NASA+ Trailer)",
@@ -45,14 +61,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/61S764A-TKo/hqdefault.jpg"
     },
     {
-      "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)",
-      "video_id": "ROboUHfPUrU",
-      "channel_title": "NASA",
-      "description": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module.",
-      "published_at": "2026-10-22T14:29:44Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ROboUHfPUrU/hqdefault.jpg"
-    },
-    {
       "title": "NASA Moon Base: Rovers and Lunar Terrain Vehicles (October 2026 Update)",
       "video_id": "Zezt6EsG9WE",
       "channel_title": "NASA",
@@ -75,14 +83,6 @@
       "description": "Watch the four members of NASA's SpaceX Crew-12 mission — NASA astronauts Jessica Meir and Jack Hathaway, ESA ...",
       "published_at": "2026-10-07T12:32:13Z",
       "thumbnail_url": "https://i.ytimg.com/vi/dGSqblvgLIE/hqdefault.jpg"
-    },
-    {
-      "title": "From the Moon to the 50-Yard Line",
-      "video_id": "-62C9R_41Sc",
-      "channel_title": "NASA",
-      "description": "From the Moon to the 50-yard line. Six months ago, NASA astronaut Christina Koch flew Philadelphia Eagles Super Bowl confetti ...",
-      "published_at": "2026-10-05T23:21:46Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/-62C9R_41Sc/hqdefault.jpg"
     }
   ]
 }

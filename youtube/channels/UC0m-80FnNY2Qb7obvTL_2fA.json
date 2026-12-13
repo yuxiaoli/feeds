@@ -1,56 +1,24 @@
 {
-  "fetched_at": "2026-12-06T06:28:30.779626",
+  "fetched_at": "2026-12-13T12:18:12.066944",
   "channel_id": "UC0m-80FnNY2Qb7obvTL_2fA",
   "channel_title": "Microsoft Azure",
   "count": 10,
   "videos": [
     {
-      "title": "Oracle AI World 2026: From Oracle Data to AI Innovation with Oracle AI Database@Azure",
-      "video_id": "aMVIMHvw6FM",
+      "title": "Mark Russinovich and Intel on 10 Years of Confidential Computing and What&#39;s Next",
+      "video_id": "I4CaPpsqtqA",
       "channel_title": "Microsoft Azure",
-      "description": "Ready to put your Oracle data to work with Microsoft AI? See how Oracle AI Database@Azure connects Oracle data to Microsoft ...",
-      "published_at": "2026-12-05T00:00:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/aMVIMHvw6FM/hqdefault.jpg"
+      "description": "Nearly 10 years ago, customers asked a simple question: Can I trust my data in the public cloud? In this conversation recorded at ...",
+      "published_at": "2026-12-10T05:53:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/I4CaPpsqtqA/hqdefault.jpg"
     },
     {
-      "title": "Oracle AI World 2026: Connected Agents Across the Enterprise, Built with Microsoft Foundry",
-      "video_id": "Qq1U69zqs98",
+      "title": "AI Agent Security | How Windows and Intel Protect AI Agents on the PC",
+      "video_id": "ixH2Kz_EYWc",
       "channel_title": "Microsoft Azure",
-      "description": "Enterprise AI only delivers value when agents can work across the systems, data, and applications that power the business.",
-      "published_at": "2026-12-04T21:59:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Qq1U69zqs98/hqdefault.jpg"
-    },
-    {
-      "title": "Azure Storage Discovery: Gain visibility across your storage estate",
-      "video_id": "trhXFw_25P8",
-      "channel_title": "Microsoft Azure",
-      "description": "Learn how Azure Storage Discovery provides a unified view of storage usage across subscriptions and storage accounts.",
-      "published_at": "2026-12-03T20:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/trhXFw_25P8/hqdefault.jpg"
-    },
-    {
-      "title": "Talk to a Spacecraft: ESA Turns Planetary Defense into a Voice Agent on Microsoft Foundry",
-      "video_id": "BvVBSW-0iYs",
-      "channel_title": "Microsoft Azure",
-      "description": "ESA's Hera spacecraft is studying the Didymos asteroid system to help make planetary defense a proven technique, and now ...",
-      "published_at": "2026-12-03T15:00:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/BvVBSW-0iYs/hqdefault.jpg"
-    },
-    {
-      "title": "Managed Compute in Microsoft Foundry Demo",
-      "video_id": "HgFkOK2kwL0",
-      "channel_title": "Microsoft Azure",
-      "description": "See how to deploy an open model on dedicated AMD Instinct™ MI300X GPUs using Managed Compute in Microsoft Foundry, ...",
-      "published_at": "2026-12-03T15:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/HgFkOK2kwL0/hqdefault.jpg"
-    },
-    {
-      "title": "Snowflake scales its AI Data Cloud on Microsoft Azure",
-      "video_id": "QiUJziSGMM8",
-      "channel_title": "Microsoft Azure",
-      "description": "Snowflake runs its AI Data Cloud on more than one million virtual CPU cores across 19 Microsoft Azure regions. Murray Stokely ...",
-      "published_at": "2026-12-02T22:37:25Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/QiUJziSGMM8/hqdefault.jpg"
+      "description": "Discover how Windows, Microsoft Defender, and Intel hardware-based security work together to help protect AI agents that run ...",
+      "published_at": "2026-12-10T05:38:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ixH2Kz_EYWc/hqdefault.jpg"
     },
     {
       "title": "Microsoft Foundry: Turn your unique intelligence into your AI advantage",
@@ -61,28 +29,60 @@
       "thumbnail_url": "https://i.ytimg.com/vi/dKJ8GnKWAOI/hqdefault.jpg"
     },
     {
-      "title": "Sovereign AI with Microsoft and NVIDIA: From Principles to Production",
-      "video_id": "I-TB5jxaHx8",
-      "channel_title": "Microsoft Azure",
-      "description": "Discover how Microsoft and NVIDIA are helping move sovereign AI from principles to production. Not every AI workload has the ...",
-      "published_at": "2026-12-01T20:30:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I-TB5jxaHx8/hqdefault.jpg"
-    },
-    {
-      "title": "Introducing Voice Agents in Microsoft Foundry Agent Service",
-      "video_id": "XQnWCLZoS9Q",
-      "channel_title": "Microsoft Azure",
-      "description": "Voice agents in Microsoft Foundry are now generally available: an enterprise-grade platform for building voice agents that talk ...",
-      "published_at": "2026-12-01T17:00:30Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/XQnWCLZoS9Q/hqdefault.jpg"
-    },
-    {
       "title": "Azure Cobalt Explained with Pat Stemen",
       "video_id": "K7CCAnqQ3HY",
       "channel_title": "Microsoft Azure",
       "description": "What does it take to build a cloud CPU from the ground up? Join Pat Stemen, VP of Azure Cobalt, for a behind-the-scenes look at ...",
       "published_at": "2026-11-24T22:14:46Z",
       "thumbnail_url": "https://i.ytimg.com/vi/K7CCAnqQ3HY/hqdefault.jpg"
+    },
+    {
+      "title": "Linda&#39;s #MSIgnite News Recap",
+      "video_id": "WTe2vqdm3pk",
+      "channel_title": "Microsoft Azure",
+      "description": "From Microsoft IQ to Azure Cobalt 200 and Foundry Models, here are three things you need to know from #MSIgnite this week.",
+      "published_at": "2026-11-20T01:10:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/WTe2vqdm3pk/hqdefault.jpg"
+    },
+    {
+      "title": "Introducing Azure Maia 300",
+      "video_id": "DkzQGISPBow",
+      "channel_title": "Microsoft Azure",
+      "description": "Microsoft introduces Azure Maia 300, powering efficiency for frontier workloads. Learn more: https://msft.it/6050aqH6C ...",
+      "published_at": "2026-10-20T17:42:59Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DkzQGISPBow/hqdefault.jpg"
+    },
+    {
+      "title": "Cloud cost optimization using AMD based virtual machines on Azure",
+      "video_id": "Nr6reQi-awU",
+      "channel_title": "Microsoft Azure",
+      "description": "Learn how Azure Infrastructure as a Service choices can help optimize cloud costs with AMD-powered Azure VMs. Andrew Ruffin ...",
+      "published_at": "2026-07-28T18:01:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Nr6reQi-awU/hqdefault.jpg"
+    },
+    {
+      "title": "Smooth sailing starts here",
+      "video_id": "y22MAsql0Hg",
+      "channel_title": "Microsoft Azure",
+      "description": "If navigating the tech landscape feels a little chaotic right now, take a deep breath. You don't have to weather it alone. With Azure's ...",
+      "published_at": "2026-07-01T13:15:18Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/y22MAsql0Hg/hqdefault.jpg"
+    },
+    {
+      "title": "Introducing the one-stop shop for your business",
+      "video_id": "7DAqcgNT1wQ",
+      "channel_title": "Microsoft Azure",
+      "description": "Find cloud solutions, AI apps, and agents on Microsoft Marketplace to help you meet your organization's specific needs.",
+      "published_at": "2026-06-26T15:00:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/7DAqcgNT1wQ/hqdefault.jpg"
+    },
+    {
+      "title": "Find Your Solution(s) #Shorts",
+      "video_id": "NgrV3ABbskg",
+      "channel_title": "Microsoft Azure",
+      "description": "Discover solutions for your organization across infrastructure, databases, security, collaboration, and AI apps and agents.",
+      "published_at": "2026-06-25T15:00:25Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/NgrV3ABbskg/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,57 @@
 {
-  "fetched_at": "2026-12-06T06:28:54.436162",
+  "fetched_at": "2026-12-13T12:18:36.442578",
   "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
   "channel_title": "IBM Technology",
   "count": 10,
   "videos": [
+    {
+      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
+      "video_id": "8CGOcXDFyls",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o What if AI does exactly what you ask, but gets it wrong?",
+      "published_at": "2026-12-13T12:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg"
+    },
+    {
+      "title": "The problem with pausing AI development. Plus, who owns your AI&#39;s memory?",
+      "video_id": "_Vqvqbg3s9o",
+      "channel_title": "IBM Technology",
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~8QgfmO94f What would it take to slow down AI ...",
+      "published_at": "2026-12-11T09:30:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/_Vqvqbg3s9o/hqdefault.jpg"
+    },
+    {
+      "title": "Stop Hardcoding Your Credentials",
+      "video_id": "C2cUt8y7uo4",
+      "channel_title": "IBM Technology",
+      "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what ...",
+      "published_at": "2026-12-10T17:00:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/C2cUt8y7uo4/hqdefault.jpg"
+    },
+    {
+      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance &amp; Recovery",
+      "video_id": "FjtrS3hzXh0",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about What is AgentOps here → https://ibm.biz/~meTcFaOYo AI agents can understand the task perfectly and still fail ...",
+      "published_at": "2026-12-10T12:00:00Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/FjtrS3hzXh0/hqdefault.jpg"
+    },
+    {
+      "title": "Quantum deadlines move up, and AI targets government agencies",
+      "video_id": "_S9hfFa-REU",
+      "channel_title": "IBM Technology",
+      "description": "Visit Security Intelligence podcast page to get more security content → https://ibm.biz/~GXzfIqeHR If your post-quantum migration ...",
+      "published_at": "2026-12-09T09:30:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/_S9hfFa-REU/hqdefault.jpg"
+    },
+    {
+      "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection &amp; Other AI Debates",
+      "video_id": "jWO6xPTQ2ac",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj Five AI questions. Two experts.",
+      "published_at": "2026-12-08T12:00:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg"
+    },
     {
       "title": "Why Play Matters More Than Productivity",
       "video_id": "XXQ0UUxUV90",
@@ -11,14 +59,6 @@
       "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value.",
       "published_at": "2026-12-04T17:00:10Z",
       "thumbnail_url": "https://i.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg"
-    },
-    {
-      "title": "The year AI broke math: 2026 in review",
-      "video_id": "nPVx2GXAG4Y",
-      "channel_title": "IBM Technology",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~0PDbQslg1 This week on Mixture of Experts, host ...",
-      "published_at": "2026-12-04T09:30:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/nPVx2GXAG4Y/hqdefault.jpg"
     },
     {
       "title": "7 AI Skills You Actually Need",
@@ -37,52 +77,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg"
     },
     {
-      "title": "Anthropic tests AI&#39;s self-control, plus the cyberattacks that weren&#39;t",
-      "video_id": "RftbME3RVM4",
-      "channel_title": "IBM Technology",
-      "description": "Visit Security Intelligence podcast page to get more cybersecurity content → https://ibm.biz/~EbIZ7tM1D Give an AI agent a hard ...",
-      "published_at": "2026-12-02T09:30:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/RftbME3RVM4/hqdefault.jpg"
-    },
-    {
-      "title": "Can You Prove What Data Your AI Is Using?",
-      "video_id": "j04HOCQgRrA",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Data Provenance here → https://ibm.biz/~Jlgfw7KU1 Your AI cited a source, but was it real? Martin Keen ...",
-      "published_at": "2026-12-01T12:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/j04HOCQgRrA/hqdefault.jpg"
-    },
-    {
       "title": "Why &quot;Fixing&quot; Vulnerabilities Fails",
       "video_id": "sJf0dOU2JJs",
       "channel_title": "IBM Technology",
       "description": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex ...",
       "published_at": "2026-11-30T17:00:11Z",
       "thumbnail_url": "https://i.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg"
-    },
-    {
-      "title": "AI Coding Agents: Can You Trust the Code Enough to Ship?",
-      "video_id": "A4mVHSblhXM",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Code Governance here → https://ibm.biz/~mzfEhMuxt AI can generate code fast, but can you trust it?",
-      "published_at": "2026-11-30T12:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/A4mVHSblhXM/hqdefault.jpg"
-    },
-    {
-      "title": "Why AI Agents Need Sandboxes for Security &amp; Access Control",
-      "video_id": "iR4Cy-RURbo",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about AI Agent Security here → https://ibm.biz/~JDbockFpM Giving AI agents more access also creates more risk.",
-      "published_at": "2026-11-29T12:00:11Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg"
-    },
-    {
-      "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
-      "video_id": "h4tHDFCPmQE",
-      "channel_title": "IBM Technology",
-      "description": "Learn more about Agentic Coding here → https://ibm.biz/~6fQmfF0jA Not every AI coding task needs the same workflow.",
-      "published_at": "2026-11-23T12:00:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/h4tHDFCPmQE/hqdefault.jpg"
     }
   ]
 }

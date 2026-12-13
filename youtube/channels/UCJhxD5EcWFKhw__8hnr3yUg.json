@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-06T06:28:50.856047",
+  "fetched_at": "2026-12-13T12:18:32.703023",
   "channel_id": "UCJhxD5EcWFKhw__8hnr3yUg",
   "channel_title": "码农高天",
   "count": 10,
   "videos": [
+    {
+      "title": "关于「Python核心开发者」的那些事",
+      "video_id": "I65kOsBnhJc",
+      "channel_title": "码农高天",
+      "description": "很多新朋友不太了解什么是Python核心开发者。这期视频带大家全面认识一下这个头衔，再讲一下我成为Python核心开发者的故事。",
+      "published_at": "2026-12-13T08:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/I65kOsBnhJc/hqdefault.jpg"
+    },
+    {
+      "title": "25万分钟都不够？Spark这么大的项目也要省CI？",
+      "video_id": "MxxNZg-LyaI",
+      "channel_title": "码农高天",
+      "description": "ASF给每个项目每周CI的上限是25万分钟，但是对Spark完全不够用。为什么Spark要这么多CI时间？我们又为节省CI做了多少努力？",
+      "published_at": "2026-12-12T10:00:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/MxxNZg-LyaI/hqdefault.jpg"
+    },
+    {
+      "title": "做了六七年开源，我赚了多少钱？",
+      "video_id": "J0SsvMpSXv4",
+      "channel_title": "码农高天",
+      "description": "成为一个大型开源项目的维护者，可以赚钱么？能赚多少？以什么形式？聊聊我这几年通过开源项目得到的收入。",
+      "published_at": "2026-12-11T10:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/J0SsvMpSXv4/hqdefault.jpg"
+    },
     {
       "title": "Python最高技术决策委员会，没人参选了？",
       "video_id": "-MvqY5wqePE",
@@ -59,30 +83,6 @@
       "description": "瑞士的最后一天过得也不错，吃了好吃的汉堡，游了美丽的日内瓦湖。终于要到丹麦了，我们住在一个我见过最好的胶囊旅馆里， ...",
       "published_at": "2026-10-31T04:00:04Z",
       "thumbnail_url": "https://i.ytimg.com/vi/3T52mAOSX0E/hqdefault.jpg"
-    },
-    {
-      "title": "夏天也能看到雪！从少女峰到大瀑布",
-      "video_id": "yFuDqUP6FAQ",
-      "channel_title": "码农高天",
-      "description": "瑞士的第三天，我们上了少女峰，火车一路上行就上了雪线啦！9月份也能看到雪！接着从少女峰缓缓向下，路边的风景慢慢变化， ...",
-      "published_at": "2026-10-24T05:00:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yFuDqUP6FAQ/hqdefault.jpg"
-    },
-    {
-      "title": "【python】t-string详解，从实现到使用",
-      "video_id": "_9PR0C0Z5JE",
-      "channel_title": "码农高天",
-      "description": "这期视频聊一下3.14的新feature t-string。它和f-string有什么关系，它是如何实现的，它该如何使用？一期视频全讲清楚！",
-      "published_at": "2026-10-17T04:00:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/_9PR0C0Z5JE/hqdefault.jpg"
-    },
-    {
-      "title": "七小时成为Apache Spark贡献者",
-      "video_id": "fTU0SFfweNQ",
-      "channel_title": "码农高天",
-      "description": "我会在10月11号的PyCon TW sprint上host一个专门帮助大家给spark做贡献的项目。到时候我会带着大家从零开始做好给spark做 ...",
-      "published_at": "2026-10-04T04:00:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/fTU0SFfweNQ/hqdefault.jpg"
     }
   ]
 }

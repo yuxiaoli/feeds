@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-12-06T06:28:35.817619",
+  "fetched_at": "2026-12-13T12:18:17.178302",
   "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
   "channel_title": "Tech With Tim",
   "count": 10,
   "videos": [
     {
-      "title": "3 Questions Before Adding Any AI Tool",
-      "video_id": "IUZNxUA3n1w",
+      "title": "Why Your AI Forgets Everything",
+      "video_id": "9YuFHya20gs",
       "channel_title": "Tech With Tim",
-      "description": "How do you stop AI tools from quietly draining your budget? Before adding any tool to your agent, ask three questions: what does ...",
-      "published_at": "2026-12-05T12:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/IUZNxUA3n1w/hqdefault.jpg"
+      "description": "Why does your AI agent forget everything between sessions? Because it starts from zero every time, it doesn't know how you run ...",
+      "published_at": "2026-12-13T12:00:06Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/9YuFHya20gs/hqdefault.jpg"
     },
     {
-      "title": "I Rebuilt a $1M AI Startup With Claude (Full Build)",
-      "video_id": "KaHryxOAMzY",
+      "title": "Your AI Lies About Being Done",
+      "video_id": "8gkScGreQ6Q",
       "channel_title": "Tech With Tim",
-      "description": "Get started with Cloudinary for free, and get 3 extra credits with my link: https://cloudinary.com/pages/techwithtim/ I rebuild Virtual ...",
-      "published_at": "2026-12-04T20:00:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/KaHryxOAMzY/hqdefault.jpg"
+      "description": "Why does your AI agent say it's done when the code is broken? Because it's grading its own homework. An agent works in a loop, ...",
+      "published_at": "2026-12-12T12:00:06Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8gkScGreQ6Q/hqdefault.jpg"
     },
     {
-      "title": "Why Scraping a Page Can Break Your AI",
-      "video_id": "NELqONo863I",
+      "title": "Who Actually Needs an RTX Spark?",
+      "video_id": "YUZPII6MQ_Y",
       "channel_title": "Tech With Tim",
-      "description": "How many tokens does scraping a web page actually cost? Way more than you'd think. In a price-and-stock check across seven ...",
-      "published_at": "2026-12-04T12:00:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/NELqONo863I/hqdefault.jpg"
+      "description": "Check out the ASUS ProArt P14: https://asus.click/h7407_tech_with_tim Who actually needs an RTX Spark laptop? I go through it ...",
+      "published_at": "2026-12-11T17:00:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YUZPII6MQ_Y/hqdefault.jpg"
     },
     {
-      "title": "Base44 vs AI Coding Tools: What&#39;s Actually Different",
-      "video_id": "jdpHIp1M5vs",
+      "title": "Who Actually Needs an RTX Spark? (The Local AI Laptop)",
+      "video_id": "2KxwvzMykv0",
       "channel_title": "Tech With Tim",
-      "description": "Get started with Base44 for free: https://base44.pxf.io/QYrkgP Everyone keeps asking me which AI coding tool they should use.",
-      "published_at": "2026-12-03T14:20:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jdpHIp1M5vs/hqdefault.jpg"
+      "description": "Check out the ASUS ProArt P14: https://asus.click/h7407_tech_with_tim The RTX Spark is in nearly every new laptop and the ...",
+      "published_at": "2026-12-11T14:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2KxwvzMykv0/hqdefault.jpg"
     },
     {
-      "title": "3 Things That Go Wrong as Context Fills",
-      "video_id": "L1bHVDSvnXM",
+      "title": "Let Your AI Interview You First",
+      "video_id": "pFhlKbGgIYQ",
       "channel_title": "Tech With Tim",
-      "description": "What happens as your AI's context window fills up? Three things, and they all cost you. First, money: every message resends the ...",
-      "published_at": "2026-12-03T12:00:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/L1bHVDSvnXM/hqdefault.jpg"
+      "description": "Here's a trick that massively improves AI coding results: let the agent interview you first. Agents are great at asking questions and ...",
+      "published_at": "2026-12-11T12:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pFhlKbGgIYQ/hqdefault.jpg"
     },
     {
-      "title": "You&#39;re Burning Tokens and Don&#39;t Even Know It",
-      "video_id": "pna9nPdu6qw",
+      "title": "Stop Agents From Guessing",
+      "video_id": "ari5EAE1gMM",
       "channel_title": "Tech With Tim",
-      "description": "Why does the context window matter so much for AI agents? It's the single most important factor in how well your agent works, ...",
-      "published_at": "2026-12-02T12:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pna9nPdu6qw/hqdefault.jpg"
+      "description": "Why does your AI agent go off and edit files you never asked it to touch? Because agents are eager, give them a vague task and ...",
+      "published_at": "2026-12-10T12:00:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ari5EAE1gMM/hqdefault.jpg"
     },
     {
-      "title": "n8n Just Released a FREE + Open Source Version of Claude Duet, Grok Bot, dots &amp; Muse",
-      "video_id": "J2xSrDdZSLQ",
+      "title": "Do This Instead of Watching Endless Tutorials - How to Learn Python for AI Engineers",
+      "video_id": "XK7IjeTLam8",
       "channel_title": "Tech With Tim",
-      "description": "Deploy Nod with Hostinger's one-click template: https://www.hostg.xyz/SHKS2 Use code TECHWITHTIM for an additional 10% off.",
-      "published_at": "2026-12-01T13:52:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/J2xSrDdZSLQ/hqdefault.jpg"
+      "description": "Best courses to learn Python for AI engineers: Python Programming Fundamentals track: https://datacamp.pxf.io/ZVMdrg ...",
+      "published_at": "2026-12-09T13:18:46Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/XK7IjeTLam8/hqdefault.jpg"
     },
     {
-      "title": "You&#39;re Burning Tokens and Don&#39;t Even Know It",
-      "video_id": "cutv5WGp1jg",
+      "title": "Your AI Has Too Much Junk Loaded",
+      "video_id": "IOfgWftYsLc",
       "channel_title": "Tech With Tim",
-      "description": "Why does the context window matter so much for AI agents? It's the single most important factor in how well your agent works, ...",
-      "published_at": "2026-12-01T12:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/cutv5WGp1jg/hqdefault.jpg"
+      "description": "Want a sharper AI agent that uses fewer tokens? Clean up its context first. Before running anything, inspect what's loaded, most of ...",
+      "published_at": "2026-12-09T12:00:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/IOfgWftYsLc/hqdefault.jpg"
     },
     {
-      "title": "Ollama Isn&#39;t the Fastest Way to Run Local AI Anymore",
-      "video_id": "6B0rdCDR7E8",
+      "title": "I Gave Claude Happy Wan. It Made 4 Movies in 2 Hours.",
+      "video_id": "fDeu6fJuZLI",
       "channel_title": "Tech With Tim",
-      "description": "Try Stagehand free, the open source browser tool for AI agents: https://browserbase.run/yt-twt2 In this video I show you how to run ...",
-      "published_at": "2026-11-30T13:00:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/6B0rdCDR7E8/hqdefault.jpg"
+      "description": "Free Claude skills and HappyWan workflows https://bit.ly/4AzjTTL Use this promo code to get up to 75% off Higgsfield plan: ...",
+      "published_at": "2026-12-08T13:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/fDeu6fJuZLI/hqdefault.jpg"
     },
     {
-      "title": "Code Isn’t Valuable Anymore",
-      "video_id": "qbDXa-lk42U",
+      "title": "If It&#39;s Not in Context, It Doesn&#39;t Exist",
+      "video_id": "SVIewHl7lEc",
       "channel_title": "Tech With Tim",
-      "description": "Join the AI Agent Builders community: https://www.skool.com/ai-agent-builders-pro/about Is writing code still the valuable part of ...",
-      "published_at": "2026-11-30T12:00:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/qbDXa-lk42U/hqdefault.jpg"
+      "description": "What is the context window, really? It's your AI agent's working memory, everything it knows about your project has to fit inside it.",
+      "published_at": "2026-12-08T12:00:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/SVIewHl7lEc/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-06T06:28:43.266718",
+  "fetched_at": "2026-12-13T12:18:24.657472",
   "channel_id": "UCE_M8A5yxnLfW0KghEeajjw",
   "channel_title": "Apple",
   "count": 10,
   "videos": [
+    {
+      "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+      "video_id": "6DPaNzHxq-w",
+      "channel_title": "Apple",
+      "description": "iPhone Duo is a foldable iPhone with the largest iPhone display ever and reimagined iOS experiences for for unprecedented ...",
+      "published_at": "2026-12-10T17:02:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/6DPaNzHxq-w/hqdefault.jpg"
+    },
     {
       "title": "Apple Accessibility: Features to make parenting more accessible.",
       "video_id": "B8vBySs1oqg",
@@ -75,14 +83,6 @@
       "description": "MacBook Pro with PROLED XDR Display is the most advanced MacBook Pro. Featuring a tandem OLED display with ...",
       "published_at": "2026-10-28T17:25:32Z",
       "thumbnail_url": "https://i.ytimg.com/vi/WzuIZLoHqqA/hqdefault.jpg"
-    },
-    {
-      "title": "New MacBook Pro with PROLED XDR Display: The first-ever Mac with Touch",
-      "video_id": "hnZI5uUSdEo",
-      "channel_title": "Apple",
-      "description": "Introducing the new MacBook Pro with PROLED XDR Display. The first MacBook Pro with Touch, it features a stunning tandem ...",
-      "published_at": "2026-10-28T17:13:26Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/hnZI5uUSdEo/hqdefault.jpg"
     }
   ]
 }

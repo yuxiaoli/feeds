@@ -1,16 +1,72 @@
 {
-  "fetched_at": "2026-12-06T06:28:41.905286",
+  "fetched_at": "2026-12-13T12:18:23.178337",
   "channel_id": "UCBobmJyzsJ6Ll7UbfhI4iwQ",
   "channel_title": "Unreal Engine",
   "count": 10,
   "videos": [
     {
-      "title": "How Companion Group Built Moderation for RuneScape: Dragonwilds with EOS | Inside Unreal",
-      "video_id": "ix4wyLJkT9I",
+      "title": "Year in Review 2026 | Inside Unreal",
+      "video_id": "l0O31HLOTM0",
       "channel_title": "Unreal Engine",
-      "description": "Join Marc-Anton Böhm-von Thenen and Lee Graham from Companion Group, an Epic Online Services (EOS) Service Partner, ...",
-      "published_at": "2026-12-04T20:36:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ix4wyLJkT9I/hqdefault.jpg"
+      "description": "Join us as we look back on a year of creativity, innovation, and community across the Unreal Engine and Fortnite ecosystems!",
+      "published_at": "2026-12-10T20:28:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/l0O31HLOTM0/hqdefault.jpg"
+    },
+    {
+      "title": "Generating Videos Using Unreal Canvas in UE 5.9",
+      "video_id": "e5yClgzJplI",
+      "channel_title": "Unreal Engine",
+      "description": "This tutorial demonstrates how to generate a video in Unreal Canvas using an image and a text prompt through two different ...",
+      "published_at": "2026-12-10T17:26:53Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/e5yClgzJplI/hqdefault.jpg"
+    },
+    {
+      "title": "What Is Unreal Canvas?",
+      "video_id": "ct6OWEKxANQ",
+      "channel_title": "Unreal Engine",
+      "description": "With Unreal Canvas, an experimental feature in Unreal Engine 5.9, you can generate concept art, images, 3D meshes, and video ...",
+      "published_at": "2026-12-10T17:26:53Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ct6OWEKxANQ/hqdefault.jpg"
+    },
+    {
+      "title": "An Introduction to Unreal Canvas in UE 5.9",
+      "video_id": "3RhNOIxbehg",
+      "channel_title": "Unreal Engine",
+      "description": "Unreal Canvas, a feature within Unreal Engine 5.9, serves as a shared workspace for users and AI agents to collaborate on ...",
+      "published_at": "2026-12-10T17:26:53Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/3RhNOIxbehg/hqdefault.jpg"
+    },
+    {
+      "title": "Generating Images Using Unreal Canvas in UE 5.9",
+      "video_id": "VsIk_FBVLTU",
+      "channel_title": "Unreal Engine",
+      "description": "This tutorial outlines four methods for generating images from text prompts within Unreal Canvas. Unreal Canvas is a feature ...",
+      "published_at": "2026-12-10T17:26:54Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VsIk_FBVLTU/hqdefault.jpg"
+    },
+    {
+      "title": "Restyling the viewport Using Unreal Canvas in UE 5.9",
+      "video_id": "DdRJ-iI-5Pg",
+      "channel_title": "Unreal Engine",
+      "description": "This video demonstrates how to use Unreal Canvas to restyle a viewport render and integrate new elements into a scene. Unreal ...",
+      "published_at": "2026-12-10T17:26:53Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DdRJ-iI-5Pg/hqdefault.jpg"
+    },
+    {
+      "title": "Unreal Engine 5.9 Feature Highlights",
+      "video_id": "x2YWe9HJlOw",
+      "channel_title": "Unreal Engine",
+      "description": "With Unreal Engine 5.9, you can bring more of your workflow into the editor. Automate more tasks with expanded Python scripting, ...",
+      "published_at": "2026-12-10T16:02:59Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/x2YWe9HJlOw/hqdefault.jpg"
+    },
+    {
+      "title": "Jumpstart In-Island Transactions with Shop and Pass Templates for UEFN | Creating in Fortnite",
+      "video_id": "VxwBpkGdm_Q",
+      "channel_title": "Unreal Engine",
+      "description": "Join Derek Diaz and Sibo Zhao with special guest Bill Clifford, as they discuss In-Island Transactions and walk through the new ...",
+      "published_at": "2026-12-07T20:58:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VxwBpkGdm_Q/hqdefault.jpg"
     },
     {
       "title": "Cornfox and Brothers: A Decade of Adventure Game Development for iOS | Inside Unreal",
@@ -21,68 +77,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/M63gD6gvRT8/hqdefault.jpg"
     },
     {
-      "title": "Your First Verse Script",
-      "video_id": "lrJzOJi5iLY",
+      "title": "Parameters &amp; Return Values · How to Write Functions in Verse",
+      "video_id": "8xf5Cvgs0W0",
       "channel_title": "Unreal Engine",
-      "description": "\"Set up UEFN, create a project, and run your first Verse code and see its output in the log. #UEFN #Verse #FortniteCreative ...",
+      "description": "How to write, call, and combine functions in Verse, including return values and extension methods. #UEFN #Verse ...",
       "published_at": "2026-12-02T15:57:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/lrJzOJi5iLY/hqdefault.jpg"
-    },
-    {
-      "title": "Verse Variables Explained",
-      "video_id": "dWZWtFXkdPg",
-      "channel_title": "Unreal Engine",
-      "description": "How to name values in Verse, and the difference between constants and mutable variables. #UEFN #Verse #FortniteCreative ...",
-      "published_at": "2026-12-02T15:57:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/dWZWtFXkdPg/hqdefault.jpg"
-    },
-    {
-      "title": "What is Verse Programming?",
-      "video_id": "yBSbnTeZyTg",
-      "channel_title": "Unreal Engine",
-      "description": "What Verse is, why Epic Games built it, and what this series covers. No coding experience needed. #UEFN #Verse ...",
-      "published_at": "2026-12-02T15:57:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yBSbnTeZyTg/hqdefault.jpg"
-    },
-    {
-      "title": "Understanding Data Types in Verse",
-      "video_id": "1c4D4mf2llw",
-      "channel_title": "Unreal Engine",
-      "description": "A tour of Verse's five basic types: int, float, string, char, and logic. #UEFN #Verse #FortniteCreative #Fortnite.",
-      "published_at": "2026-12-02T15:57:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/1c4D4mf2llw/hqdefault.jpg"
-    },
-    {
-      "title": "Verse If Expressions &amp; Control Flow",
-      "video_id": "ITSJvNyFP7U",
-      "channel_title": "Unreal Engine",
-      "description": "How to make decisions in Verse using if, else if, and else, comparison operators, and conditions that can succeed or fail. #UEFN ...",
-      "published_at": "2026-12-02T15:57:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ITSJvNyFP7U/hqdefault.jpg"
-    },
-    {
-      "title": "Getting Started with Mesh Terrain in UE 5.8 | Epic Games Education Webinar",
-      "video_id": "eD_4nV2sVwM",
-      "channel_title": "Unreal Engine",
-      "description": "Mesh Terrain has arrived in Unreal Engine 5.8. In this recorded Office Hours session, the Epic Games education team opens the ...",
-      "published_at": "2026-11-26T15:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/eD_4nV2sVwM/hqdefault.jpg"
-    },
-    {
-      "title": "Lumen and MegaLights allowed Neon Giant to fill NO LAW with dynamic and even destructible lighting💡",
-      "video_id": "yhSIxBbl3Xk",
-      "channel_title": "Unreal Engine",
-      "description": "We shared out illuminating feature on the game a few weeks ago, that you can still check out here!",
-      "published_at": "2026-11-24T15:00:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yhSIxBbl3Xk/hqdefault.jpg"
-    },
-    {
-      "title": "Unreal Engine&#39;s Nanite helped Neon Giant make NO LAW&#39;s Port Desire dense without clutter",
-      "video_id": "wez4C3KWdCQ",
-      "channel_title": "Unreal Engine",
-      "description": "Learn more about how the developers crafted density with intention and a focus on environmental storytelling in our feature on the ...",
-      "published_at": "2026-11-20T17:00:26Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/wez4C3KWdCQ/hqdefault.jpg"
+      "thumbnail_url": "https://i.ytimg.com/vi/8xf5Cvgs0W0/hqdefault.jpg"
     }
   ]
 }

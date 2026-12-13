@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-06T06:29:15.313928",
+  "fetched_at": "2026-12-13T12:18:58.155265",
   "channel_id": "UCdxzd8LCzByrM0b8ZnYVPiw",
   "channel_title": "Bang & Olufsen",
   "count": 10,
   "videos": [
+    {
+      "title": "Wrapped up in ribbon. And precision-milled aluminum.",
+      "video_id": "0zmzKpts5IU",
+      "channel_title": "Bang & Olufsen",
+      "description": "Beosound A1 3rd Gen #BangOlufsen.",
+      "published_at": "2026-12-11T14:01:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0zmzKpts5IU/hqdefault.jpg"
+    },
+    {
+      "title": "Beosound A1",
+      "video_id": "LhE1rRrcL38",
+      "channel_title": "Bang & Olufsen",
+      "description": "Let the good times roll. With just one tap. #BangOlufsen.",
+      "published_at": "2026-12-09T15:42:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/LhE1rRrcL38/hqdefault.jpg"
+    },
+    {
+      "title": "Only for someone you really, really like.",
+      "video_id": "Wou5TOOa8Cg",
+      "channel_title": "Bang & Olufsen",
+      "description": "Beosound 2 #BangOlufsen.",
+      "published_at": "2026-12-07T14:15:47Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Wou5TOOa8Cg/hqdefault.jpg"
+    },
     {
       "title": "Beosound 2",
       "video_id": "A7nq5XMiR5A",
@@ -59,30 +83,6 @@
       "description": "Delight in the anticipation. Then let the moment live on with Bang & Olufsen. #BangOlufsen.",
       "published_at": "2026-11-22T14:31:14Z",
       "thumbnail_url": "https://i.ytimg.com/vi/iDr9sHSFZYM/hqdefault.jpg"
-    },
-    {
-      "title": "Worth the wait",
-      "video_id": "vbLtlzIAB3g",
-      "channel_title": "Bang & Olufsen",
-      "description": "As the door to one season closes, another one opens. ​ Explore the Bang & Olufsen gift guide: ...",
-      "published_at": "2026-11-03T14:00:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/vbLtlzIAB3g/hqdefault.jpg"
-    },
-    {
-      "title": "Worth the wait",
-      "video_id": "u3TlgpCv8rg",
-      "channel_title": "Bang & Olufsen",
-      "description": "As the door to one season closes, another one opens. ​ #BangOlufsen.",
-      "published_at": "2026-11-03T14:01:01Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/u3TlgpCv8rg/hqdefault.jpg"
-    },
-    {
-      "title": "We see sound differently",
-      "video_id": "ZCaGyS1YQy4",
-      "channel_title": "Bang & Olufsen",
-      "description": "Sculptural. Intentional. Balanced for home. #BangOlufsen.",
-      "published_at": "2026-10-17T13:31:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ZCaGyS1YQy4/hqdefault.jpg"
     }
   ]
 }

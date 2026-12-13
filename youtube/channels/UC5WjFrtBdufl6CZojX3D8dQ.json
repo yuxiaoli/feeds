@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-06T06:28:36.561923",
+  "fetched_at": "2026-12-13T12:18:17.884714",
   "channel_id": "UC5WjFrtBdufl6CZojX3D8dQ",
   "channel_title": "Tesla",
   "count": 10,
   "videos": [
+    {
+      "title": "Cybercab has launched in Miami",
+      "video_id": "ReU-yZ01OZo",
+      "channel_title": "Tesla",
+      "description": "",
+      "published_at": "2026-12-10T18:48:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ReU-yZ01OZo/hqdefault.jpg"
+    },
     {
       "title": "2026 Annual Shareholder Meeting | Tesla",
       "video_id": "HuN0vGI3xok",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-11-12T20:14:06Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ri8_DNt5HY0/hqdefault.jpg"
-    },
-    {
-      "title": "Tesla Argentina Launch",
-      "video_id": "FP25dmOnKb8",
-      "channel_title": "Tesla",
-      "description": "Llegamos a Argentina el 20 de Noviembre — Tesla arrives in Argentina on November 20th.",
-      "published_at": "2026-11-06T22:21:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/FP25dmOnKb8/hqdefault.jpg"
     }
   ]
 }

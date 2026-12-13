@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-12-06T06:28:50.145473",
+  "fetched_at": "2026-12-13T12:18:31.980207",
   "channel_id": "UCJ_2hNMxOzNjviJBiLWHMqg",
   "channel_title": "DamiLee",
   "count": 10,
   "videos": [
+    {
+      "title": "The Winning Spaceship Design Starts in Antarctica",
+      "video_id": "l65lKlgG7-Q",
+      "channel_title": "DamiLee",
+      "description": "Chrysalis won Project Hyperion, a competition to design a ship for people who'll be born, live and die on the way to another star.",
+      "published_at": "2026-12-12T15:00:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/l65lKlgG7-Q/hqdefault.jpg"
+    },
+    {
+      "title": "Why Chongqing Put a Train Station Inside an Apartment Building",
+      "video_id": "FluuHGXRcSM",
+      "channel_title": "DamiLee",
+      "description": "When I got to the Yuzhong District in Chongqing, there was a crowd waiting to film a train going through a building. Honestly ...",
+      "published_at": "2026-12-07T15:00:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/FluuHGXRcSM/hqdefault.jpg"
+    },
     {
       "title": "What Chongqing&#39;s Most Photographed Street Really Looks Like",
       "video_id": "vp5YbzZvdMg",
@@ -67,22 +83,6 @@
       "description": "Ready to bring your idea to launch with Framer's AI Design agent? Use code DAMI2 for 30% off an annual pro plan.",
       "published_at": "2026-11-05T15:30:28Z",
       "thumbnail_url": "https://i.ytimg.com/vi/fyYo1jxj5Io/hqdefault.jpg"
-    },
-    {
-      "title": "Hong Kong’s Rainbow Estate is Coming Down",
-      "video_id": "3-YzceiIP3o",
-      "channel_title": "DamiLee",
-      "description": "I'd seen Choi Hung Estate all over Instagram, so I expected it to feel cramped. It's about 7400 flats, after all. But it doesn't.",
-      "published_at": "2026-11-02T15:00:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3-YzceiIP3o/hqdefault.jpg"
-    },
-    {
-      "title": "Happy halloween everyone ☠️👻☠️",
-      "video_id": "XFncrDhMDic",
-      "channel_title": "DamiLee",
-      "description": "",
-      "published_at": "2026-10-31T21:24:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/XFncrDhMDic/hqdefault.jpg"
     }
   ]
 }

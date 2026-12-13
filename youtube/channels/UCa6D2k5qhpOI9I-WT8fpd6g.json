@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-06T06:29:10.313669",
+  "fetched_at": "2026-12-13T12:18:53.083125",
   "channel_id": "UCa6D2k5qhpOI9I-WT8fpd6g",
   "channel_title": "技术爬爬虾  TechShrimp",
   "count": 10,
   "videos": [
+    {
+      "title": "从零开始用AI开发原生手机APP，安卓+iOS完整教程 #AI #手机APP #人工智能 #科技 #计算机",
+      "video_id": "ffU5nCQOhg0",
+      "channel_title": "技术爬爬虾  TechShrimp",
+      "description": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》",
+      "published_at": "2026-12-08T07:51:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ffU5nCQOhg0/hqdefault.jpg"
+    },
     {
       "title": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？#AI #Agent #Claude #Antropic #编程 #科技 #计算机",
       "video_id": "VYod5Q7c2k8",
@@ -75,14 +83,6 @@
       "description": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 00:00 引言00:58 基础使用02:37 技术原理05:26 进阶实战ego lite ...",
       "published_at": "2026-07-21T07:16:56Z",
       "thumbnail_url": "https://i.ytimg.com/vi/wBN2BniLoHM/hqdefault.jpg"
-    },
-    {
-      "title": "Windows跑AI Agent，WSL才是终极答案，别羡慕Mac了，  WSL保姆级全攻略，海量实战教程，一期视频精通",
-      "video_id": "gE2Ju2qoGbU",
-      "channel_title": "技术爬爬虾  TechShrimp",
-      "description": "会员频道有自制课程《小白玩转Git/Github，全功能精讲》 #ai #科技#计算机#编程#教程#windows #macos #linux 00:00 引言01:33 ...",
-      "published_at": "2026-07-13T12:18:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/gE2Ju2qoGbU/hqdefault.jpg"
     }
   ]
 }

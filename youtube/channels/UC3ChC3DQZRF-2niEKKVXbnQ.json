@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-06T06:28:33.634430",
+  "fetched_at": "2026-12-13T12:18:14.932288",
   "channel_id": "UC3ChC3DQZRF-2niEKKVXbnQ",
   "channel_title": "Karminski-牙医",
   "count": 10,
   "videos": [
+    {
+      "title": "MiniMax 打了个翻身仗? Minimax-M4 全方位实测!",
+      "video_id": "nvWL_GC9_34",
+      "channel_title": "Karminski-牙医",
+      "description": "给大家带来MiniMax-M4 全方位实测! 本期用MiniMax-M4 结合OpenStreetMap 数据给大家搓了一整座塞满299 万间店铺的城市, 并且 ...",
+      "published_at": "2026-12-09T07:08:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/nvWL_GC9_34/hqdefault.jpg"
+    },
     {
       "title": "Qwen4-Max 全方位实测! 甚至还有嵌入式开发!",
       "video_id": "N1-GvSmczdg",
@@ -75,14 +83,6 @@
       "description": "给大家带来DeepSeek-V4-Pro-0813 实测! 本期视频我们只验证4件事: deepseek-v4-pro-0813 拉了吗? v4-pro 推理强度max 甚至 ...",
       "published_at": "2026-08-16T05:14:18Z",
       "thumbnail_url": "https://i.ytimg.com/vi/uy4FVwpR2bU/hqdefault.jpg"
-    },
-    {
-      "title": "我让 Qwen3.8-Max 玩游戏, 结果发现了善良的数学意义!",
-      "video_id": "Lz-k4Tn0t1E",
-      "channel_title": "Karminski-牙医",
-      "description": "给大家带来Qwen3.8-Max 实测! 本次测试仍然包含了全面的前端one-shot, 后端AgenticCoding, 模型Agent 能力测试! 直接说结论 ...",
-      "published_at": "2026-08-06T06:49:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Lz-k4Tn0t1E/hqdefault.jpg"
     }
   ]
 }

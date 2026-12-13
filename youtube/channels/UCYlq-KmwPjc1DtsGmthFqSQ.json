@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-06T06:29:08.973356",
+  "fetched_at": "2026-12-13T12:18:51.663408",
   "channel_id": "UCYlq-KmwPjc1DtsGmthFqSQ",
   "channel_title": "Figure",
   "count": 10,
   "videos": [
+    {
+      "title": "Figure at F1 Las Vegas Grand Prix",
+      "video_id": "cToEvq_QF-E",
+      "channel_title": "Figure",
+      "description": "Figure at @f1lasvegasgrandprix with @T-Mobile.",
+      "published_at": "2026-12-09T16:45:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/cToEvq_QF-E/hqdefault.jpg"
+    },
     {
       "title": "Figure 03 at @f1lasvegasgrandprix",
       "video_id": "obTwPyY4Y24",
@@ -75,14 +83,6 @@
       "description": "Replay of the F.03 Livestream that started May 13, 2026 at 10AM PT.",
       "published_at": "2026-05-23T14:57:07Z",
       "thumbnail_url": "https://i.ytimg.com/vi/JeeJJ42TKQU/hqdefault.jpg"
-    },
-    {
-      "title": "F.03 Livestream: Day 8 (Hour 180-192)",
-      "video_id": "t3laRgQacFo",
-      "channel_title": "Figure",
-      "description": "Replay of the F.03 Livestream that started May 13, 2026 at 10AM PT.",
-      "published_at": "2026-05-23T14:56:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/t3laRgQacFo/hqdefault.jpg"
     }
   ]
 }

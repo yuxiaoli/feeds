@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-12-06T06:29:07.639595",
+  "fetched_at": "2026-12-13T12:18:50.245441",
   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
   "channel_title": "OpenAI",
   "count": 10,
   "videos": [
     {
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "video_id": "v_8JKG3rwQc",
+      "title": "GPT-6.3 Astra at work",
+      "video_id": "jgPRijtENYI",
       "channel_title": "OpenAI",
-      "description": "It's not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how ...",
-      "published_at": "2026-12-04T22:31:42Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/v_8JKG3rwQc/hqdefault.jpg"
+      "description": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive ...",
+      "published_at": "2026-12-11T22:21:53Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg"
     },
     {
-      "title": "Getting started with dots",
-      "video_id": "HyOg_PdrvGg",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "video_id": "w8gtRpm40QA",
       "channel_title": "OpenAI",
-      "description": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in ...",
-      "published_at": "2026-12-04T18:00:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/HyOg_PdrvGg/hqdefault.jpg"
+      "description": "I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing ...",
+      "published_at": "2026-12-11T21:26:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg"
     },
     {
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "video_id": "82q_tzFR-BI",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "video_id": "DGDYHz6j2-8",
       "channel_title": "OpenAI",
-      "description": "It's not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how ...",
-      "published_at": "2026-12-04T16:00:37Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/82q_tzFR-BI/hqdefault.jpg"
+      "description": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the ...",
+      "published_at": "2026-12-11T21:07:55Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg"
     },
     {
-      "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
-      "video_id": "tivikEpFTIY",
+      "title": "GPT-6.3 Astra made this entire video",
+      "video_id": "i-dwTuumiPA",
       "channel_title": "OpenAI",
-      "description": "In this series, we share a few tips for building with ChatGPT Sites. You don't have to be a developer to get started. In this first ...",
-      "published_at": "2026-12-04T07:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/tivikEpFTIY/hqdefault.jpg"
+      "description": "GPT-6.3 Astra is all you need. It made this entire video. It's a faster, better collaborator on the rest of your project, and advances ...",
+      "published_at": "2026-12-11T19:26:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg"
     },
     {
-      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
-      "video_id": "la8wDFOcAbM",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "video_id": "0WppbTW8nb4",
       "channel_title": "OpenAI",
-      "description": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We'll use a meal planner ...",
-      "published_at": "2026-12-04T07:00:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/la8wDFOcAbM/hqdefault.jpg"
+      "description": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit ...",
+      "published_at": "2026-12-11T19:22:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg"
     },
     {
-      "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
-      "video_id": "7WAElql7uJM",
+      "title": "Introducing GPT-6.3 Astra",
+      "video_id": "DqJv5m-Tr6s",
       "channel_title": "OpenAI",
-      "description": "So far, we've used AI to build a Site. What if you want to use AI in the Site itself? We use a party photo booth as an example: you ...",
-      "published_at": "2026-12-04T07:00:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/7WAElql7uJM/hqdefault.jpg"
+      "description": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across ...",
+      "published_at": "2026-12-11T18:59:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg"
     },
     {
-      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-      "video_id": "Y0TCFh57s2A",
+      "title": "Breaking world records with ChatGPT",
+      "video_id": "bh7FcWQdr7A",
       "channel_title": "OpenAI",
-      "description": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, ...",
-      "published_at": "2026-12-04T07:00:26Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Y0TCFh57s2A/hqdefault.jpg"
+      "description": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to ...",
+      "published_at": "2026-12-11T15:14:45Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg"
     },
     {
-      "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
-      "video_id": "rjs6HzIq_xc",
+      "title": "You &amp; Dot",
+      "video_id": "yMjaeaVdmm8",
       "channel_title": "OpenAI",
-      "description": "You can call your dot to make changes to a Site while you're on the go. We try it with a Site for booking courts and ask to see how ...",
-      "published_at": "2026-12-04T07:00:12Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/rjs6HzIq_xc/hqdefault.jpg"
+      "description": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ...",
+      "published_at": "2026-12-10T19:07:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg"
     },
     {
-      "title": "A peek inside the Innovation Lab | OpenAI at AWS re:Invent",
-      "video_id": "Rfe_6ItDEiI",
+      "title": "Getting started with ChatGPT Space",
+      "video_id": "2JThQ9PPw7s",
       "channel_title": "OpenAI",
-      "description": "A little learning, a lot of building. https://openai.com/events/aws-reinvent/",
-      "published_at": "2026-12-04T03:46:51Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Rfe_6ItDEiI/hqdefault.jpg"
+      "description": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and ...",
+      "published_at": "2026-12-10T17:00:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2JThQ9PPw7s/hqdefault.jpg"
     },
     {
-      "title": "Evolution of voice agents",
-      "video_id": "iuVLXY4x9ic",
+      "title": "Build decision workflows with Decisions API",
+      "video_id": "8Goad9DKtM0",
       "channel_title": "OpenAI",
-      "description": "In this lesson, we'll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live.",
-      "published_at": "2026-12-04T02:50:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/iuVLXY4x9ic/hqdefault.jpg"
+      "description": "OpenAI's Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding.",
+      "published_at": "2026-12-09T21:33:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg"
     }
   ]
 }

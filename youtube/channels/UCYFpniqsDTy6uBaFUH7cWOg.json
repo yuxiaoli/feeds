@@ -1,9 +1,41 @@
 {
-  "fetched_at": "2026-12-06T06:29:08.323372",
+  "fetched_at": "2026-12-13T12:18:50.982217",
   "channel_id": "UCYFpniqsDTy6uBaFUH7cWOg",
   "channel_title": "NS Production",
   "count": 10,
   "videos": [
+    {
+      "title": "Huysn er",
+      "video_id": "cQLxrVz66wY",
+      "channel_title": "NS Production",
+      "description": "",
+      "published_at": "2026-12-09T21:38:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/cQLxrVz66wY/hqdefault.jpg"
+    },
+    {
+      "title": "#shortvideo",
+      "video_id": "1eLoFBqAJbw",
+      "channel_title": "NS Production",
+      "description": "",
+      "published_at": "2026-12-09T17:25:40Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/1eLoFBqAJbw/hqdefault.jpg"
+    },
+    {
+      "title": "#shortvideo",
+      "video_id": "cgrIZjpr7HM",
+      "channel_title": "NS Production",
+      "description": "",
+      "published_at": "2026-12-07T18:12:46Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/cgrIZjpr7HM/hqdefault.jpg"
+    },
+    {
+      "title": "#shortvideo",
+      "video_id": "EqCXeYikAU4",
+      "channel_title": "NS Production",
+      "description": "",
+      "published_at": "2026-12-07T11:26:51Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/EqCXeYikAU4/hqdefault.jpg"
+    },
     {
       "title": "Հույսն էր/Huysn er 2026",
       "video_id": "K9pbs9UH7L8",
@@ -51,38 +83,6 @@
       "description": "",
       "published_at": "2026-08-29T18:09:07Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Xp_osHjLiRQ/hqdefault.jpg"
-    },
-    {
-      "title": "Το όνειρό μου",
-      "video_id": "9DRq1bRhJ00",
-      "channel_title": "NS Production",
-      "description": "LALI Το όνειρό μου LALI - Мой сон Греческая версия.",
-      "published_at": "2026-08-22T17:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/9DRq1bRhJ00/hqdefault.jpg"
-    },
-    {
-      "title": "#shortvideo",
-      "video_id": "6B7qNTYhMaE",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-07-28T09:23:22Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/6B7qNTYhMaE/hqdefault.jpg"
-    },
-    {
-      "title": "#shortvideo",
-      "video_id": "2Gcq6yRkBxI",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-07-11T15:49:47Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2Gcq6yRkBxI/hqdefault.jpg"
-    },
-    {
-      "title": "#shortvideo",
-      "video_id": "yARHYiIX89Y",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-07-09T20:58:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yARHYiIX89Y/hqdefault.jpg"
     }
   ]
 }

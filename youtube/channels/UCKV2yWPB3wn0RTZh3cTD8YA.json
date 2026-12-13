@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-06T06:28:53.685034",
+  "fetched_at": "2026-12-13T12:18:35.705652",
   "channel_id": "UCKV2yWPB3wn0RTZh3cTD8YA",
   "channel_title": "硅谷101",
   "count": 10,
   "videos": [
+    {
+      "title": "“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？",
+      "video_id": "CzFFCSy1aro",
+      "channel_title": "硅谷101",
+      "description": "企业级AI，才刚刚开始。这一期，我们走进淘宝，看看这家电商巨头如何在拥抱AI战略之际，主动“让人退后一步”、接受AI进化。",
+      "published_at": "2026-12-09T00:30:00Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/CzFFCSy1aro/hqdefault.jpg"
+    },
+    {
+      "title": "硅谷101对话亚马逊CTO：亚马逊的管理哲学，“两个披萨”与贝佐斯的“不变”",
+      "video_id": "ZMnKME07KTI",
+      "channel_title": "硅谷101",
+      "description": "当一家科技公司不断扩大自己的业务和组织规模，如何让团队依然保持快速行动、快速创新的能力？ 在与硅谷101的独家对话中， ...",
+      "published_at": "2026-12-07T03:14:30Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ZMnKME07KTI/hqdefault.jpg"
+    },
+    {
+      "title": "硅谷101对话亚马逊CTO：“无所事事”的自由",
+      "video_id": "2v--o3LySRs",
+      "channel_title": "硅谷101",
+      "description": "如果公交车还有两分钟才到，你会掏出手机，还是抬头看看天空，享受片刻的无聊？ 过去几年，亚马逊CTO、“云计算教父”Werner ...",
+      "published_at": "2026-12-06T15:00:23Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2v--o3LySRs/hqdefault.jpg"
+    },
     {
       "title": "硅谷101对话亚马逊CTO：“AI恐惧是糟糕的决策者”",
       "video_id": "0dbO-pDByyk",
@@ -59,30 +83,6 @@
       "description": "个人智能体，究竟是一门好生意吗？ 几周前，马斯克坦言，Grok Bot的运行成本相对于收入而言，已经高得难以持续。一边是快速 ...",
       "published_at": "2026-11-28T16:00:21Z",
       "thumbnail_url": "https://i.ytimg.com/vi/1Ogy04Rv7Wg/hqdefault.jpg"
-    },
-    {
-      "title": "黄仁勋的“光”：详解AI算力背后的光通信产业链、英伟达赌注与技术博弈",
-      "video_id": "TYo20zW3MCo",
-      "channel_title": "硅谷101",
-      "description": "黄仁勋从辞职到回归，只用了11天。在这11天里，整个AI产业链经历了一场过山车式的震荡，其中就包括黄仁勋过去一年投入数十亿 ...",
-      "published_at": "2026-11-25T16:00:38Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/TYo20zW3MCo/hqdefault.jpg"
-    },
-    {
-      "title": "Anthropic上市之际，深聊AI末日论、失控风险与中美合作｜对话《造神之后》作家Robert Wright【101视频播客】",
-      "video_id": "EKJJyVzS340",
-      "channel_title": "硅谷101",
-      "description": "11月19日，Anthropic在纳斯达克上市。三年前，公司CEO Dario Amodei和“AI教父”Geoffrey Hinton在一份只有一句话的声明上签了 ...",
-      "published_at": "2026-11-23T02:47:59Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/EKJJyVzS340/hqdefault.jpg"
-    },
-    {
-      "title": "Anthropic崛起史：最强AI背后的矛与盾，布道者与伪君子",
-      "video_id": "sYdN4b14rHU",
-      "channel_title": "硅谷101",
-      "description": "五年时间，冲击万亿美元估值。Anthropic的增长，几乎可以用一条陡峭到难以置信的曲线来形容。在这场商业奇迹背后，是一个充满 ...",
-      "published_at": "2026-11-19T06:38:42Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/sYdN4b14rHU/hqdefault.jpg"
     }
   ]
 }

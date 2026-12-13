@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-12-06T06:28:57.828992",
+  "fetched_at": "2026-12-13T12:18:40.027101",
   "channel_id": "UCMpdDePtwZ6Zr3-IewEOQUg",
   "channel_title": "科學漫聊",
   "count": 10,
   "videos": [
+    {
+      "title": "磁到底是什麼？從一塊磁鐵到宇宙最底層的物理規則｜磁場｜電磁場｜狹義相對論｜愛因斯坦｜量子力學｜電子自旋",
+      "video_id": "5kV-yaVl0Bg",
+      "channel_title": "科學漫聊",
+      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
+      "published_at": "2026-12-13T07:39:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/5kV-yaVl0Bg/hqdefault.jpg"
+    },
+    {
+      "title": "刨根问底：磁和磁场，到底是什么？【下集】",
+      "video_id": "Wzb7Ld4an1g",
+      "channel_title": "科學漫聊",
+      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
+      "published_at": "2026-12-10T16:45:46Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Wzb7Ld4an1g/hqdefault.jpg"
+    },
     {
       "title": "刨根问底：磁和磁场，到底是什么？【上集】",
       "video_id": "MrbefTXX0eE",
@@ -67,22 +83,6 @@
       "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
       "published_at": "2026-08-25T12:30:07Z",
       "thumbnail_url": "https://i.ytimg.com/vi/hL97kXHiMnM/hqdefault.jpg"
-    },
-    {
-      "title": "遞歸：回到過去的代價",
-      "video_id": "xTMhqIDGnxw",
-      "channel_title": "科學漫聊",
-      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
-      "published_at": "2026-08-24T13:54:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xTMhqIDGnxw/hqdefault.jpg"
-    },
-    {
-      "title": "《遞歸》上篇：被抹去的人生｜Recursion｜燒腦科幻故事",
-      "video_id": "TnNcRHcTtu8",
-      "channel_title": "科學漫聊",
-      "description": "加入頻道會員，第一時間觀看新內容，並享受會員專屬無廣告版影片。你的支持將直接幫助我持續創作！ 立即 ...",
-      "published_at": "2026-08-19T09:17:49Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/TnNcRHcTtu8/hqdefault.jpg"
     }
   ]
 }

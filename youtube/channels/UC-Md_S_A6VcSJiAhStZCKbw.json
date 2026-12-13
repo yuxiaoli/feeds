@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-06T06:28:28.002870",
+  "fetched_at": "2026-12-13T12:18:09.186684",
   "channel_id": "UC-Md_S_A6VcSJiAhStZCKbw",
   "channel_title": "Jordi Koalitic",
   "count": 10,
   "videos": [
+    {
+      "title": "200MP is insane 👀 shot w @xiaomi  #Xiaomi18ProMax",
+      "video_id": "KMjJhIGZrmA",
+      "channel_title": "Jordi Koalitic",
+      "description": "",
+      "published_at": "2026-12-08T14:09:08Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/KMjJhIGZrmA/hqdefault.jpg"
+    },
     {
       "title": "Paris, shot only on a phone 📱 with @xiaomi #Xiaomi18ProMax",
       "video_id": "He3H3tsAgI0",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-10-10T12:30:35Z",
       "thumbnail_url": "https://i.ytimg.com/vi/6ggBmtL8_eQ/hqdefault.jpg"
-    },
-    {
-      "title": "Guess the Anime 👀 @Adorama  Filmed with the Nikon Z5II available at the @adorama online store.",
-      "video_id": "DX1hW2ygs1Q",
-      "channel_title": "Jordi Koalitic",
-      "description": "Guess the Anime @adorama Filmed with the Nikon Z5II and a 24-70mm lens, both available at the @adorama online store.",
-      "published_at": "2026-10-08T12:17:08Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/DX1hW2ygs1Q/hqdefault.jpg"
     }
   ]
 }

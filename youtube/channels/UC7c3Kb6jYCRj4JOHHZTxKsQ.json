@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-12-06T06:28:38.068924",
+  "fetched_at": "2026-12-13T12:18:19.408992",
   "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
   "channel_title": "GitHub",
   "count": 10,
   "videos": [
     {
-      "title": "Open Source Friday Special: How GitHub secures open source",
-      "video_id": "2Y1eC1Tzp8I",
+      "title": "Work with Word, Excel, and PowerPoint files in the GitHub Copilot app",
+      "video_id": "_sif5l3ucNo",
       "channel_title": "GitHub",
-      "description": "This week's Open Source Friday is a special edition: a replay of a GitHub Universe 2026 main stage session. Bas Alberts and ...",
-      "published_at": "2026-12-05T06:40:50Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2Y1eC1Tzp8I/hqdefault.jpg"
+      "description": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub ...",
+      "published_at": "2026-12-12T15:00:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/_sif5l3ucNo/hqdefault.jpg"
     },
     {
-      "title": "The full-circle moment that validated OpenClaw",
-      "video_id": "YAaX76ZXLSc",
+      "title": "Teaching AI models &quot;taste&quot;: Ahmad Awais on The GitHub Podcast",
+      "video_id": "Rrnenw5Vd7U",
       "channel_title": "GitHub",
-      "description": "What happens when you ask an OpenClaw agent to write its own interview question? In this short, OpenClaw Microsoft Teams ...",
-      "published_at": "2026-12-04T14:00:19Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/YAaX76ZXLSc/hqdefault.jpg"
+      "description": "When models write most of the code, how do you teach open-weight models like DeepSeek to avoid silly mistakes and match ...",
+      "published_at": "2026-12-12T15:00:29Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Rrnenw5Vd7U/hqdefault.jpg"
     },
     {
-      "title": "How a WhatsApp hack turned into OpenClaw",
-      "video_id": "cVUturqW9-A",
+      "title": "Replay: Open Source Friday: Securing JavaScript Projects with CVE Lite CLI",
+      "video_id": "-YDzuOhI9BA",
       "channel_title": "GitHub",
-      "description": "What happens when you send a voice message to an AI bot that has zero audio support built in? OpenClaw creator Peter ...",
-      "published_at": "2026-12-02T15:04:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/cVUturqW9-A/hqdefault.jpg"
+      "description": "CVE Lite CLI is a fast, local dependency vulnerability scanner for JavaScript and TypeScript projects. It supports npm, pnpm, Yarn, ...",
+      "published_at": "2026-12-12T07:27:06Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/-YDzuOhI9BA/hqdefault.jpg"
     },
     {
-      "title": "Why coding is like cooking: the case for &quot;farm-to-table code&quot;",
-      "video_id": "JKwhU4_NPDk",
+      "title": "GitHub November changelog: agentic workflows, Copilot dreaming, and 8 new connectors",
+      "video_id": "n_lIZzlizuo",
       "channel_title": "GitHub",
-      "description": "What if we thought about software the same way we think about food? In this clip from The GitHub Podcast, computational artist ...",
-      "published_at": "2026-12-01T17:00:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/JKwhU4_NPDk/hqdefault.jpg"
+      "description": "Welcome to the November GitHub changelog, where we unpack how teams are moving from manual toil to configurable ...",
+      "published_at": "2026-12-11T18:50:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/n_lIZzlizuo/hqdefault.jpg"
     },
     {
-      "title": "&quot;AI code has a smell to it&quot;: Char Stiles on LLMs and creative coding",
-      "video_id": "gOMIygEIXOw",
+      "title": "Open Source Friday: Humans are the moat with Ahmad Awais (Command Code)",
+      "video_id": "ojtZmg5ewRI",
       "channel_title": "GitHub",
-      "description": "Why does computational artist Char Stiles keep AI away from the code behind her live music and visuals? In this clip from The ...",
-      "published_at": "2026-11-30T15:24:59Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/gOMIygEIXOw/hqdefault.jpg"
+      "description": "This week's Open Source Friday brings you a special conversation recorded live at GitHub Universe 2026. Andrea Griffiths sits ...",
+      "published_at": "2026-12-11T16:00:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ojtZmg5ewRI/hqdefault.jpg"
     },
     {
-      "title": "Security in 60 Seconds: AI and Your Dependencies",
-      "video_id": "3shsewMwDV0",
+      "title": "Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais",
+      "video_id": "MhUmAKLfpRg",
       "channel_title": "GitHub",
-      "description": "AI helps you build fast, but it doesn't just write code. It also picks packages, and every package joins your supply chain. In this ...",
-      "published_at": "2026-11-28T13:00:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3shsewMwDV0/hqdefault.jpg"
+      "description": "What does it actually cost to run AI coding agents at trillion-token scale? In this clip from The GitHub Podcast, Command Code ...",
+      "published_at": "2026-12-10T15:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/MhUmAKLfpRg/hqdefault.jpg"
     },
     {
-      "title": "Open Source Friday: OpenClaw with Hannes Rudolph",
-      "video_id": "I6ceGEW5Gu0",
+      "title": "Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast",
+      "video_id": "9f_yhjTTfQg",
       "channel_title": "GitHub",
-      "description": "Hannes joins us to talk about OpenClaw, a local, open-source AI assistant. Come bring your questions on AI assistants, managing ...",
-      "published_at": "2026-11-28T07:13:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I6ceGEW5Gu0/hqdefault.jpg"
+      "description": "Live from GitHub Universe 2026, Andrea Griffiths sits down with Ahmad Awais, founder and CEO of Command Code. Ahmad ...",
+      "published_at": "2026-12-09T15:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/9f_yhjTTfQg/hqdefault.jpg"
     },
     {
-      "title": "OpenClaw&#39;s founder: success means no finish line",
-      "video_id": "2cSjxPA8Gt4",
+      "title": "OpenClaw&#39;s founder on pressing &#39;Merge&#39; for Microsoft Teams",
+      "video_id": "xnNYtjq35gI",
       "channel_title": "GitHub",
-      "description": "What does real success look like for an open-source AI project? In this short, OpenClaw's founder shares why seeing pioneered ...",
-      "published_at": "2026-11-27T15:00:12Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2cSjxPA8Gt4/hqdefault.jpg"
+      "description": "When OpenClaw (then known as Clawdbot) started blowing up in mid-January, setting up its Microsoft Teams plugin took 17 ...",
+      "published_at": "2026-12-08T17:30:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/xnNYtjq35gI/hqdefault.jpg"
     },
     {
-      "title": "Can a conference badge work as a digital camera?",
-      "video_id": "HArKrvHvO_s",
+      "title": "The companies that show up for OpenClaw",
+      "video_id": "SWszQRAPjgo",
       "channel_title": "GitHub",
-      "description": "Can you turn a conference lanyard into a working digital camera? Using a DIY ESP32 microcontroller and mini camera module ...",
-      "published_at": "2026-11-26T17:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/HArKrvHvO_s/hqdefault.jpg"
+      "description": "When an open-source project grows fast, overwhelming security reports can bury its maintainers. In this short, OpenClaw founder ...",
+      "published_at": "2026-12-07T18:13:57Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/SWszQRAPjgo/hqdefault.jpg"
     },
     {
-      "title": "Is AI creating a cybersecurity crisis or giving defenders the edge?",
-      "video_id": "wfc5iETZFnQ",
+      "title": "The habit that gets your PR merged at OpenClaw",
+      "video_id": "rAeUoja09uU",
       "channel_title": "GitHub",
-      "description": "More code. More vulnerabilities. Faster exploits. Is AI creating a cybersecurity crisis, or giving defenders the advantage? At GitHub ...",
-      "published_at": "2026-11-26T14:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/wfc5iETZFnQ/hqdefault.jpg"
+      "description": "Throwing an unverified pull request over the fence and disappearing rarely works in open source. In this short, OpenClaw's ...",
+      "published_at": "2026-12-06T14:00:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rAeUoja09uU/hqdefault.jpg"
     }
   ]
 }

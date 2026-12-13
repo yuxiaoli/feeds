@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-06T06:29:25.955224",
+  "fetched_at": "2026-12-13T12:19:08.895845",
   "channel_id": "UCsQdi6X-12eUKBBBze46STA",
   "channel_title": "Glucose Revolution",
   "count": 10,
   "videos": [
+    {
+      "title": "How Bad Sleep Affects Your Glucose",
+      "video_id": "BbjIKDODAkM",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-10T18:12:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/BbjIKDODAkM/hqdefault.jpg"
+    },
+    {
+      "title": "Not All Calories Are Equal",
+      "video_id": "9QF8ScS3Y3s",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-08T16:47:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/9QF8ScS3Y3s/hqdefault.jpg"
+    },
+    {
+      "title": "Fixing Paul McCartney&#39;s Breakfast",
+      "video_id": "XsaFr0ghrEQ",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-06T19:02:40Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/XsaFr0ghrEQ/hqdefault.jpg"
+    },
     {
       "title": "When Should You Drink Coffee?",
       "video_id": "pLZBfIke4Ak",
@@ -59,30 +83,6 @@
       "description": "",
       "published_at": "2026-11-17T17:58:18Z",
       "thumbnail_url": "https://i.ytimg.com/vi/WOhh54Jp334/hqdefault.jpg"
-    },
-    {
-      "title": "My Postpartum Tips",
-      "video_id": "_GeRlnCd4Hk",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-15T15:44:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/_GeRlnCd4Hk/hqdefault.jpg"
-    },
-    {
-      "title": "Stop Judging Food by Calories",
-      "video_id": "ct3PtB6IXmE",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-11T17:41:25Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ct3PtB6IXmE/hqdefault.jpg"
-    },
-    {
-      "title": "Don’t Sit Down After Eating",
-      "video_id": "mla6i5NzLPA",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-09T13:32:59Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/mla6i5NzLPA/hqdefault.jpg"
     }
   ]
 }

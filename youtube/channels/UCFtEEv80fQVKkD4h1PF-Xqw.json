@@ -1,9 +1,41 @@
 {
-  "fetched_at": "2026-12-06T06:28:47.354095",
+  "fetched_at": "2026-12-13T12:18:28.971138",
   "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
   "channel_title": "Microsoft",
   "count": 10,
   "videos": [
+    {
+      "title": "Why AI safety needs to happen now | Microsoft Vice Chair and President Brad Smith",
+      "video_id": "6sewricHfnE",
+      "channel_title": "Microsoft",
+      "description": "At Microsoft's AI Safety Can't Wait event in Washington, D.C., on December 8, 2026, Microsoft Vice Chair and President Brad ...",
+      "published_at": "2026-12-11T23:29:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/6sewricHfnE/hqdefault.jpg"
+    },
+    {
+      "title": "Expert panel on preventing AI misuse | AI Safety Can&#39;t Wait",
+      "video_id": "BFF6z6n0skU",
+      "channel_title": "Microsoft",
+      "description": "After Brad Smith's remarks at Microsoft's AI Safety Can't Wait event in Washington, D.C., Semafor's Ashley Gold moderated a ...",
+      "published_at": "2026-12-11T23:29:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/BFF6z6n0skU/hqdefault.jpg"
+    },
+    {
+      "title": "How AI is helping more people experience Swan Lake",
+      "video_id": "hIdVlOdnvuE",
+      "channel_title": "Microsoft",
+      "description": "Behind the scenes at the Dutch National Opera & Ballet: using AI and inclusive design to make world‑class performance more ...",
+      "published_at": "2026-12-10T14:02:54Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/hIdVlOdnvuE/hqdefault.jpg"
+    },
+    {
+      "title": "What makes a @premierleague legend?",
+      "video_id": "Jq9D97LSjQg",
+      "channel_title": "Microsoft",
+      "description": "Tom Greenwood has loved football since he was a kid, and today, as Commercial Director at the Premier League, he helps honor ...",
+      "published_at": "2026-12-07T17:05:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Jq9D97LSjQg/hqdefault.jpg"
+    },
     {
       "title": "Steven Gerrard on choosing Hall of Fame legends",
       "video_id": "QJq0GJ9Gmmw",
@@ -29,14 +61,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/S-qFGEr6Z7o/hqdefault.jpg"
     },
     {
-      "title": "What does it take to build a datacenter for 200,000 GPUs? | Microsoft Azure and NVIDIA | Catalyst E6",
-      "video_id": "R6NGpXDSfIQ",
-      "channel_title": "Microsoft",
-      "description": "What does it take to build the infrastructure behind AI? A bold approach to datacenter design, and two industry leaders pushing ...",
-      "published_at": "2026-12-01T17:00:49Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/R6NGpXDSfIQ/hqdefault.jpg"
-    },
-    {
       "title": "Copilot goes multiplayer: Autopilot and Workspaces #msignite",
       "video_id": "QJ0AfOosQQU",
       "channel_title": "Microsoft",
@@ -59,30 +83,6 @@
       "description": "At Microsoft Ignite 2026, Satya Nadella discussed building the frontier ecosystem and turning fast-growing AI capability into real ...",
       "published_at": "2026-11-18T03:03:23Z",
       "thumbnail_url": "https://i.ytimg.com/vi/8Wtr78o1wnI/hqdefault.jpg"
-    },
-    {
-      "title": "Microsoft Ignite: Opening Keynote 2026",
-      "video_id": "ZR4v1c4CClc",
-      "channel_title": "Microsoft",
-      "description": "Catch Microsoft Chairman and CEO Satya Nadella live from Microsoft Ignite 2026 as he shares the latest innovations and a look at ...",
-      "published_at": "2026-11-17T20:38:29Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ZR4v1c4CClc/hqdefault.jpg"
-    },
-    {
-      "title": "Introducing Copilot Workspaces | Microsoft Ignite 2026",
-      "video_id": "Jwp2aZDSVss",
-      "channel_title": "Microsoft",
-      "description": "Copilot is now multiplayer. From shared projects in Copilot Workspaces to working alongside your Autopilot in Microsoft Teams, ...",
-      "published_at": "2026-11-17T18:18:58Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Jwp2aZDSVss/hqdefault.jpg"
-    },
-    {
-      "title": "Majorana 2 Explained: The road to 1000x improvement",
-      "video_id": "ytfzbmLCTas",
-      "channel_title": "Microsoft",
-      "description": "Hear from the Microsoft team behind Majorana 2, Microsoft's next-generation topological quantum processor, featuring a new ...",
-      "published_at": "2026-11-16T19:27:54Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ytfzbmLCTas/hqdefault.jpg"
     }
   ]
 }
