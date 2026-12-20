@@ -1,64 +1,56 @@
 {
-  "fetched_at": "2026-12-13T12:18:36.442578",
+  "fetched_at": "2026-12-20T04:07:02.821000",
   "channel_id": "UCKWaEZ-_VweaEx1j62do_vQ",
   "channel_title": "IBM Technology",
   "count": 10,
   "videos": [
     {
-      "title": "What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask",
-      "video_id": "8CGOcXDFyls",
+      "title": "Setting AI Ground Rules",
+      "video_id": "Ky6YeISP5KY",
       "channel_title": "IBM Technology",
-      "description": "Learn more about AI Alignment here → https://ibm.biz/~JGXiYhY5o What if AI does exactly what you ask, but gets it wrong?",
-      "published_at": "2026-12-13T12:00:04Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8CGOcXDFyls/hqdefault.jpg"
+      "description": "AI models are simultaneously toddlers and PhDs—your job is to give them enough context to behave like experts. Discover how ...",
+      "published_at": "2026-12-18T17:00:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Ky6YeISP5KY/hqdefault.jpg"
     },
     {
-      "title": "The problem with pausing AI development. Plus, who owns your AI&#39;s memory?",
-      "video_id": "_Vqvqbg3s9o",
+      "title": "OpenAI&#39;s Skydive can run your Mac. Should you let it?",
+      "video_id": "yvkDQRxMd84",
       "channel_title": "IBM Technology",
-      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~8QgfmO94f What would it take to slow down AI ...",
-      "published_at": "2026-12-11T09:30:11Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/_Vqvqbg3s9o/hqdefault.jpg"
+      "description": "Visit Mixture of Experts podcast page to get more AI content → https://ibm.biz/~JFNZ58yBa Should you trust an AI agent like a ...",
+      "published_at": "2026-12-18T09:30:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/yvkDQRxMd84/hqdefault.jpg"
     },
     {
-      "title": "Stop Hardcoding Your Credentials",
-      "video_id": "C2cUt8y7uo4",
+      "title": "AI Existential Risk: Does Smarter AI Mean Greater Danger?",
+      "video_id": "czFRwQSDkgw",
       "channel_title": "IBM Technology",
-      "description": "Hardcoded credentials are every security team's nightmare. Discover why this common developer habit is so dangerous and what ...",
-      "published_at": "2026-12-10T17:00:11Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/C2cUt8y7uo4/hqdefault.jpg"
+      "description": "Learn more about AI Safety here → https://ibm.biz/~8l3Cr7Wqy Does smarter AI necessarily mean a more dangerous future?",
+      "published_at": "2026-12-17T12:00:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/czFRwQSDkgw/hqdefault.jpg"
     },
     {
-      "title": "Why AI Agents Need Reliable Systems: Fault Tolerance &amp; Recovery",
-      "video_id": "FjtrS3hzXh0",
+      "title": "Will AI invent the next ransomware? An IBM dark web analyst weighs in",
+      "video_id": "WL6ADemWSUM",
       "channel_title": "IBM Technology",
-      "description": "Learn more about What is AgentOps here → https://ibm.biz/~meTcFaOYo AI agents can understand the task perfectly and still fail ...",
-      "published_at": "2026-12-10T12:00:00Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/FjtrS3hzXh0/hqdefault.jpg"
+      "description": "Visit Security Intelligence podcast page to get more AI content → https://ibm.biz/~sehJ6ACpe Why would an attacker go after your ...",
+      "published_at": "2026-12-16T09:30:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/WL6ADemWSUM/hqdefault.jpg"
     },
     {
-      "title": "Quantum deadlines move up, and AI targets government agencies",
-      "video_id": "_S9hfFa-REU",
+      "title": "What Is AI Existential Risk? Can Today’s Safeguards Address It?",
+      "video_id": "K-ZKr2Icgfg",
       "channel_title": "IBM Technology",
-      "description": "Visit Security Intelligence podcast page to get more security content → https://ibm.biz/~GXzfIqeHR If your post-quantum migration ...",
-      "published_at": "2026-12-09T09:30:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/_S9hfFa-REU/hqdefault.jpg"
+      "description": "Learn more about AI Safety here → https://ibm.biz/~TpTWw2RuA What happens when advanced AI starts behaving in ways we ...",
+      "published_at": "2026-12-15T12:00:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/K-ZKr2Icgfg/hqdefault.jpg"
     },
     {
-      "title": "Pick a Side: AI Edition | AGI, ASI, Prompt Injection &amp; Other AI Debates",
-      "video_id": "jWO6xPTQ2ac",
+      "title": "BMAD vs. GSD: Which Is Better for Agentic Coding?",
+      "video_id": "-Mip_TAht3M",
       "channel_title": "IBM Technology",
-      "description": "Learn more about the Different Types of Artificial Intelligence here → https://ibm.biz/~vBGMO65sj Five AI questions. Two experts.",
-      "published_at": "2026-12-08T12:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jWO6xPTQ2ac/hqdefault.jpg"
-    },
-    {
-      "title": "Why Play Matters More Than Productivity",
-      "video_id": "XXQ0UUxUV90",
-      "channel_title": "IBM Technology",
-      "description": "What do mathematicians, musicians, and poets have in common? Their work isn't always about productivity or economic value.",
-      "published_at": "2026-12-04T17:00:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/XXQ0UUxUV90/hqdefault.jpg"
+      "description": "Learn more about AI Agent Frameworks here → https://ibm.biz/~Xw201uJfA Big coding tasks can overwhelm even capable AI ...",
+      "published_at": "2026-12-14T12:00:00Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/-Mip_TAht3M/hqdefault.jpg"
     },
     {
       "title": "7 AI Skills You Actually Need",
@@ -69,20 +61,28 @@
       "thumbnail_url": "https://i.ytimg.com/vi/q90cWKfItQU/hqdefault.jpg"
     },
     {
-      "title": "Agent Capability vs Permission",
-      "video_id": "z154n4aT5bw",
+      "title": "Why AI Agents Need Sandboxes for Security &amp; Access Control",
+      "video_id": "iR4Cy-RURbo",
       "channel_title": "IBM Technology",
-      "description": "Smart doesn't mean safe. Learn why AI agent intelligence must be separated from authority—and what that means for security.",
-      "published_at": "2026-12-02T17:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/z154n4aT5bw/hqdefault.jpg"
+      "description": "Learn more about AI Agent Security here → https://ibm.biz/~JDbockFpM Giving AI agents more access also creates more risk.",
+      "published_at": "2026-11-29T12:00:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/iR4Cy-RURbo/hqdefault.jpg"
     },
     {
-      "title": "Why &quot;Fixing&quot; Vulnerabilities Fails",
-      "video_id": "sJf0dOU2JJs",
+      "title": "What Is Model Distillation? How Smaller AI Models Learn",
+      "video_id": "4uvq8Cz3A7Y",
       "channel_title": "IBM Technology",
-      "description": "Patching vulnerabilities isn't always simple. One fix can break 300 legacy apps. Discover why 'fixing' security is more complex ...",
-      "published_at": "2026-11-30T17:00:11Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/sJf0dOU2JJs/hqdefault.jpg"
+      "description": "Learn more about Knowledge Distillation here → https://ibm.biz/~9OAE6ZHmW Small AI models can learn from much larger ones.",
+      "published_at": "2026-11-10T12:00:24Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/4uvq8Cz3A7Y/hqdefault.jpg"
+    },
+    {
+      "title": "Are Vector Databases Still Needed? RAG, AI Agents &amp; Search",
+      "video_id": "rXFV1ivDe6c",
+      "channel_title": "IBM Technology",
+      "description": "Learn more about Vector Databases here → https://ibm.biz/~aHY62ka9p Do AI applications still need vector databases?",
+      "published_at": "2026-11-05T12:00:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rXFV1ivDe6c/hqdefault.jpg"
     }
   ]
 }

@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-12-13T12:18:17.178302",
+  "fetched_at": "2026-12-20T04:06:45.340733",
   "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
   "channel_title": "Tech With Tim",
   "count": 10,
   "videos": [
     {
-      "title": "Why Your AI Forgets Everything",
-      "video_id": "9YuFHya20gs",
+      "title": "The Habit That Makes Beginners Fast",
+      "video_id": "z8YHlMc3luo",
       "channel_title": "Tech With Tim",
-      "description": "Why does your AI agent forget everything between sessions? Because it starts from zero every time, it doesn't know how you run ...",
-      "published_at": "2026-12-13T12:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/9YuFHya20gs/hqdefault.jpg"
+      "description": "What's the one habit that makes beginner coders get good fast? Reading code line by line and predicting what will happen before ...",
+      "published_at": "2026-12-19T12:00:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/z8YHlMc3luo/hqdefault.jpg"
     },
     {
-      "title": "Your AI Lies About Being Done",
-      "video_id": "8gkScGreQ6Q",
+      "title": "Coders vs People Who Just Prompt",
+      "video_id": "9qDgPHH4cZk",
       "channel_title": "Tech With Tim",
-      "description": "Why does your AI agent say it's done when the code is broken? Because it's grading its own homework. An agent works in a loop, ...",
-      "published_at": "2026-12-12T12:00:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8gkScGreQ6Q/hqdefault.jpg"
+      "description": "What separates someone who can actually code from someone who can only prompt? Problem solving and logical thinking, still ...",
+      "published_at": "2026-12-18T12:00:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/9qDgPHH4cZk/hqdefault.jpg"
     },
     {
-      "title": "Who Actually Needs an RTX Spark?",
-      "video_id": "YUZPII6MQ_Y",
+      "title": "Do You Still Need to Learn Web Development? (AI Website Builder Test)",
+      "video_id": "AbOE4fCZEYE",
       "channel_title": "Tech With Tim",
-      "description": "Check out the ASUS ProArt P14: https://asus.click/h7407_tech_with_tim Who actually needs an RTX Spark laptop? I go through it ...",
-      "published_at": "2026-12-11T17:00:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/YUZPII6MQ_Y/hqdefault.jpg"
+      "description": "Start free with 50 credits: https://www.dpbolvw.net/click-101950822-17365611 Get 15% off annual paid plans plus a free custom ...",
+      "published_at": "2026-12-17T14:00:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/AbOE4fCZEYE/hqdefault.jpg"
     },
     {
-      "title": "Who Actually Needs an RTX Spark? (The Local AI Laptop)",
-      "video_id": "2KxwvzMykv0",
+      "title": "I Let an AI Agent Shop for My Girlfriend&#39;s Birthday",
+      "video_id": "hpWQYH-Y5j8",
       "channel_title": "Tech With Tim",
-      "description": "Check out the ASUS ProArt P14: https://asus.click/h7407_tech_with_tim The RTX Spark is in nearly every new laptop and the ...",
-      "published_at": "2026-12-11T14:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2KxwvzMykv0/hqdefault.jpg"
+      "description": "My dot found my girlfriend's birthday gift and took it all the way to checkout, and it can't see my password. Thanks to ...",
+      "published_at": "2026-12-17T12:11:44Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/hpWQYH-Y5j8/hqdefault.jpg"
     },
     {
-      "title": "Let Your AI Interview You First",
-      "video_id": "pFhlKbGgIYQ",
+      "title": "The 4 Month Coding Roadmap for 2027",
+      "video_id": "GbZetM5JnPM",
       "channel_title": "Tech With Tim",
-      "description": "Here's a trick that massively improves AI coding results: let the agent interview you first. Agents are great at asking questions and ...",
-      "published_at": "2026-12-11T12:00:33Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pFhlKbGgIYQ/hqdefault.jpg"
+      "description": "How would I learn to code from scratch in 2027? Not the old way. When I started, you'd spend months memorizing syntax, ...",
+      "published_at": "2026-12-17T12:00:36Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/GbZetM5JnPM/hqdefault.jpg"
     },
     {
-      "title": "Stop Agents From Guessing",
-      "video_id": "ari5EAE1gMM",
+      "title": "Run 3 AI Agents at Once 1",
+      "video_id": "lAZ_RkcjjMw",
       "channel_title": "Tech With Tim",
-      "description": "Why does your AI agent go off and edit files you never asked it to touch? Because agents are eager, give them a vague task and ...",
-      "published_at": "2026-12-10T12:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ari5EAE1gMM/hqdefault.jpg"
+      "description": "Want your AI to finish work way faster? Parallelize it across sub-agents. Instead of juggling three separate sessions for the front ...",
+      "published_at": "2026-12-16T12:19:44Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/lAZ_RkcjjMw/hqdefault.jpg"
     },
     {
-      "title": "Do This Instead of Watching Endless Tutorials - How to Learn Python for AI Engineers",
-      "video_id": "XK7IjeTLam8",
+      "title": "I Tried Coding With Local AI (7 Models vs Claude Opus)",
+      "video_id": "x6uXE7spcwY",
       "channel_title": "Tech With Tim",
-      "description": "Best courses to learn Python for AI engineers: Python Programming Fundamentals track: https://datacamp.pxf.io/ZVMdrg ...",
-      "published_at": "2026-12-09T13:18:46Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/XK7IjeTLam8/hqdefault.jpg"
+      "description": "Click this link https://boot.dev/?promo=TECHWITHTIM and use my code TECHWITHTIM to get 25% off your first payment for ...",
+      "published_at": "2026-12-15T14:00:38Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/x6uXE7spcwY/hqdefault.jpg"
     },
     {
-      "title": "Your AI Has Too Much Junk Loaded",
-      "video_id": "IOfgWftYsLc",
+      "title": "My AI Agent Logs In Without Seeing My Password",
+      "video_id": "eEQnLSIXrSo",
       "channel_title": "Tech With Tim",
-      "description": "Want a sharper AI agent that uses fewer tokens? Clean up its context first. Before running anything, inspect what's loaded, most of ...",
-      "published_at": "2026-12-09T12:00:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/IOfgWftYsLc/hqdefault.jpg"
+      "description": "My community platform has no API, so my dot logs in and checks it for me. It can't see my password. Thanks to ...",
+      "published_at": "2026-12-15T13:25:57Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/eEQnLSIXrSo/hqdefault.jpg"
     },
     {
-      "title": "I Gave Claude Happy Wan. It Made 4 Movies in 2 Hours.",
-      "video_id": "fDeu6fJuZLI",
+      "title": "Never Give Your AI Full Database Access",
+      "video_id": "Hop-amGKsmU",
       "channel_title": "Tech With Tim",
-      "description": "Free Claude skills and HappyWan workflows https://bit.ly/4AzjTTL Use this promo code to get up to 75% off Higgsfield plan: ...",
-      "published_at": "2026-12-08T13:00:24Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/fDeu6fJuZLI/hqdefault.jpg"
+      "description": "How do you connect an AI agent to your database without risking it wrecking production? Build your own MCP server to gate what ...",
+      "published_at": "2026-12-15T12:28:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/Hop-amGKsmU/hqdefault.jpg"
     },
     {
-      "title": "If It&#39;s Not in Context, It Doesn&#39;t Exist",
-      "video_id": "SVIewHl7lEc",
+      "title": "Complete AI Engineer Roadmap for 2027",
+      "video_id": "A0tQaZbfQkE",
       "channel_title": "Tech With Tim",
-      "description": "What is the context window, really? It's your AI agent's working memory, everything it knows about your project has to fit inside it.",
-      "published_at": "2026-12-08T12:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/SVIewHl7lEc/hqdefault.jpg"
+      "description": "Best hands-on courses to become an AI engineer: DataCamp Associate AI Engineer for Developers Track ...",
+      "published_at": "2026-12-14T18:48:44Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/A0tQaZbfQkE/hqdefault.jpg"
     }
   ]
 }

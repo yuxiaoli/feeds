@@ -1,11 +1,43 @@
 {
-  "fetched_at": "2026-12-13T12:18:10.606537",
+  "fetched_at": "2026-12-20T04:06:39.120954",
   "channel_id": "UC04FyDIvYXNecpbG8gyOw4A",
   "channel_title": "Meta",
   "count": 10,
   "videos": [
     {
-      "title": "1 Fosters and Counting: The Legacy of Simon",
+      "title": "Meta Tech Summit 2026",
+      "video_id": "pRSb3KPuIeI",
+      "channel_title": "Meta",
+      "description": "At the Meta Tech Summit, the best part of seeing what's next is meeting the people building it. Go behind the scenes at our annual ...",
+      "published_at": "2026-12-18T18:16:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pRSb3KPuIeI/hqdefault.jpg"
+    },
+    {
+      "title": "Reel of the Week | A Gingerbread House Masterpiece",
+      "video_id": "4IkI4mp-L5I",
+      "channel_title": "Meta",
+      "description": "Sofia (@sofiaviolan) brings holiday magic to life, one intricate gingerbread house at a time ✨ Based in Stockholm, Sofia turned ...",
+      "published_at": "2026-12-18T17:26:42Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/4IkI4mp-L5I/hqdefault.jpg"
+    },
+    {
+      "title": "A Veteran &amp; His Therapy Dogs’ Global Mission",
+      "video_id": "XjNbzqvdnaM",
+      "channel_title": "Meta",
+      "description": "while deployed overseas, Kevin felt firsthand what a therapy dog can do. so when he came home, he paid it forward. he and his ...",
+      "published_at": "2026-12-17T18:10:13Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/XjNbzqvdnaM/hqdefault.jpg"
+    },
+    {
+      "title": "From Lab to Lens: How Our Teams Built Ray-Ban Meta Audio",
+      "video_id": "I_NS5anE8qU",
+      "channel_title": "Meta",
+      "description": "POV: you're building AI glasses from scratch with no playbook. Director of Engineering Zain, and Technical Program Manager, ...",
+      "published_at": "2026-12-16T01:27:40Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/I_NS5anE8qU/hqdefault.jpg"
+    },
+    {
+      "title": "41 Fosters and Counting: The Legacy of Simon",
       "video_id": "vwoo2ReWY3U",
       "channel_title": "Meta",
       "description": "Isabel started sharing her foster dogs on @instagram to help them get adopted, and found a whole community who shares her ...",
@@ -51,38 +83,6 @@
       "description": "more than 100 animals have a home at LJ Acres Animal Life Center, thanks to Army veteran Jerry LeBlanc. Jerry lost his sight in ...",
       "published_at": "2026-11-20T19:56:22Z",
       "thumbnail_url": "https://i.ytimg.com/vi/30R0WDgTf4o/hqdefault.jpg"
-    },
-    {
-      "title": "From One Instagram Post to a Crabbing Community",
-      "video_id": "WBfAcp5AWbE",
-      "channel_title": "Meta",
-      "description": "When Lissa and Hannah set out to find a new hobby, they never expected to start a crabbing community of hundreds. After posting ...",
-      "published_at": "2026-11-19T17:07:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/WBfAcp5AWbE/hqdefault.jpg"
-    },
-    {
-      "title": "What If Your Brain Could Type For You?",
-      "video_id": "WtgpKNds5To",
-      "channel_title": "Meta",
-      "description": "what if your brain's movement signals could type for you? Brain2QWERTY translates neural motor activity directly into text on a ...",
-      "published_at": "2026-11-18T17:26:39Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/WtgpKNds5To/hqdefault.jpg"
-    },
-    {
-      "title": "America&#39;s Workforce Academy: Dina Powell McCormick and Mike Rowe",
-      "video_id": "tEXlSuqhk3w",
-      "channel_title": "Meta",
-      "description": "Meta President and Vice Chairman Dina Powell McCormick and Mike Rowe announce America's Workforce Academy (AWA), ...",
-      "published_at": "2026-11-16T23:25:01Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/tEXlSuqhk3w/hqdefault.jpg"
-    },
-    {
-      "title": "America&#39;s Workforce Academy: An Opportunity for Everyone",
-      "video_id": "GgGKUOqufM8",
-      "channel_title": "Meta",
-      "description": "Meet some of the trainers and trainees at America's Workforce Academy who are building the skills to help lay the foundation for ...",
-      "published_at": "2026-11-16T23:26:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/GgGKUOqufM8/hqdefault.jpg"
     }
   ]
 }

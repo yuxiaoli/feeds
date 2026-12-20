@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-13T12:18:53.809512",
+  "fetched_at": "2026-12-20T04:07:19.183746",
   "channel_id": "UCb9pq9JLs2m5Drn_ftcRkIw",
   "channel_title": "Hemo Calisthenics",
   "count": 10,
   "videos": [
+    {
+      "title": "تمرين كالسثنكس متقدم جدا .. بلانش باصبعين !!",
+      "video_id": "BFm-21dftug",
+      "channel_title": "Hemo Calisthenics",
+      "description": "",
+      "published_at": "2026-12-18T11:00:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/BFm-21dftug/hqdefault.jpg"
+    },
     {
       "title": "تمارين كالسثنكس متقدمة",
       "video_id": "zImYzY_3xrE",
@@ -75,14 +83,6 @@
       "description": "",
       "published_at": "2026-11-13T11:13:35Z",
       "thumbnail_url": "https://i.ytimg.com/vi/srqJaWOyf_s/hqdefault.jpg"
-    },
-    {
-      "title": "فلوق تمرين كالسثنكس متقدم",
-      "video_id": "AsA8a54_BCg",
-      "channel_title": "Hemo Calisthenics",
-      "description": "",
-      "published_at": "2026-11-07T11:00:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/AsA8a54_BCg/hqdefault.jpg"
     }
   ]
 }

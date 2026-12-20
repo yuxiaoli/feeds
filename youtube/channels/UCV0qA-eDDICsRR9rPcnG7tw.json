@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-13T12:18:46.531746",
+  "fetched_at": "2026-12-20T04:07:12.451236",
   "channel_id": "UCV0qA-eDDICsRR9rPcnG7tw",
   "channel_title": "Joma Tech",
   "count": 10,
   "videos": [
+    {
+      "title": "quitting my job",
+      "video_id": "0kdsv3K3WaM",
+      "channel_title": "Joma Tech",
+      "description": "6 months ago, I quit my job at Meta for health. (Skip to end of my video shows you the results) I never really shared my personal ...",
+      "published_at": "2026-12-19T12:44:18Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/0kdsv3K3WaM/hqdefault.jpg"
+    },
+    {
+      "title": "some personal update",
+      "video_id": "VZLZCx-bZBo",
+      "channel_title": "Joma Tech",
+      "description": "Please watch till the end. More personal details in the comments section. December 22. New Video.",
+      "published_at": "2026-12-19T06:15:52Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VZLZCx-bZBo/hqdefault.jpg"
+    },
+    {
+      "title": "I recreated Japan on Minecraft so I can tour Japan in my Hotel Room",
+      "video_id": "U1eLuIKcUU4",
+      "channel_title": "Joma Tech",
+      "description": "Using the smartest models in the most useful way of course @OpenAI #ChatGPT_Partner.",
+      "published_at": "2026-12-16T20:00:20Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/U1eLuIKcUU4/hqdefault.jpg"
+    },
     {
       "title": "Me reacting to the Chinese Spy news #nvidia #jensenhuang",
       "video_id": "3nadFzqJnfY",
@@ -59,30 +83,6 @@
       "description": "HR rather force a mass layoff than give this guy a promotion.",
       "published_at": "2026-07-03T08:38:31Z",
       "thumbnail_url": "https://i.ytimg.com/vi/PibrgKPYHz4/hqdefault.jpg"
-    },
-    {
-      "title": "what 10 years of coding looks like…",
-      "video_id": "jRBbxwWw1R0",
-      "channel_title": "Joma Tech",
-      "description": "",
-      "published_at": "2026-07-03T00:40:09Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jRBbxwWw1R0/hqdefault.jpg"
-    },
-    {
-      "title": "that one awkward co-worker...",
-      "video_id": "siWDrJvZH0A",
-      "channel_title": "Joma Tech",
-      "description": "",
-      "published_at": "2026-07-02T08:24:33Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/siWDrJvZH0A/hqdefault.jpg"
-    },
-    {
-      "title": "Tech Layoffs but it&#39;s a Card Game",
-      "video_id": "2LQXrGKq3t0",
-      "channel_title": "Joma Tech",
-      "description": "Start learning Cyber Security for FREE: https://tryhackme.com/JomaTech Use code JOMA30 for 30% off annual subscription ...",
-      "published_at": "2026-06-18T12:05:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2LQXrGKq3t0/hqdefault.jpg"
     }
   ]
 }

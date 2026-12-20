@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-13T12:18:35.705652",
+  "fetched_at": "2026-12-20T04:07:02.152112",
   "channel_id": "UCKV2yWPB3wn0RTZh3cTD8YA",
   "channel_title": "硅谷101",
   "count": 10,
   "videos": [
+    {
+      "title": "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026",
+      "video_id": "q1nro25M6wI",
+      "channel_title": "硅谷101",
+      "description": "ChatGPT问世的第四年，AI泡沫破了吗？过去几年，科技巨头们投入数千亿美元购买芯片、建设数据中心。如今，资本市场开始重新 ...",
+      "published_at": "2026-12-16T15:30:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/q1nro25M6wI/hqdefault.jpg"
+    },
     {
       "title": "“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？",
       "video_id": "CzFFCSy1aro",
@@ -75,14 +83,6 @@
       "description": "过去几年，全球科技巨头投入数千亿美元，争夺AI时代的算力主导权。亚马逊预计2026年全年的资本开支将达到2200亿美元， ...",
       "published_at": "2026-11-29T23:30:12Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ptwS_o3JcRg/hqdefault.jpg"
-    },
-    {
-      "title": "个人智能体，究竟是一门好生意吗？｜对话Grokbot、Harvey、Creao AI及Pokee AI【Alignment 2026】",
-      "video_id": "1Ogy04Rv7Wg",
-      "channel_title": "硅谷101",
-      "description": "个人智能体，究竟是一门好生意吗？ 几周前，马斯克坦言，Grok Bot的运行成本相对于收入而言，已经高得难以持续。一边是快速 ...",
-      "published_at": "2026-11-28T16:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/1Ogy04Rv7Wg/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-13T12:18:31.980207",
+  "fetched_at": "2026-12-20T04:06:58.846991",
   "channel_id": "UCJ_2hNMxOzNjviJBiLWHMqg",
   "channel_title": "DamiLee",
   "count": 10,
   "videos": [
+    {
+      "title": "How Do You Make Two 3D Models Look Like the Same Person, Years Apart?",
+      "video_id": "WN3y1te75Mo",
+      "channel_title": "DamiLee",
+      "description": "For our Antarctica video, two of our 3D artists modeled Roald Amundsen at different ages. Getting the details right, from the shape ...",
+      "published_at": "2026-12-17T16:45:48Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/WN3y1te75Mo/hqdefault.jpg"
+    },
+    {
+      "title": "The Hut Behind the Deadly Race to the South Pole",
+      "video_id": "oOXKLUpOsoM",
+      "channel_title": "DamiLee",
+      "description": "Try Dropbox in ChatGPT with your team and bring your next story to life: https://bit.ly/damileedbx Thanks to Dropbox for ...",
+      "published_at": "2026-12-17T15:30:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/oOXKLUpOsoM/hqdefault.jpg"
+    },
+    {
+      "title": "Would You Want to Be Born on This Spaceship?",
+      "video_id": "KhfhyKA1sTE",
+      "channel_title": "DamiLee",
+      "description": "The pope who laid the first stone of St Peter's Basilica in 1506 never got to see it finished. It took 120 years. Project Hyperion was ...",
+      "published_at": "2026-12-13T15:00:05Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/KhfhyKA1sTE/hqdefault.jpg"
+    },
     {
       "title": "The Winning Spaceship Design Starts in Antarctica",
       "video_id": "l65lKlgG7-Q",
@@ -59,30 +83,6 @@
       "description": "The first time I rode the Central–Mid-Levels escalator, I didn't realize it only runs one way at a time: downhill from 6 to 10AM for the ...",
       "published_at": "2026-11-19T15:00:10Z",
       "thumbnail_url": "https://i.ytimg.com/vi/0BcEu7SKX_A/hqdefault.jpg"
-    },
-    {
-      "title": "The Buildings That Built Hong Kong",
-      "video_id": "bqvGRr4vi4I",
-      "channel_title": "DamiLee",
-      "description": "Tong lau are the old shophouses you see all over Hong Kong, with a shop at street level and families packed above. They were ...",
-      "published_at": "2026-11-14T15:00:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/bqvGRr4vi4I/hqdefault.jpg"
-    },
-    {
-      "title": "Hong Kong Built the Trains First, Then the City",
-      "video_id": "3q06E_U-G-g",
-      "channel_title": "DamiLee",
-      "description": "The first thing I noticed on the MTR in Hong Kong was the colours. A lot of the older stations each have their own and I found out it ...",
-      "published_at": "2026-11-11T15:00:00Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3q06E_U-G-g/hqdefault.jpg"
-    },
-    {
-      "title": "The Greatest Empire was built on This Secret...",
-      "video_id": "fyYo1jxj5Io",
-      "channel_title": "DamiLee",
-      "description": "Ready to bring your idea to launch with Framer's AI Design agent? Use code DAMI2 for 30% off an annual pro plan.",
-      "published_at": "2026-11-05T15:30:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/fyYo1jxj5Io/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-13T12:18:20.158577",
+  "fetched_at": "2026-12-20T04:06:48.202450",
   "channel_id": "UC7vVhkEfw4nOGp8TyDk7RcQ",
   "channel_title": "Boston Dynamics",
   "count": 10,
   "videos": [
+    {
+      "title": "Atlas Doing End-to-End Work at HMGMA | Boston Dynamics",
+      "video_id": "icy5PYYiqi8",
+      "channel_title": "Boston Dynamics",
+      "description": "Atlas recently completed another POC deployment at HMGMA, conducting full end to end sequencing workflows. For this pilot ...",
+      "published_at": "2026-12-16T15:00:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/icy5PYYiqi8/hqdefault.jpg"
+    },
+    {
+      "title": "Spot 🤝 Veho for Last Mile Delivery #bostondynamics",
+      "video_id": "TLqau9UtSAY",
+      "channel_title": "Boston Dynamics",
+      "description": "Every day, millions of packages make the trip from a delivery vehicle to someone's front door. Boston Dynamics is partnering with ...",
+      "published_at": "2026-12-15T14:17:28Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/TLqau9UtSAY/hqdefault.jpg"
+    },
+    {
+      "title": "Spot at Kia Georgia | Boston Dynamics",
+      "video_id": "dAGfdmZ6ZuY",
+      "channel_title": "Boston Dynamics",
+      "description": "What keeps the Kia Georgia moving is the equipment—with thousands of vehicles moving through the plant every day, equipment ...",
+      "published_at": "2026-12-14T15:00:00Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg"
+    },
     {
       "title": "Stretch Celebrates 50 Million | Boston Dynamics",
       "video_id": "N91GvDYCJqo",
@@ -59,30 +83,6 @@
       "description": "This new generation hand is the perfect companion for Atlas. With 13 degrees of freedom, these hands are directly actuated, built ...",
       "published_at": "2026-10-01T13:59:20Z",
       "thumbnail_url": "https://i.ytimg.com/vi/4whgw2gLBS8/hqdefault.jpg"
-    },
-    {
-      "title": "Inside the Robotics Race | Boston Dynamics x Hyundai Motor Group x Bloomberg Media Studios",
-      "video_id": "CFS_zU1kWQw",
-      "channel_title": "Boston Dynamics",
-      "description": "Why will Boston Dynamics win the humanoid robotics race? We've already commercialized autonomous mobile robots, creating ...",
-      "published_at": "2026-09-30T08:00:08Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/CFS_zU1kWQw/hqdefault.jpg"
-    },
-    {
-      "title": "Ask A Roboticist | Meet Diane | Boston Dynamics #robot #bostondynamics #robotics",
-      "video_id": "eTzDOGql56c",
-      "channel_title": "Boston Dynamics",
-      "description": "Diane Heinle, a mechanical engineer, answers questions about endurance testing for Stretch, how her team simulates years of ...",
-      "published_at": "2026-09-23T14:09:41Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/eTzDOGql56c/hqdefault.jpg"
-    },
-    {
-      "title": "What is a robot surgeon? #askaroboticist #bostondynamics #robotics",
-      "video_id": "A0VdM2S3vL4",
-      "channel_title": "Boston Dynamics",
-      "description": "Mark DiLeo, a member of Atlas repair team, shares how Boston Dynamics fixes problems that have never been seen before and ...",
-      "published_at": "2026-08-27T14:22:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/A0VdM2S3vL4/hqdefault.jpg"
     }
   ]
 }

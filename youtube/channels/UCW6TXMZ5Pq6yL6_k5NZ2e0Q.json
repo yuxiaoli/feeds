@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-13T12:18:47.283287",
+  "fetched_at": "2026-12-20T04:07:13.103358",
   "channel_id": "UCW6TXMZ5Pq6yL6_k5NZ2e0Q",
   "channel_title": "Socratica",
   "count": 10,
   "videos": [
     {
-      "title": "What is Probability? #LearnMore Math with Socratica",
+      "title": "What is Probability? How to study uncertainty with MATH",
       "video_id": "sR3y9ePwIjI",
       "channel_title": "Socratica",
       "description": "SIGN UP for tastefully infrequent updates about our upcoming Probability & Statistics course.",
@@ -19,14 +19,6 @@
       "description": "We've all seen those diamond commercials...#GiftCoal is here to change your mind about what makes the perfect present!",
       "published_at": "2026-11-23T08:00:09Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Qj8qti-2Lmk/hqdefault.jpg"
-    },
-    {
-      "title": "How to solve the Birthday Problem 🎂 Probability &amp; Statistics",
-      "video_id": "otbfIorFkQ8",
-      "channel_title": "Socratica",
-      "description": "SIGN UP for tastefully infrequent updates about our upcoming Probability & Statistics course.",
-      "published_at": "2026-11-16T11:00:16Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/otbfIorFkQ8/hqdefault.jpg"
     },
     {
       "title": "How did they &quot;SEE&quot; a Black Hole? #Astronomy",
@@ -83,6 +75,14 @@
       "description": "SIGN UP for tastefully infrequent updates about our upcoming Probability & Statistics course.",
       "published_at": "2026-03-12T10:00:19Z",
       "thumbnail_url": "https://i.ytimg.com/vi/5pGWJUcSAX4/hqdefault.jpg"
+    },
+    {
+      "title": "tkinter - Building UIs with Python",
+      "video_id": "VmCbkSEyMM0",
+      "channel_title": "Socratica",
+      "description": "Join our Patreon: https://www.patreon.com/cw/socratica Sign up for Socratica Courses: ...",
+      "published_at": "2026-02-02T11:01:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/VmCbkSEyMM0/hqdefault.jpg"
     }
   ]
 }

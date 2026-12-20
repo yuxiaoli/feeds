@@ -1,24 +1,24 @@
 {
-  "fetched_at": "2026-12-13T12:18:12.066944",
+  "fetched_at": "2026-12-20T04:06:40.436354",
   "channel_id": "UC0m-80FnNY2Qb7obvTL_2fA",
   "channel_title": "Microsoft Azure",
   "count": 10,
   "videos": [
     {
-      "title": "Mark Russinovich and Intel on 10 Years of Confidential Computing and What&#39;s Next",
-      "video_id": "I4CaPpsqtqA",
+      "title": "See the new Managed Compute in Microsoft Foundry",
+      "video_id": "DD55dvh9BMc",
       "channel_title": "Microsoft Azure",
-      "description": "Nearly 10 years ago, customers asked a simple question: Can I trust my data in the public cloud? In this conversation recorded at ...",
-      "published_at": "2026-12-10T05:53:12Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/I4CaPpsqtqA/hqdefault.jpg"
+      "description": "Your teams want to build with open models. Your infrastructure team doesn't want to become a GPU operations shop. Managed ...",
+      "published_at": "2026-12-18T22:40:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DD55dvh9BMc/hqdefault.jpg"
     },
     {
-      "title": "AI Agent Security | How Windows and Intel Protect AI Agents on the PC",
-      "video_id": "ixH2Kz_EYWc",
+      "title": "Foundry Agent Service: Build, Deploy, and Operate Enterprise Agents",
+      "video_id": "DOfqYSqABMs",
       "channel_title": "Microsoft Azure",
-      "description": "Discover how Windows, Microsoft Defender, and Intel hardware-based security work together to help protect AI agents that run ...",
-      "published_at": "2026-12-10T05:38:34Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ixH2Kz_EYWc/hqdefault.jpg"
+      "description": "Keep pace with AI without rebuilding. Foundry Agent Service is where enterprise agents reach production and reach people.",
+      "published_at": "2026-12-18T20:27:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/DOfqYSqABMs/hqdefault.jpg"
     },
     {
       "title": "Microsoft Foundry: Turn your unique intelligence into your AI advantage",

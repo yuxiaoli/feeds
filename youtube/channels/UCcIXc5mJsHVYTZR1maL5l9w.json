@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-13T12:18:56.008993",
+  "fetched_at": "2026-12-20T04:07:21.266459",
   "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
   "channel_title": "DeepLearningAI",
   "count": 10,
   "videos": [
+    {
+      "title": "Adapting Teamwork for AI-Assisted Software Development",
+      "video_id": "vyxYLmHUIj0",
+      "channel_title": "DeepLearningAI",
+      "description": "Learn More: https://bit.ly/3YhYZtP AI has made implementing code much faster, but teams that have not adapted their ...",
+      "published_at": "2026-12-16T09:00:15Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/vyxYLmHUIj0/hqdefault.jpg"
+    },
     {
       "title": "Adapting Web Applications for AI Agents",
       "video_id": "P63uTynf5kA",
@@ -75,14 +83,6 @@
       "description": "Learn More: https://bit.ly/4ikf9L0 Traditional software tests confirm that your code is working, but fall short when it comes to testing ...",
       "published_at": "2026-11-04T11:00:19Z",
       "thumbnail_url": "https://i.ytimg.com/vi/5__Fm2TnPcU/hqdefault.jpg"
-    },
-    {
-      "title": "7 AI code review best practices #deeplearningai #qodo",
-      "video_id": "CQ_Cfw6QxSk",
-      "channel_title": "DeepLearningAI",
-      "description": "A pull request can look clean and still miss a requirement or hide a security issue. When AI writes more of your code, there is often ...",
-      "published_at": "2026-10-26T22:00:28Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/CQ_Cfw6QxSk/hqdefault.jpg"
     }
   ]
 }

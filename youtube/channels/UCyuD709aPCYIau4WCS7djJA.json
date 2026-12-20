@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T12:19:12.536517",
+  "fetched_at": "2026-12-20T04:07:36.681232",
   "channel_id": "UCyuD709aPCYIau4WCS7djJA",
   "channel_title": "Star Walk",
   "count": 10,
@@ -11,14 +11,6 @@
       "description": "Meet Steeple Mountain, an unusual geological feature on Jupiter's moon Io. Standing an estimated 5–7 km (3–4.3 miles) tall, ...",
       "published_at": "2026-12-06T06:00:01Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ozyQ38Xd1Ng/hqdefault.jpg"
-    },
-    {
-      "title": "Thought August’s Perseids were the last meteor shower worth watching? Think again! 🌠",
-      "video_id": "tLBWH0YnNHY",
-      "channel_title": "Star Walk",
-      "description": "There are still plenty of shooting stars to catch before the New Year, and the Geminids are your best bet. Here is the list of ...",
-      "published_at": "2026-12-03T16:38:48Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/tLBWH0YnNHY/hqdefault.jpg"
     },
     {
       "title": "What&#39;s that bright dot near the Moon? 🌙",
@@ -53,14 +45,6 @@
       "thumbnail_url": "https://i.ytimg.com/vi/6mW3HWB4gkU/hqdefault.jpg"
     },
     {
-      "title": "Tag the friend who’d stay out with you for one more shooting star. ☄️",
-      "video_id": "Vih7MeMXhNM",
-      "channel_title": "Star Walk",
-      "description": "",
-      "published_at": "2026-11-25T16:05:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Vih7MeMXhNM/hqdefault.jpg"
-    },
-    {
       "title": "Voyager 1 reached one light-day from Earth 🌍",
       "video_id": "w_ttQI227RA",
       "channel_title": "Star Walk",
@@ -77,12 +61,28 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Zzu10Gw4SlA/hqdefault.jpg"
     },
     {
-      "title": "The Leonids return! ☄️🦁",
-      "video_id": "pvEdWANPIpg",
+      "title": "If you could text Voyager",
+      "video_id": "OKRS6-pSk5o",
       "channel_title": "Star Walk",
-      "description": "In November 1966, some observers witnessed around 50 meteors EVERY SECOND. The Leonids became legendary for their ...",
-      "published_at": "2026-11-15T20:53:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/pvEdWANPIpg/hqdefault.jpg"
+      "description": "",
+      "published_at": "2026-11-11T08:49:11Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/OKRS6-pSk5o/hqdefault.jpg"
+    },
+    {
+      "title": "What do constellations look like from space?",
+      "video_id": "JkkKW6yNRuM",
+      "channel_title": "Star Walk",
+      "description": "",
+      "published_at": "2026-11-09T15:01:03Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/JkkKW6yNRuM/hqdefault.jpg"
+    },
+    {
+      "title": "Mercury Retrograde",
+      "video_id": "cmpxTzPTRGI",
+      "channel_title": "Star Walk",
+      "description": "Mercury goes retrograde three or four times a year. Its position relative to Earth and the Sun repeats roughly every 116 days ...",
+      "published_at": "2026-11-05T11:55:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/cmpxTzPTRGI/hqdefault.jpg"
     }
   ]
 }

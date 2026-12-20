@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-13T12:18:26.862688",
+  "fetched_at": "2026-12-20T04:06:54.213542",
   "channel_id": "UCEuiOszNd6msGgqsD0f9YAQ",
   "channel_title": "Interesting Engineering",
   "count": 10,
   "videos": [
     {
-      "title": "The worlds biggest electric ship has started transporting passengers.",
-      "video_id": "iIRkS1psB9Y",
+      "title": "How Crewed and Uncrewed Aircraft Can Share the Sky",
+      "video_id": "YxQ14eXSAbc",
       "channel_title": "Interesting Engineering",
-      "description": "Download our app now: https://interestingengineering.onelink.me/IXVf/download This is the largest battery-powered ship ever ...",
-      "published_at": "2026-12-06T09:00:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/iIRkS1psB9Y/hqdefault.jpg"
+      "description": "What happens when aircraft with pilots on board share the sky with aircraft that fly without them? General Atomics Aeronautical ...",
+      "published_at": "2026-12-17T12:00:14Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/YxQ14eXSAbc/hqdefault.jpg"
     },
     {
       "title": "Inside the World&#39;s Largest Battery-Powered Ship",
@@ -19,6 +19,14 @@
       "description": "This is the largest battery-powered ship ever built. China Zorrilla is a 130-metre aluminium catamaran that carries up to 2100 ...",
       "published_at": "2026-12-06T09:00:34Z",
       "thumbnail_url": "https://i.ytimg.com/vi/AAYIILU3bPg/hqdefault.jpg"
+    },
+    {
+      "title": "How Switzerland gives standard freight wagons a piggyback ride on metre-gauge track",
+      "video_id": "ge_aWXYFOqM",
+      "channel_title": "Interesting Engineering",
+      "description": "A clip shared by Les Barons du rail VD shows rollbocks, small metre-gauge bogies that let standard-gauge freight wagons (1435 ...",
+      "published_at": "2026-12-04T20:00:31Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ge_aWXYFOqM/hqdefault.jpg"
     },
     {
       "title": "This LED screen stretches 220% without a single dead pixel",
@@ -45,6 +53,14 @@
       "thumbnail_url": "https://i.ytimg.com/vi/B-1Q61sPPeo/hqdefault.jpg"
     },
     {
+      "title": "Skydagger Hunter: Türkiye’s 300 km/h Drone-Hunting Interceptor",
+      "video_id": "sgf4h0qjTaY",
+      "channel_title": "Interesting Engineering",
+      "description": "Meet the Skydagger Hunter (Avcı), a high-speed counter-UAV interceptor drone built to detect, track, and neutralize hostile drones ...",
+      "published_at": "2026-11-30T23:00:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/sgf4h0qjTaY/hqdefault.jpg"
+    },
+    {
       "title": "This suitcase-sized drone flies on four jet engines and refuels in under a minute",
       "video_id": "f_6HsrNla64",
       "channel_title": "Interesting Engineering",
@@ -53,36 +69,20 @@
       "thumbnail_url": "https://i.ytimg.com/vi/f_6HsrNla64/hqdefault.jpg"
     },
     {
-      "title": "The race for fusion: Inside the leading companies",
-      "video_id": "ncVEmnF1d7s",
+      "title": "The Korean swing robot that fact-checks golf brands",
+      "video_id": "kl8ggJq1618",
       "channel_title": "Interesting Engineering",
-      "description": "For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very ...",
-      "published_at": "2026-11-22T09:00:14Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ncVEmnF1d7s/hqdefault.jpg"
+      "description": "The Korea Institute of Golf & Sports (KIGOS), a government-backed lab in Incheon set up in 2013, tests drivers, shafts, putters and ...",
+      "published_at": "2026-11-26T18:44:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/kl8ggJq1618/hqdefault.jpg"
     },
     {
-      "title": "ITER vs SPARC vs TAE vs China: Who Gets Fusion First?",
-      "video_id": "231oVeCt-WA",
+      "title": "NTU says this seed-sized robot packs five surgical tools into 4.4 millimetres",
+      "video_id": "TK2kHeNqv_0",
       "channel_title": "Interesting Engineering",
-      "description": "For seventy years, fusion power has been “thirty years away.” Now, in labs and construction sites on three continents, four very ...",
-      "published_at": "2026-11-22T09:00:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/231oVeCt-WA/hqdefault.jpg"
-    },
-    {
-      "title": "Agrotonomy grows food on towers where it rains inside",
-      "video_id": "JS73C4T-R04",
-      "channel_title": "Interesting Engineering",
-      "description": "Agrotonomy, which began in Spain as Ibiza Farms, builds vertical farms from Tower Garden aeroponic towers, where a 45-watt ...",
-      "published_at": "2026-11-20T20:00:21Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/JS73C4T-R04/hqdefault.jpg"
-    },
-    {
-      "title": "Lishi 2-in-1: The tiny tool that picks a lock and reads its key",
-      "video_id": "xZ4mXkj_KGM",
-      "channel_title": "Interesting Engineering",
-      "description": "The Lishi 2-in-1 is a locksmith tool that picks a lock and then decodes it, reading the depth of each wafer or pin from a scale on its ...",
-      "published_at": "2026-11-19T23:00:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xZ4mXkj_KGM/hqdefault.jpg"
+      "description": "Researchers at Nanyang Technological University, Singapore, have built a 4.4 mm soft robot that can move, cut tissue, release ...",
+      "published_at": "2026-11-25T19:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/TK2kHeNqv_0/hqdefault.jpg"
     }
   ]
 }

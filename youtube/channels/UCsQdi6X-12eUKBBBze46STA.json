@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-12-13T12:19:08.895845",
+  "fetched_at": "2026-12-20T04:07:33.345158",
   "channel_id": "UCsQdi6X-12eUKBBBze46STA",
   "channel_title": "Glucose Revolution",
   "count": 10,
   "videos": [
+    {
+      "title": "Pringles vs a Real Potato",
+      "video_id": "LMwlrxjfQBQ",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-17T16:35:07Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/LMwlrxjfQBQ/hqdefault.jpg"
+    },
+    {
+      "title": "The Truth About Period Cravings",
+      "video_id": "kXwt3tDpoHs",
+      "channel_title": "Glucose Revolution",
+      "description": "",
+      "published_at": "2026-12-15T11:34:18Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/kXwt3tDpoHs/hqdefault.jpg"
+    },
     {
       "title": "How Bad Sleep Affects Your Glucose",
       "video_id": "BbjIKDODAkM",
@@ -67,22 +83,6 @@
       "description": "",
       "published_at": "2026-11-21T15:55:38Z",
       "thumbnail_url": "https://i.ytimg.com/vi/ltS9ZOyn7II/hqdefault.jpg"
-    },
-    {
-      "title": "Do This Under Your Desk",
-      "video_id": "7NZLHhV4Uzw",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-19T16:57:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/7NZLHhV4Uzw/hqdefault.jpg"
-    },
-    {
-      "title": "Don’t Skip Breakfast to Eat Less",
-      "video_id": "WOhh54Jp334",
-      "channel_title": "Glucose Revolution",
-      "description": "",
-      "published_at": "2026-11-17T17:58:18Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/WOhh54Jp334/hqdefault.jpg"
     }
   ]
 }

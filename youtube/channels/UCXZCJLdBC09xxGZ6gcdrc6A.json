@@ -1,88 +1,88 @@
 {
-  "fetched_at": "2026-12-13T12:18:50.245441",
+  "fetched_at": "2026-12-20T04:07:15.735522",
   "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
   "channel_title": "OpenAI",
   "count": 10,
   "videos": [
     {
-      "title": "GPT-6.3 Astra at work",
-      "video_id": "jgPRijtENYI",
+      "title": "GPT-6.3 Astra for Developers",
+      "video_id": "rULRmRt6UT0",
       "channel_title": "OpenAI",
-      "description": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive ...",
-      "published_at": "2026-12-11T22:21:53Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/jgPRijtENYI/hqdefault.jpg"
+      "description": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what's new in GPT-6.3 Astra and how to use it in ...",
+      "published_at": "2026-12-19T17:04:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg"
     },
     {
-      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
-      "video_id": "w8gtRpm40QA",
+      "title": "What would you build inside ChatGPT in one day?",
+      "video_id": "EwzbLgHGjj8",
       "channel_title": "OpenAI",
-      "description": "I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing ...",
-      "published_at": "2026-12-11T21:26:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg"
+      "description": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out ...",
+      "published_at": "2026-12-19T15:00:35Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/EwzbLgHGjj8/hqdefault.jpg"
     },
     {
-      "title": "Audio and Video Understanding in GPT-6.3 Astra",
-      "video_id": "DGDYHz6j2-8",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "video_id": "2Lx_Bgd7ILo",
       "channel_title": "OpenAI",
-      "description": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the ...",
-      "published_at": "2026-12-11T21:07:55Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg"
+      "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, ...",
+      "published_at": "2026-12-18T23:37:19Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg"
     },
     {
-      "title": "GPT-6.3 Astra made this entire video",
-      "video_id": "i-dwTuumiPA",
+      "title": "Lay down your own greatest hits with ChatGPT Voice.",
+      "video_id": "dsZYoxcd_zQ",
       "channel_title": "OpenAI",
-      "description": "GPT-6.3 Astra is all you need. It made this entire video. It's a faster, better collaborator on the rest of your project, and advances ...",
-      "published_at": "2026-12-11T19:26:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/i-dwTuumiPA/hqdefault.jpg"
+      "description": "",
+      "published_at": "2026-12-18T19:52:10Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/dsZYoxcd_zQ/hqdefault.jpg"
     },
     {
-      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
-      "video_id": "0WppbTW8nb4",
+      "title": "Plan your next group trip with ChatGPT Sites",
+      "video_id": "5QSvEFeWSXc",
       "channel_title": "OpenAI",
-      "description": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit ...",
-      "published_at": "2026-12-11T19:22:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/0WppbTW8nb4/hqdefault.jpg"
+      "description": "Operators are standing by! Included in ChatGPT Plus and Pro.",
+      "published_at": "2026-12-18T19:50:56Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/5QSvEFeWSXc/hqdefault.jpg"
     },
     {
-      "title": "Introducing GPT-6.3 Astra",
-      "video_id": "DqJv5m-Tr6s",
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "video_id": "QPYTYjiotXQ",
       "channel_title": "OpenAI",
-      "description": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across ...",
-      "published_at": "2026-12-11T18:59:32Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg"
+      "description": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in ...",
+      "published_at": "2026-12-18T19:00:27Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg"
     },
     {
-      "title": "Breaking world records with ChatGPT",
-      "video_id": "bh7FcWQdr7A",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "video_id": "-R7LTOhCTrg",
       "channel_title": "OpenAI",
-      "description": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to ...",
-      "published_at": "2026-12-11T15:14:45Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg"
+      "description": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares ...",
+      "published_at": "2026-12-18T18:00:34Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg"
     },
     {
-      "title": "You &amp; Dot",
-      "video_id": "yMjaeaVdmm8",
+      "title": "ChatGPT for Marketing | Market beyond your means",
+      "video_id": "3ZQbp3FMCyA",
       "channel_title": "OpenAI",
-      "description": "Meet your dot in ChatGPT— it can help you with just about anything. Available now to Plus, Pro, Business, and Enterprise users in ...",
-      "published_at": "2026-12-10T19:07:27Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/yMjaeaVdmm8/hqdefault.jpg"
+      "description": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign.",
+      "published_at": "2026-12-18T17:11:39Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg"
     },
     {
-      "title": "Getting started with ChatGPT Space",
-      "video_id": "2JThQ9PPw7s",
+      "title": "GPT-Live 1.2 is here",
+      "video_id": "gTyzGrtjL8Y",
       "channel_title": "OpenAI",
-      "description": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and ...",
-      "published_at": "2026-12-10T17:00:02Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/2JThQ9PPw7s/hqdefault.jpg"
+      "description": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now ...",
+      "published_at": "2026-12-18T16:24:05Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg"
     },
     {
-      "title": "Build decision workflows with Decisions API",
-      "video_id": "8Goad9DKtM0",
+      "title": "Meet Live Video in ChatGPT Voice",
+      "video_id": "WRarB-E3Yyw",
       "channel_title": "OpenAI",
-      "description": "OpenAI's Isabel Wallace shows how to use the Decisions API to route a support ticket to billing, product support, or onboarding.",
-      "published_at": "2026-12-09T21:33:10Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8Goad9DKtM0/hqdefault.jpg"
+      "description": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you ...",
+      "published_at": "2026-12-18T16:24:12Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg"
     }
   ]
 }

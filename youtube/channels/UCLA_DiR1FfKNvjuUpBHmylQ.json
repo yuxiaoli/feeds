@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-13T12:18:37.921367",
+  "fetched_at": "2026-12-20T04:07:04.087606",
   "channel_id": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channel_title": "NASA",
   "count": 10,
   "videos": [
+    {
+      "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
+      "video_id": "CkgYbtpew7E",
+      "channel_title": "NASA",
+      "description": "Join NASA leaders — and Apollo flight director Gene Kranz — for the latest updates on our Moon Base, including plans for the ...",
+      "published_at": "2026-12-17T17:31:33Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/CkgYbtpew7E/hqdefault.jpg"
+    },
+    {
+      "title": "Live Video from the International Space Station (Official NASA Stream)",
+      "video_id": "-7rurBIgjgw",
+      "channel_title": "NASA",
+      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
+      "published_at": "2026-12-16T20:43:54Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/-7rurBIgjgw/hqdefault.jpg"
+    },
+    {
+      "title": "NASA’s SpaceX Crew-13 Dragon Spacecraft Port Relocation",
+      "video_id": "R19FrlmQu7I",
+      "channel_title": "NASA",
+      "description": "Watch as NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and ...",
+      "published_at": "2026-12-16T17:12:42Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/R19FrlmQu7I/hqdefault.jpg"
+    },
     {
       "title": "First Images from NASA&#39;s Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
       "video_id": "sdqmf-ZuWJ4",
@@ -19,14 +43,6 @@
       "description": "Live views from the International Space Station are streaming from an external camera mounted on the station's Harmony module.",
       "published_at": "2026-12-07T14:35:57Z",
       "thumbnail_url": "https://i.ytimg.com/vi/1NnJYU17ulc/hqdefault.jpg"
-    },
-    {
-      "title": "Live Video from the International Space Station (Official NASA Stream)",
-      "video_id": "zY-ep8L9KGQ",
-      "channel_title": "NASA",
-      "description": "Watch live video from the International Space Station, including inside views when the crew aboard the space station is on duty.",
-      "published_at": "2026-12-07T14:35:04Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/zY-ep8L9KGQ/hqdefault.jpg"
     },
     {
       "title": "The Europa Concept (Full Documentary)",
@@ -61,28 +77,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/61S764A-TKo/hqdefault.jpg"
     },
     {
-      "title": "NASA Moon Base: Rovers and Lunar Terrain Vehicles (October 2026 Update)",
-      "video_id": "Zezt6EsG9WE",
+      "title": "U.S. Spacewalk 100",
+      "video_id": "hv867HnY4j4",
       "channel_title": "NASA",
-      "description": "There's a lot of ground to cover when you're building a Moon Base. From robotic rovers exploring the rugged lunar landscape to ...",
-      "published_at": "2026-10-20T15:02:15Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Zezt6EsG9WE/hqdefault.jpg"
-    },
-    {
-      "title": "Planetary Defenders: This Is Not an Exercise",
-      "video_id": "5b3n-u_0QAI",
-      "channel_title": "NASA",
-      "description": "When a newly discovered asteroid posed a potential risk to Earth, a global planetary defense system was put to the test like never ...",
-      "published_at": "2026-10-14T15:05:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/5b3n-u_0QAI/hqdefault.jpg"
-    },
-    {
-      "title": "NASA&#39;s SpaceX Crew-12 Undocking",
-      "video_id": "dGSqblvgLIE",
-      "channel_title": "NASA",
-      "description": "Watch the four members of NASA's SpaceX Crew-12 mission — NASA astronauts Jessica Meir and Jack Hathaway, ESA ...",
-      "published_at": "2026-10-07T12:32:13Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/dGSqblvgLIE/hqdefault.jpg"
+      "description": "Join us for a spacewalk milestone! NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk are ...",
+      "published_at": "2026-10-29T20:05:42Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/hv867HnY4j4/hqdefault.jpg"
     }
   ]
 }

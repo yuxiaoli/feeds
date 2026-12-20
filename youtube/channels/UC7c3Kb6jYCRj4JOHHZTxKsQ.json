@@ -1,9 +1,73 @@
 {
-  "fetched_at": "2026-12-13T12:18:19.408992",
+  "fetched_at": "2026-12-20T04:06:47.428316",
   "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
   "channel_title": "GitHub",
   "count": 10,
   "videos": [
+    {
+      "title": "How to think about reachability and use it to prioritize vulnerabilities",
+      "video_id": "rzOSzHwMImg",
+      "channel_title": "GitHub",
+      "description": "Vulnerability prioritization is hard. Severity tells you how serious a flaw is, the Exploit Prediction Scoring System (EPSS) indicates ...",
+      "published_at": "2026-12-19T15:00:22Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rzOSzHwMImg/hqdefault.jpg"
+    },
+    {
+      "title": "Open Source Friday: Humans are the moat with Ahmad Awais (Command Code)",
+      "video_id": "ojtZmg5ewRI",
+      "channel_title": "GitHub",
+      "description": "This week's Open Source Friday brings you a special conversation recorded live at GitHub Universe 2026. Andrea Griffiths sits ...",
+      "published_at": "2026-12-19T06:29:44Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/ojtZmg5ewRI/hqdefault.jpg"
+    },
+    {
+      "title": "Inside GitHub Copilot Memory and Dreaming: how Copilot curates context",
+      "video_id": "rPeyJ_l7L3k",
+      "channel_title": "GitHub",
+      "description": "Tired of repeating your coding preferences and repository conventions every time you start a new session? Andrea Griffiths sits ...",
+      "published_at": "2026-12-18T15:00:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/rPeyJ_l7L3k/hqdefault.jpg"
+    },
+    {
+      "title": "GitHub Copilot in the cloud: sandboxes, computer use, session continuity",
+      "video_id": "4CIaCuhVhyc",
+      "channel_title": "GitHub",
+      "description": "Love the control of local development, but want the freedom to run sessions anywhere? James Montemagno walks through ...",
+      "published_at": "2026-12-17T15:00:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/4CIaCuhVhyc/hqdefault.jpg"
+    },
+    {
+      "title": "Stop picking AI models manually: how GitHub Copilot Fusion works",
+      "video_id": "e3_-m9HbDVA",
+      "channel_title": "GitHub",
+      "description": "Tired of manually switching between AI models or forgetting you left an expensive frontier model selected for everyday tasks?",
+      "published_at": "2026-12-16T15:00:04Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/e3_-m9HbDVA/hqdefault.jpg"
+    },
+    {
+      "title": "GitHub Copilot Day live: new releases, real workflows, and live coding",
+      "video_id": "BGAVxG5_ybs",
+      "channel_title": "GitHub",
+      "description": "Join us live for hours of GitHub Copilot, from the people building it and the developers putting it to work. December 15, 8:00 AM ...",
+      "published_at": "2026-12-15T20:30:37Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg"
+    },
+    {
+      "title": "Meet the rebuilt GitHub command palette",
+      "video_id": "H_2Uc-hJ1EI",
+      "channel_title": "GitHub",
+      "description": "Tired of clicking through menus just to find a single GitHub issue? We've rebuilt the GitHub command palette so you can search, ...",
+      "published_at": "2026-12-15T13:11:01Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/H_2Uc-hJ1EI/hqdefault.jpg"
+    },
+    {
+      "title": "GitHub Copilot app walkthrough: Copilot Fusion, canvases, and projects",
+      "video_id": "qeB_0U4tqrg",
+      "channel_title": "GitHub",
+      "description": "Take a quick walkthrough of the GitHub Copilot app, covering essential settings and newer capabilities like Copilot Fusion, ...",
+      "published_at": "2026-12-14T13:55:57Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/qeB_0U4tqrg/hqdefault.jpg"
+    },
     {
       "title": "Work with Word, Excel, and PowerPoint files in the GitHub Copilot app",
       "video_id": "_sif5l3ucNo",
@@ -19,70 +83,6 @@
       "description": "When models write most of the code, how do you teach open-weight models like DeepSeek to avoid silly mistakes and match ...",
       "published_at": "2026-12-12T15:00:29Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Rrnenw5Vd7U/hqdefault.jpg"
-    },
-    {
-      "title": "Replay: Open Source Friday: Securing JavaScript Projects with CVE Lite CLI",
-      "video_id": "-YDzuOhI9BA",
-      "channel_title": "GitHub",
-      "description": "CVE Lite CLI is a fast, local dependency vulnerability scanner for JavaScript and TypeScript projects. It supports npm, pnpm, Yarn, ...",
-      "published_at": "2026-12-12T07:27:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/-YDzuOhI9BA/hqdefault.jpg"
-    },
-    {
-      "title": "GitHub November changelog: agentic workflows, Copilot dreaming, and 8 new connectors",
-      "video_id": "n_lIZzlizuo",
-      "channel_title": "GitHub",
-      "description": "Welcome to the November GitHub changelog, where we unpack how teams are moving from manual toil to configurable ...",
-      "published_at": "2026-12-11T18:50:36Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/n_lIZzlizuo/hqdefault.jpg"
-    },
-    {
-      "title": "Open Source Friday: Humans are the moat with Ahmad Awais (Command Code)",
-      "video_id": "ojtZmg5ewRI",
-      "channel_title": "GitHub",
-      "description": "This week's Open Source Friday brings you a special conversation recorded live at GitHub Universe 2026. Andrea Griffiths sits ...",
-      "published_at": "2026-12-11T16:00:03Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ojtZmg5ewRI/hqdefault.jpg"
-    },
-    {
-      "title": "Running 10 trillion AI tokens a day at 100x lower cost: Ahmad Awais",
-      "video_id": "MhUmAKLfpRg",
-      "channel_title": "GitHub",
-      "description": "What does it actually cost to run AI coding agents at trillion-token scale? In this clip from The GitHub Podcast, Command Code ...",
-      "published_at": "2026-12-10T15:00:35Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/MhUmAKLfpRg/hqdefault.jpg"
-    },
-    {
-      "title": "Humans are the moat: Ahmad Awais on the future of AI coding | S02E09 | The GitHub Podcast",
-      "video_id": "9f_yhjTTfQg",
-      "channel_title": "GitHub",
-      "description": "Live from GitHub Universe 2026, Andrea Griffiths sits down with Ahmad Awais, founder and CEO of Command Code. Ahmad ...",
-      "published_at": "2026-12-09T15:00:33Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/9f_yhjTTfQg/hqdefault.jpg"
-    },
-    {
-      "title": "OpenClaw&#39;s founder on pressing &#39;Merge&#39; for Microsoft Teams",
-      "video_id": "xnNYtjq35gI",
-      "channel_title": "GitHub",
-      "description": "When OpenClaw (then known as Clawdbot) started blowing up in mid-January, setting up its Microsoft Teams plugin took 17 ...",
-      "published_at": "2026-12-08T17:30:31Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/xnNYtjq35gI/hqdefault.jpg"
-    },
-    {
-      "title": "The companies that show up for OpenClaw",
-      "video_id": "SWszQRAPjgo",
-      "channel_title": "GitHub",
-      "description": "When an open-source project grows fast, overwhelming security reports can bury its maintainers. In this short, OpenClaw founder ...",
-      "published_at": "2026-12-07T18:13:57Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/SWszQRAPjgo/hqdefault.jpg"
-    },
-    {
-      "title": "The habit that gets your PR merged at OpenClaw",
-      "video_id": "rAeUoja09uU",
-      "channel_title": "GitHub",
-      "description": "Throwing an unverified pull request over the fence and disappearing rarely works in open source. In this short, OpenClaw's ...",
-      "published_at": "2026-12-06T14:00:17Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/rAeUoja09uU/hqdefault.jpg"
     }
   ]
 }

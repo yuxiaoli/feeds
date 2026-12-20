@@ -1,9 +1,25 @@
 {
-  "fetched_at": "2026-12-13T12:18:17.884714",
+  "fetched_at": "2026-12-20T04:06:46.007644",
   "channel_id": "UC5WjFrtBdufl6CZojX3D8dQ",
   "channel_title": "Tesla",
   "count": 10,
   "videos": [
+    {
+      "title": "Snow day errday",
+      "video_id": "9n2GZ1uDCSE",
+      "channel_title": "Tesla",
+      "description": "",
+      "published_at": "2026-12-18T17:51:02Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/9n2GZ1uDCSE/hqdefault.jpg"
+    },
+    {
+      "title": "Tesla Arcade controller on your phone 🕹️",
+      "video_id": "jzhCB16110I",
+      "channel_title": "Tesla",
+      "description": "",
+      "published_at": "2026-12-17T19:00:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/jzhCB16110I/hqdefault.jpg"
+    },
     {
       "title": "Cybercab has launched in Miami",
       "video_id": "ReU-yZ01OZo",
@@ -67,22 +83,6 @@
       "description": "FSD V15 now starting to roll out – upgrading every part of the end-to-end driving network Safety: 25x better handling of safety ...",
       "published_at": "2026-11-22T00:17:39Z",
       "thumbnail_url": "https://i.ytimg.com/vi/eNBqkc7V1nU/hqdefault.jpg"
-    },
-    {
-      "title": "Making the Impossible Possible | Tesla",
-      "video_id": "spOp_5_C5SQ",
-      "channel_title": "Tesla",
-      "description": "At Tesla, we've spent years making the impossible possible. And we're not done: by building towards a world of amazing ...",
-      "published_at": "2026-11-19T23:09:01Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/spOp_5_C5SQ/hqdefault.jpg"
-    },
-    {
-      "title": "Cybertruck RC Racer",
-      "video_id": "ri8_DNt5HY0",
-      "channel_title": "Tesla",
-      "description": "",
-      "published_at": "2026-11-12T20:14:06Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/ri8_DNt5HY0/hqdefault.jpg"
     }
   ]
 }

@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-13T12:18:50.982217",
+  "fetched_at": "2026-12-20T04:07:16.406648",
   "channel_id": "UCYFpniqsDTy6uBaFUH7cWOg",
   "channel_title": "NS Production",
   "count": 10,
   "videos": [
+    {
+      "title": "Khachatryans - Lost One",
+      "video_id": "IsVejjUZya8",
+      "channel_title": "NS Production",
+      "description": "Khachatryans - Lost One Music: Khachatryans. ☑NS Production ○Social Networks▽ ...",
+      "published_at": "2026-12-15T16:45:09Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/IsVejjUZya8/hqdefault.jpg"
+    },
+    {
+      "title": "#shortvideo",
+      "video_id": "pQGZ677LQes",
+      "channel_title": "NS Production",
+      "description": "",
+      "published_at": "2026-12-14T16:17:14Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/pQGZ677LQes/hqdefault.jpg"
+    },
+    {
+      "title": "#shortvideo",
+      "video_id": "iakrBweRChg",
+      "channel_title": "NS Production",
+      "description": "",
+      "published_at": "2026-12-14T11:12:19Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/iakrBweRChg/hqdefault.jpg"
+    },
     {
       "title": "Huysn er",
       "video_id": "cQLxrVz66wY",
@@ -59,30 +83,6 @@
       "description": "Disfruto - Khachatryans Music: Khachatryans. ☑NS Production ○Social Networks▽ ...",
       "published_at": "2026-10-19T21:17:43Z",
       "thumbnail_url": "https://i.ytimg.com/vi/XalRsI6gdCY/hqdefault.jpg"
-    },
-    {
-      "title": "Nissan X Trail T30",
-      "video_id": "in9F5X-e4gs",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-08-31T12:27:25Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/in9F5X-e4gs/hqdefault.jpg"
-    },
-    {
-      "title": "Lali Мой сон",
-      "video_id": "8RMjSfAOjUk",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-08-30T21:18:19Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8RMjSfAOjUk/hqdefault.jpg"
-    },
-    {
-      "title": "#shortvideo",
-      "video_id": "Xp_osHjLiRQ",
-      "channel_title": "NS Production",
-      "description": "",
-      "published_at": "2026-08-29T18:09:07Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/Xp_osHjLiRQ/hqdefault.jpg"
     }
   ]
 }

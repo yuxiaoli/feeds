@@ -1,9 +1,33 @@
 {
-  "fetched_at": "2026-12-13T12:18:32.703023",
+  "fetched_at": "2026-12-20T04:06:59.480856",
   "channel_id": "UCJhxD5EcWFKhw__8hnr3yUg",
   "channel_title": "码农高天",
   "count": 10,
   "videos": [
+    {
+      "title": "Python正式决定将JIT移出主分支",
+      "video_id": "zmSosroAvpY",
+      "channel_title": "码农高天",
+      "description": "JIT从3.13版本作为实验性特性第一次出现，到正式结束自己在Python中的使命，中间究竟经历了什么？",
+      "published_at": "2026-12-19T10:00:00Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/zmSosroAvpY/hqdefault.jpg"
+    },
+    {
+      "title": "毕业典礼前一天，全系集体食物中毒是什么体验？",
+      "video_id": "64_gBKd-2c8",
+      "channel_title": "码农高天",
+      "description": "今天给大家讲一段陈年往事，算是我清华生涯非常有趣的尾声.",
+      "published_at": "2026-12-18T10:00:16Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/64_gBKd-2c8/hqdefault.jpg"
+    },
+    {
+      "title": "要把兴趣当职业么？",
+      "video_id": "IUc7gyngUaU",
+      "channel_title": "码农高天",
+      "description": "我曾经坚定地认为，把兴趣变成职业，就会失去一个兴趣。但两年前，我改变了看法。亲自尝试之后，我发现，能把兴趣变成工作， ...",
+      "published_at": "2026-12-16T10:00:17Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/IUc7gyngUaU/hqdefault.jpg"
+    },
     {
       "title": "关于「Python核心开发者」的那些事",
       "video_id": "I65kOsBnhJc",
@@ -59,30 +83,6 @@
       "description": "前一阵收到好多linkedin的好友申请，看起来都是希望我帮忙内推的，可是内推的时代，它已经过去了呀。",
       "published_at": "2026-11-22T04:00:21Z",
       "thumbnail_url": "https://i.ytimg.com/vi/d9jo8qGBcis/hqdefault.jpg"
-    },
-    {
-      "title": "sentinel是什么？它有啥用？3.15为它做了个内置函数？",
-      "video_id": "4V2pQiRYuXU",
-      "channel_title": "码农高天",
-      "description": "这期视频来给大家介绍一下Python3.15的新feature——sentinel。我们会从sentinel存在的意义开始，聊一下现在python是如何 ...",
-      "published_at": "2026-11-15T04:00:05Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/4V2pQiRYuXU/hqdefault.jpg"
-    },
-    {
-      "title": "你损失63亿美金，是因为员工去别的公司面试？",
-      "video_id": "fA7gNVUkkc8",
-      "channel_title": "码农高天",
-      "description": "10月30号币安被黑客攻击，涉及财产高达63亿美元。币安官方在几天之后发布了一个初步调查报告，竟然把矛头指向了去面试的员工 ...",
-      "published_at": "2026-11-07T07:00:36Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/fA7gNVUkkc8/hqdefault.jpg"
-    },
-    {
-      "title": "瑞士火车美景与日内瓦湖，丹麦超级给力的胶囊旅馆",
-      "video_id": "3T52mAOSX0E",
-      "channel_title": "码农高天",
-      "description": "瑞士的最后一天过得也不错，吃了好吃的汉堡，游了美丽的日内瓦湖。终于要到丹麦了，我们住在一个我见过最好的胶囊旅馆里， ...",
-      "published_at": "2026-10-31T04:00:04Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/3T52mAOSX0E/hqdefault.jpg"
     }
   ]
 }

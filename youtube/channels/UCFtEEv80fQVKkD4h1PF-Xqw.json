@@ -1,9 +1,17 @@
 {
-  "fetched_at": "2026-12-13T12:18:28.971138",
+  "fetched_at": "2026-12-20T04:06:56.065820",
   "channel_id": "UCFtEEv80fQVKkD4h1PF-Xqw",
   "channel_title": "Microsoft",
   "count": 10,
   "videos": [
+    {
+      "title": "How does the @premierleague choose its Hall of Famers?",
+      "video_id": "xpsprkX3nD8",
+      "channel_title": "Microsoft",
+      "description": "See how Tom Greenwood uses Copilot in Excel and PowerPoint to help analyze decades of data for the Premier League Hall of ...",
+      "published_at": "2026-12-15T15:04:32Z",
+      "thumbnail_url": "https://i.ytimg.com/vi/xpsprkX3nD8/hqdefault.jpg"
+    },
     {
       "title": "Why AI safety needs to happen now | Microsoft Vice Chair and President Brad Smith",
       "video_id": "6sewricHfnE",
@@ -75,14 +83,6 @@
       "description": "Get a closer look at Satya Nadella's opening keynote at Microsoft Ignite 2026. See how Microsoft is building the frontier ecosystem ...",
       "published_at": "2026-11-18T03:03:07Z",
       "thumbnail_url": "https://i.ytimg.com/vi/Nv8-Km25Qj4/hqdefault.jpg"
-    },
-    {
-      "title": "Satya Nadella&#39;s Ignite Keynote in under 5 minutes | Microsoft Ignite 2026",
-      "video_id": "8Wtr78o1wnI",
-      "channel_title": "Microsoft",
-      "description": "At Microsoft Ignite 2026, Satya Nadella discussed building the frontier ecosystem and turning fast-growing AI capability into real ...",
-      "published_at": "2026-11-18T03:03:23Z",
-      "thumbnail_url": "https://i.ytimg.com/vi/8Wtr78o1wnI/hqdefault.jpg"
     }
   ]
 }
